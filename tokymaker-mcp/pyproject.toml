@@ -47,8 +47,8 @@ dev = [
 
 [project.urls]
 Homepage = "https://tokylabs.com"
-Repository = "https://gitlab.com/eduardotokylabs/tokymaker-mcp"
-Issues = "https://gitlab.com/eduardotokylabs/tokymaker-mcp/-/issues"
+Repository = "https://github.com/tokylabs/tokymaker-mcp"
+Issues = "https://github.com/tokylabs/tokymaker-mcp/issues"
 
 [project.scripts]
 tokymaker-mcp = "tokymaker_mcp.cli:main"

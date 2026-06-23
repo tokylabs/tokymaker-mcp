@@ -4,8 +4,8 @@
   "description": "Author, compile, and flash programs for the Tokymaker ESP32 STEM robotics board — Blockly XML to real hardware over Bluetooth, plus an 89-family knowledge base of validated example programs.",
   "version": "0.2.0",
   "repository": {
-    "url": "https://gitlab.com/eduardotokylabs/tokymaker-mcp",
-    "source": "gitlab"
+    "url": "https://github.com/tokylabs/tokymaker-mcp",
+    "source": "github"
   },
   "packages": [
     {

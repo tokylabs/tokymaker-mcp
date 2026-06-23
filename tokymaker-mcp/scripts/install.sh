@@ -12,7 +12,7 @@ set -euo pipefail
 # Both are env-overridable so the installer can point at a local .whl / .dmg
 # (testing, or an air-gapped install) instead of the published artifacts.
 PYPI_PACKAGE="${TOKYMAKER_PYPI_PACKAGE:-tokymaker-mcp}"
-APP_DMG_URL="${TOKYMAKER_APP_DMG_URL:-https://gitlab.com/eduardotokylabs/tokymaker-mcp/-/releases/permalink/latest/downloads/Tokymaker-MCP.dmg}"
+APP_DMG_URL="${TOKYMAKER_APP_DMG_URL:-https://github.com/tokylabs/tokymaker-mcp/releases/latest/download/Tokymaker-MCP.dmg}"
 # ---------------------------------------------------------------------------
 
 say() { printf "\033[1;36m==>\033[0m %s\n" "$*"; }
