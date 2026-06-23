@@ -1,0 +1,70 @@
+{
+  "family_id": "tokymodules-tutorials",
+  "topic": "educational-basics",
+  "secondary_topics": [],
+  "proposed_path": "projects/educational/tokymodules-tutorials/",
+  "is_hero": true,
+  "description": "Ben's TokyModules tutorial mini-programs: arrays, LED 8x8, game base, sound freq.",
+  "files": [
+    {
+      "src": "Ben/TokyModules_TokyGame_Base_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "81b48d183c015d963dec809331238757",
+      "blocks": 518,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Ben/TokyModules_ReadandWriteFromArray_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "c68d45d8449bd799a5b789c98608c199",
+      "blocks": 360,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyModules_TokyGame_Base_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokymodules_tokygame_base_4.2.xml",
+      "md5": "81b48d183c015d963dec809331238757",
+      "blocks": 518,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Ben/TokyModules_ReadandWriteFromArray_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokymodules_readandwritefromarray_4.2.xml",
+      "md5": "c68d45d8449bd799a5b789c98608c199",
+      "blocks": 360,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ]
+}

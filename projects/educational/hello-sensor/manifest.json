@@ -1,0 +1,49 @@
+{
+  "family_id": "hello-sensor",
+  "topic": "educational-basics",
+  "secondary_topics": [],
+  "proposed_path": "projects/educational/hello-sensor/",
+  "is_hero": true,
+  "description": "Minimal beginner program — show a live IN1 sensor reading on the OLED. The canonical 'read a sensor and display it' starting point.",
+  "files": [
+    {
+      "src": "xml/hello-sensor.xml",
+      "md5": "fbb183687be88e0194005319829b5075",
+      "blocks": 9,
+      "author": "tokymaker-mcp",
+      "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+      "complexity": "beginner"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "screen",
+    "analog_input"
+  ],
+  "key_blocks": [
+    "main_repeat",
+    "print_screen",
+    "text_join_str_num",
+    "read_input",
+    "update_screen",
+    "delayms",
+    "clear_screen"
+  ],
+  "complexity": "beginner",
+  "authors": [
+    "tokymaker-mcp",
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "xml/hello-sensor.xml",
+      "stored_as": "xml/hello-sensor.xml",
+      "md5": "fbb183687be88e0194005319829b5075",
+      "blocks": 9,
+      "author": "tokymaker-mcp",
+      "version_note": "",
+      "complexity": "beginner"
+    }
+  ]
+}

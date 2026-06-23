@@ -1,0 +1,52 @@
+{
+  "family_id": "fractal",
+  "topic": "art-decoration",
+  "secondary_topics": [],
+  "proposed_path": "projects/art/fractal/",
+  "is_hero": true,
+  "description": "Recursive fractal renderer on the screen.",
+  "files": [
+    {
+      "src": "tracy/Fractal4 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "0027c87c1b3f897f2554f9c9052dd980",
+      "blocks": 654,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "arrays",
+    "matrix_8x8",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "matrix_get",
+    "matrix_set_one",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_setcursor",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "tracy"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "tracy/Fractal4 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/fractal4.xml",
+      "md5": "0027c87c1b3f897f2554f9c9052dd980",
+      "blocks": 654,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ]
+}

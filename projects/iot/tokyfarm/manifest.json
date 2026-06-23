@@ -1,0 +1,55 @@
+{
+  "family_id": "tokyfarm",
+  "topic": "iot",
+  "secondary_topics": [
+    "sensors"
+  ],
+  "proposed_path": "projects/iot/tokyfarm/",
+  "is_hero": true,
+  "description": "Connected farm/greenhouse demo with sensors and IoT.",
+  "files": [
+    {
+      "src": "TokyFarm (2) (2021_02_27 23_47_17 UTC).xml",
+      "md5": "54545ef1bc2fb199a10b90b4f0b948f6",
+      "blocks": 80,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "motor_output",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "output",
+    "print_screen",
+    "read_input",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "TokyFarm (2) (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/tokyfarm.xml",
+      "md5": "54545ef1bc2fb199a10b90b4f0b948f6",
+      "blocks": 80,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "family_id": "tokybot-merchandising",
+  "topic": "robotics-wheels",
+  "secondary_topics": [],
+  "proposed_path": "projects/robotics/tokybot-merchandising/",
+  "is_hero": true,
+  "description": "Tokybot promo/merchandising demo and ancillary tokybot small projects.",
+  "files": [
+    {
+      "src": "tokybot/remote_slider_and_buttons (2021_02_27 19_30_50 UTC).xml",
+      "md5": "cfcb4556076b4e23e012df67948071f4",
+      "blocks": 107,
+      "author": "tokybot",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "tokybot/tokydroid_jiji_ok (2021_02_27 19_30_50 UTC).xml",
+      "md5": "d6f93f5cad48ce393e38c27f5be12301",
+      "blocks": 70,
+      "author": "tokybot",
+      "version_note": "OK / working",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "tokybot/remote (1) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "585e5cc12ead9dbbf2b111773329592b",
+      "blocks": 31,
+      "author": "tokybot",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "TokyBot_merchandising (2021_02_27 19_30_50 UTC).xml",
+      "md5": "e05866d35cc18ef914759b8f9b0046a1",
+      "blocks": 26,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "gamepad",
+    "screen",
+    "servo",
+    "touch"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "clear_screen",
+    "isGamepadButtonClicked",
+    "isGamepadButtonPressing",
+    "istouchclicked",
+    "outservo",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_setcursor",
+    "screen_settextsize",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root",
+    "tokybot"
+  ],
+  "file_count": 4,
+  "copied_files": [
+    {
+      "original_src": "tokybot/remote_slider_and_buttons (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/remote_slider_and_buttons.xml",
+      "md5": "cfcb4556076b4e23e012df67948071f4",
+      "blocks": 107,
+      "author": "tokybot",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "tokybot/tokydroid_jiji_ok (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokydroid_jiji_ok.xml",
+      "md5": "d6f93f5cad48ce393e38c27f5be12301",
+      "blocks": 70,
+      "author": "tokybot",
+      "version_note": "OK / working",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "tokybot/remote (1) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/remote.xml",
+      "md5": "585e5cc12ead9dbbf2b111773329592b",
+      "blocks": 31,
+      "author": "tokybot",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "TokyBot_merchandising (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokybot_merchandising.xml",
+      "md5": "e05866d35cc18ef914759b8f9b0046a1",
+      "blocks": 26,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

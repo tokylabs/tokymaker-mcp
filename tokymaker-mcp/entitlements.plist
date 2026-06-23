@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Entitlements for tokymaker-mcp.app (Phase 6k).
+
+    Justifications:
+      com.apple.security.device.bluetooth
+          CoreBluetooth via bleak — required so the bundled Python can
+          claim TCC's Bluetooth entitlement when the user clicks Allow.
+      com.apple.security.cs.allow-jit
+      com.apple.security.cs.allow-unsigned-executable-memory
+          Python bytecode under the hardened runtime. Without these the
+          interpreter SIGKILLs at first import under codesign hardened.
+      com.apple.security.cs.disable-library-validation
+          py2app freezes .so files (pyobjc, lxml, pydantic_core) that
+          aren't signed with our Team ID — needed to dlopen them.
+      com.apple.security.cs.allow-dyld-environment-variables
+          venv-style relocations + PYTHONHOME / DYLD_LIBRARY_PATH that
+          py2app's launcher sets up.
+      com.apple.security.network.client
+          httpx → create.tokylabs.com (compile_xml → /sendCode, /getHex).
+      com.apple.security.network.server
+          local BLE bridge HTTP server on 127.0.0.1:8765.
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>com.apple.security.device.bluetooth</key>
+    <true/>
+    <key>com.apple.security.cs.allow-jit</key>
+    <true/>
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <true/>
+    <key>com.apple.security.cs.disable-library-validation</key>
+    <true/>
+    <key>com.apple.security.cs.allow-dyld-environment-variables</key>
+    <true/>
+    <key>com.apple.security.network.client</key>
+    <true/>
+    <key>com.apple.security.network.server</key>
+    <true/>
+</dict>
+</plist>

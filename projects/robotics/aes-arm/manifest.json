@@ -1,0 +1,246 @@
+{
+  "family_id": "aes-arm",
+  "topic": "robotics-arm",
+  "secondary_topics": [
+    "vision-camera",
+    "iot",
+    "ar"
+  ],
+  "proposed_path": "projects/robotics/aes-arm/",
+  "is_hero": true,
+  "description": "AES robotic arm projects \u2014 calibration, positions, camera sorting, greenhouse and surgeon demos.",
+  "files": [
+    {
+      "src": "AES arm/Arm ball automatic robot.xml",
+      "md5": "5481ea97fee7686b7d103c37497cf8c7",
+      "blocks": 183,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "AES arm/green house _ iot.xml",
+      "md5": "c8baf5dae524e5b31d9d7e7ab7517c38",
+      "blocks": 178,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "AES arm/Ottoky Namaste door.xml",
+      "md5": "858af0997b89eb0279b0dea2525c096c",
+      "blocks": 97,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AES arm/positions.xml",
+      "md5": "fcb8d7e1b89471acbfafb89a6a936cc3",
+      "blocks": 91,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AES arm/camera cap sorting yellow.xml",
+      "md5": "6f88b26e826dfd737158739898099e88",
+      "blocks": 88,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AES arm/aes camera sorting (1).xml",
+      "md5": "8f3f20a3a17b8a9c422c471c69b4f34b",
+      "blocks": 77,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AES arm/calibration.xml",
+      "md5": "5fcf62bd9293f1cd9197b593955744f3",
+      "blocks": 55,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AES arm/surgeon bot.xml",
+      "md5": "0a46ea9762028ec6b170d3aae8ee387d",
+      "blocks": 27,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "src": "AES arm/green_house_iot_AR.xml",
+      "md5": "70935bbfccdfe8900720f8fb3ab8ce69",
+      "blocks": 19,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "src": "AES arm/door lights.xml",
+      "md5": "afdcf9a3c9805f16f97ce5c47a8dad1e",
+      "blocks": 12,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "ar",
+    "ar_iot",
+    "buttons",
+    "buzzer",
+    "iot",
+    "matrix_8x8",
+    "motor_output",
+    "motor_shield",
+    "neopixel",
+    "pixy_camera",
+    "screen",
+    "servo",
+    "touch",
+    "ultrasonic_sensor"
+  ],
+  "key_blocks": [
+    "ar_graph_update",
+    "ar_iotplatform_login",
+    "ar_position_3",
+    "ar_scale_3",
+    "ar_set_color",
+    "ar_showhide_axes",
+    "ar_text_update",
+    "clear_screen",
+    "dotdrv_init",
+    "iot_isconnected",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "isbuttonclicked",
+    "isbuttonpressing",
+    "istouchclicked",
+    "istouchpressing",
+    "muteout",
+    "output",
+    "outputState",
+    "outservo",
+    "pixy_init",
+    "pixy_ishasblockkind",
+    "pixy_setcamerabrightness",
+    "pixy_setlamp",
+    "pixy_updateblocks",
+    "playtone",
+    "print_screen",
+    "read_input",
+    "screen_draw_matrix8",
+    "screen_println",
+    "screen_settextsize",
+    "setserialrgb",
+    "ultrasonic_read",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "AES arm"
+  ],
+  "file_count": 10,
+  "copied_files": [
+    {
+      "original_src": "AES arm/Arm ball automatic robot.xml",
+      "stored_as": "xml/arm-ball-automatic-robot.xml",
+      "md5": "5481ea97fee7686b7d103c37497cf8c7",
+      "blocks": 183,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "AES arm/green house _ iot.xml",
+      "stored_as": "xml/green-house-_-iot.xml",
+      "md5": "c8baf5dae524e5b31d9d7e7ab7517c38",
+      "blocks": 178,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "AES arm/Ottoky Namaste door.xml",
+      "stored_as": "xml/ottoky-namaste-door.xml",
+      "md5": "858af0997b89eb0279b0dea2525c096c",
+      "blocks": 97,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AES arm/positions.xml",
+      "stored_as": "xml/positions.xml",
+      "md5": "fcb8d7e1b89471acbfafb89a6a936cc3",
+      "blocks": 91,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AES arm/camera cap sorting yellow.xml",
+      "stored_as": "xml/camera-cap-sorting-yellow.xml",
+      "md5": "6f88b26e826dfd737158739898099e88",
+      "blocks": 88,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AES arm/aes camera sorting (1).xml",
+      "stored_as": "xml/aes-camera-sorting.xml",
+      "md5": "8f3f20a3a17b8a9c422c471c69b4f34b",
+      "blocks": 77,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AES arm/calibration.xml",
+      "stored_as": "xml/calibration.xml",
+      "md5": "5fcf62bd9293f1cd9197b593955744f3",
+      "blocks": 55,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AES arm/surgeon bot.xml",
+      "stored_as": "xml/surgeon-bot.xml",
+      "md5": "0a46ea9762028ec6b170d3aae8ee387d",
+      "blocks": 27,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "original_src": "AES arm/green_house_iot_AR.xml",
+      "stored_as": "xml/green_house_iot_ar.xml",
+      "md5": "70935bbfccdfe8900720f8fb3ab8ce69",
+      "blocks": 19,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "original_src": "AES arm/door lights.xml",
+      "stored_as": "xml/door-lights.xml",
+      "md5": "afdcf9a3c9805f16f97ce5c47a8dad1e",
+      "blocks": 12,
+      "author": "AES arm",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "family_id": "song-starwars",
+  "topic": "audio-music",
+  "secondary_topics": [],
+  "proposed_path": "projects/audio/song-starwars/",
+  "is_hero": true,
+  "description": "Star Wars theme played through buzzer.",
+  "files": [
+    {
+      "src": "tracy/songStarwars.xml",
+      "md5": "de7841c5a6eaf269fc5dc464827b0e0b",
+      "blocks": 58,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "buzzer"
+  ],
+  "key_blocks": [
+    "playnote"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "tracy"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "tracy/songStarwars.xml",
+      "stored_as": "xml/songstarwars.xml",
+      "md5": "de7841c5a6eaf269fc5dc464827b0e0b",
+      "blocks": 58,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

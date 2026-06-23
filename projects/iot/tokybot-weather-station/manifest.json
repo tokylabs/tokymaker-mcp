@@ -1,0 +1,104 @@
+{
+  "family_id": "tokybot-weather-station",
+  "topic": "iot",
+  "secondary_topics": [
+    "sensors"
+  ],
+  "proposed_path": "projects/iot/tokybot-weather-station/",
+  "is_hero": true,
+  "description": "Tokybot IoT weather station \u2014 temperature/humidity via MQTT.",
+  "files": [
+    {
+      "src": "IOT_Toky_weather_norain (2021_02_27 19_30_50 UTC).xml",
+      "md5": "91a4314683cb38dae9462a59219f8a83",
+      "blocks": 269,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "IOT_Toky_weather (7) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "0380b3e3fd3eddc6211dc48630bc3fdb",
+      "blocks": 185,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Tokybot_iot_weather_station (2021_02_27 19_30_50 UTC).xml",
+      "md5": "6a37c618c6cb33f6a39110a2e9e3ffc3",
+      "blocks": 75,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buzzer",
+    "iot",
+    "matrix_8x8",
+    "neopixel",
+    "screen",
+    "servo",
+    "touch",
+    "ultrasonic_sensor"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "istouchclicked",
+    "matrix_get",
+    "matrix_set_all",
+    "muteout",
+    "outservo",
+    "playnote",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_setcursor",
+    "setserialrgb",
+    "ultrasonic_read",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root"
+  ],
+  "file_count": 3,
+  "copied_files": [
+    {
+      "original_src": "IOT_Toky_weather_norain (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iot_toky_weather_norain.xml",
+      "md5": "91a4314683cb38dae9462a59219f8a83",
+      "blocks": 269,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "IOT_Toky_weather (7) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iot_toky_weather.xml",
+      "md5": "0380b3e3fd3eddc6211dc48630bc3fdb",
+      "blocks": 185,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Tokybot_iot_weather_station (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokybot_iot_weather_station.xml",
+      "md5": "6a37c618c6cb33f6a39110a2e9e3ffc3",
+      "blocks": 75,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

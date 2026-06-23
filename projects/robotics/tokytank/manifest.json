@@ -1,0 +1,47 @@
+{
+  "family_id": "tokytank",
+  "topic": "robotics-wheels",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/robotics/tokytank/",
+  "is_hero": true,
+  "description": "Tokytank tracked vehicle controlled by gamepad.",
+  "files": [
+    {
+      "src": "tokytank 15-11-2022.xml",
+      "md5": "427cfc7c8db9aa91fa44f26453ec32ee",
+      "blocks": 90,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "gamepad",
+    "motor_shield",
+    "servo"
+  ],
+  "key_blocks": [
+    "dotdrv_init",
+    "isGamepadButtonPressing",
+    "outservo"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "tokytank 15-11-2022.xml",
+      "stored_as": "xml/tokytank-15-11-2022.xml",
+      "md5": "427cfc7c8db9aa91fa44f26453ec32ee",
+      "blocks": 90,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

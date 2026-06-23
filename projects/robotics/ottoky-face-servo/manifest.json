@@ -1,0 +1,67 @@
+{
+  "family_id": "ottoky-face-servo",
+  "topic": "robotics-walker",
+  "secondary_topics": [],
+  "proposed_path": "projects/robotics/ottoky-face-servo/",
+  "is_hero": true,
+  "description": "Soft-start / EMA filter servo experiments for Ottoky face.",
+  "files": [
+    {
+      "src": "face/servo motor soft-start + EMA filter - test.xml",
+      "md5": "966262a54f46ae706eb7c679458e7893",
+      "blocks": 191,
+      "author": "face",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "face/servo motor soft-start + EMA filter.xml",
+      "md5": "4edfad93621c73fdc7509773b7d202c3",
+      "blocks": 155,
+      "author": "face",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "motor_shield",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "dotdrv_init",
+    "outservo",
+    "read_input",
+    "screen_drawPixel",
+    "screen_setcursor",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "face"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "face/servo motor soft-start + EMA filter - test.xml",
+      "stored_as": "xml/servo-motor-soft-start-+-ema-filter-test.xml",
+      "md5": "966262a54f46ae706eb7c679458e7893",
+      "blocks": 191,
+      "author": "face",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "face/servo motor soft-start + EMA filter.xml",
+      "stored_as": "xml/servo-motor-soft-start-+-ema-filter.xml",
+      "md5": "4edfad93621c73fdc7509773b7d202c3",
+      "blocks": 155,
+      "author": "face",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

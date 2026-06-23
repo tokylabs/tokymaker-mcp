@@ -1,0 +1,53 @@
+{
+  "family_id": "tokyukelele",
+  "topic": "audio-music",
+  "secondary_topics": [],
+  "proposed_path": "projects/audio/tokyukelele/",
+  "is_hero": true,
+  "description": "Touch-string ukulele instrument.",
+  "files": [
+    {
+      "src": "Community codes/TokyUkelele_basecode(1) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "34c15fb84c384fff99ec2964443bf1ab",
+      "blocks": 406,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "arrays",
+    "motor_output",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "istouchpressing",
+    "output",
+    "print_screen",
+    "screen_drawline",
+    "screen_setcursor",
+    "screen_settextsize",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Community codes/TokyUkelele_basecode(1) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyukelele_basecode.xml",
+      "md5": "34c15fb84c384fff99ec2964443bf1ab",
+      "blocks": 406,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ]
+}

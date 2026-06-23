@@ -1,0 +1,47 @@
+{
+  "family_id": "hello-touch",
+  "topic": "educational-basics",
+  "secondary_topics": [],
+  "proposed_path": "projects/educational/hello-touch/",
+  "is_hero": true,
+  "description": "Minimal beginner program — three touchpads set the on-head LED to red / green / blue. The canonical 'react to touch input' starting point. Works on a bare board.",
+  "files": [
+    {
+      "src": "xml/hello-touch.xml",
+      "md5": "84f8bb78034b4fb1bc920ade3c9278ae",
+      "blocks": 22,
+      "author": "tokymaker-mcp",
+      "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+      "complexity": "beginner"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "touch",
+    "neopixel"
+  ],
+  "key_blocks": [
+    "main_repeat",
+    "controls_if",
+    "istouchclicked",
+    "setserialrgb",
+    "math_number"
+  ],
+  "complexity": "beginner",
+  "authors": [
+    "tokymaker-mcp",
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "xml/hello-touch.xml",
+      "stored_as": "xml/hello-touch.xml",
+      "md5": "84f8bb78034b4fb1bc920ade3c9278ae",
+      "blocks": 22,
+      "author": "tokymaker-mcp",
+      "version_note": "",
+      "complexity": "beginner"
+    }
+  ]
+}

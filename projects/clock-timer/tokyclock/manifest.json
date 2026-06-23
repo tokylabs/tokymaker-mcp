@@ -1,0 +1,63 @@
+{
+  "family_id": "tokyclock",
+  "topic": "clock-timer",
+  "secondary_topics": [
+    "display-strip-led"
+  ],
+  "proposed_path": "projects/clock-timer/tokyclock/",
+  "is_hero": true,
+  "description": "Display clock with neopixel/screen output.",
+  "files": [
+    {
+      "src": "Ben/TokyClock_v5_Sept9_Final_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "37fef5b15433499f07c3f95c9c6520eb",
+      "blocks": 2219,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buttons",
+    "matrix_8x8",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "isbuttonclicked",
+    "istouchclicked",
+    "matrix_get",
+    "matrix_set_all",
+    "matrix_set_one",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyClock_v5_Sept9_Final_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyclock_v5_sept9_final_4.3.xml",
+      "md5": "37fef5b15433499f07c3f95c9c6520eb",
+      "blocks": 2219,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "family_id": "hello-led",
+  "topic": "educational-basics",
+  "secondary_topics": [],
+  "proposed_path": "projects/educational/hello-led/",
+  "is_hero": true,
+  "description": "Minimal beginner program — blink the on-head NeoPixel red. The canonical 'blink an LED' starting point. Works on a bare board (no external hardware). Validated end-to-end and flashed on real hardware.",
+  "files": [
+    {
+      "src": "xml/hello-led.xml",
+      "md5": "892d1e215807eafcb678686561f17523",
+      "blocks": 15,
+      "author": "tokymaker-mcp",
+      "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+      "complexity": "beginner"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "neopixel"
+  ],
+  "key_blocks": [
+    "main_repeat",
+    "setserialrgb",
+    "delayms",
+    "math_number"
+  ],
+  "complexity": "beginner",
+  "authors": [
+    "tokymaker-mcp",
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "xml/hello-led.xml",
+      "stored_as": "xml/hello-led.xml",
+      "md5": "892d1e215807eafcb678686561f17523",
+      "blocks": 15,
+      "author": "tokymaker-mcp",
+      "version_note": "",
+      "complexity": "beginner"
+    }
+  ]
+}

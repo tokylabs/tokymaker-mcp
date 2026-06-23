@@ -1,0 +1,49 @@
+{
+  "family_id": "invaders",
+  "topic": "games",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/games/invaders/",
+  "is_hero": false,
+  "description": "Space-Invaders clone on matrix LED.",
+  "files": [
+    {
+      "src": "invaders2.xml",
+      "md5": "ce6ba52e8292bac38e46782e90dd9ac3",
+      "blocks": 78,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "matrix_8x8",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "matrix_get",
+    "matrix_set_all",
+    "screen_fillcircle",
+    "screen_setcursor",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "invaders2.xml",
+      "stored_as": "xml/invaders2.xml",
+      "md5": "ce6ba52e8292bac38e46782e90dd9ac3",
+      "blocks": 78,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

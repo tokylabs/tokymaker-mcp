@@ -1,0 +1,5178 @@
+[
+  {
+    "family_id": "aes-arm",
+    "topic": "robotics-arm",
+    "secondary_topics": [
+      "vision-camera",
+      "iot",
+      "ar"
+    ],
+    "proposed_path": "projects/robotics/aes-arm/",
+    "is_hero": true,
+    "description": "AES robotic arm projects — calibration, positions, camera sorting, greenhouse and surgeon demos.",
+    "files": [
+      {
+        "src": "AES arm/Arm ball automatic robot.xml",
+        "md5": "5481ea97fee7686b7d103c37497cf8c7",
+        "blocks": 183,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "AES arm/green house _ iot.xml",
+        "md5": "c8baf5dae524e5b31d9d7e7ab7517c38",
+        "blocks": 178,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "AES arm/Ottoky Namaste door.xml",
+        "md5": "858af0997b89eb0279b0dea2525c096c",
+        "blocks": 97,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AES arm/positions.xml",
+        "md5": "fcb8d7e1b89471acbfafb89a6a936cc3",
+        "blocks": 91,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AES arm/camera cap sorting yellow.xml",
+        "md5": "6f88b26e826dfd737158739898099e88",
+        "blocks": 88,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AES arm/aes camera sorting (1).xml",
+        "md5": "8f3f20a3a17b8a9c422c471c69b4f34b",
+        "blocks": 77,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AES arm/calibration.xml",
+        "md5": "5fcf62bd9293f1cd9197b593955744f3",
+        "blocks": 55,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AES arm/surgeon bot.xml",
+        "md5": "0a46ea9762028ec6b170d3aae8ee387d",
+        "blocks": 27,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "basic"
+      },
+      {
+        "src": "AES arm/green_house_iot_AR.xml",
+        "md5": "70935bbfccdfe8900720f8fb3ab8ce69",
+        "blocks": 19,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "basic"
+      },
+      {
+        "src": "AES arm/door lights.xml",
+        "md5": "afdcf9a3c9805f16f97ce5c47a8dad1e",
+        "blocks": 12,
+        "author": "AES arm",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "ar",
+      "ar_iot",
+      "buttons",
+      "buzzer",
+      "iot",
+      "matrix_8x8",
+      "motor_output",
+      "motor_shield",
+      "neopixel",
+      "pixy_camera",
+      "screen",
+      "servo",
+      "touch",
+      "ultrasonic_sensor"
+    ],
+    "key_blocks": [
+      "ar_graph_update",
+      "ar_iotplatform_login",
+      "ar_position_3",
+      "ar_scale_3",
+      "ar_set_color",
+      "ar_showhide_axes",
+      "ar_text_update",
+      "clear_screen",
+      "dotdrv_init",
+      "iot_isconnected",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "isbuttonclicked",
+      "isbuttonpressing",
+      "istouchclicked",
+      "istouchpressing",
+      "muteout",
+      "output",
+      "outputState",
+      "outservo",
+      "pixy_init",
+      "pixy_ishasblockkind",
+      "pixy_setcamerabrightness",
+      "pixy_setlamp",
+      "pixy_updateblocks",
+      "playtone",
+      "print_screen",
+      "read_input",
+      "screen_draw_matrix8",
+      "screen_println",
+      "screen_settextsize",
+      "setserialrgb",
+      "ultrasonic_read",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "AES arm"
+    ],
+    "file_count": 10
+  },
+  {
+    "family_id": "ar-experiments",
+    "topic": "ar",
+    "secondary_topics": [],
+    "proposed_path": "projects/ar/ar-experiments/",
+    "is_hero": true,
+    "description": "Augmented-reality model/sphere/text experiments.",
+    "files": [
+      {
+        "src": "AR/text (2021_02_27 19_30_50 UTC).xml",
+        "md5": "42ba6ba5cdb401c3370e2413b5e4489c",
+        "blocks": 55,
+        "author": "AR",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AR/test_text (2021_02_27 19_30_50 UTC).xml",
+        "md5": "3d57c9702db9e4c4ed0262b3554d2074",
+        "blocks": 43,
+        "author": "AR",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AR/tests_ar_models_models (2021_02_27 19_30_50 UTC).xml",
+        "md5": "80a78e2609336e0e638c7b0cf2b7d7b7",
+        "blocks": 36,
+        "author": "AR",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "AR/artest (2) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "fea6c4a22a0f352869b944d23f9514ab",
+        "blocks": 24,
+        "author": "AR",
+        "version_note": "",
+        "complexity": "basic"
+      },
+      {
+        "src": "AR/AR test rotation (2021_02_27 19_30_50 UTC).xml",
+        "md5": "778abe6a6ff81ac35139b5523502ff2f",
+        "blocks": 20,
+        "author": "AR",
+        "version_note": "",
+        "complexity": "basic"
+      },
+      {
+        "src": "bugAR (2021_02_27 19_30_50 UTC).xml",
+        "md5": "88bf85cd8077e1bc035cf58409e859ec",
+        "blocks": 20,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      },
+      {
+        "src": "AR/ar_leo_v2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "a1a085ea9a78245b7477edbd7c23c5c4",
+        "blocks": 19,
+        "author": "AR",
+        "version_note": "v2",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [
+      "AR/AR test rotation (2021_02_27 23_47_17 UTC).xml"
+    ],
+    "hardware_modules": [
+      "ar"
+    ],
+    "key_blocks": [
+      "ar_box_update",
+      "ar_model_create",
+      "ar_model_update",
+      "ar_position_3",
+      "ar_position_set",
+      "ar_remove",
+      "ar_rotation_3",
+      "ar_rotation_set",
+      "ar_scale_3",
+      "ar_scale_set",
+      "ar_set_color",
+      "ar_showhide",
+      "ar_showhide_axes",
+      "ar_sphere_update",
+      "ar_text_create",
+      "ar_text_update"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "AR",
+      "root"
+    ],
+    "file_count": 7
+  },
+  {
+    "family_id": "ar-iot",
+    "topic": "ar",
+    "secondary_topics": [
+      "iot"
+    ],
+    "proposed_path": "projects/ar/ar-iot/",
+    "is_hero": true,
+    "description": "AR + IoT visualization demos.",
+    "files": [
+      {
+        "src": "AR/AR_GEG_conference (2021_02_27 19_30_50 UTC).xml",
+        "md5": "2610ab0ff9a47ba24382e47f22d6676c",
+        "blocks": 28,
+        "author": "AR",
+        "version_note": "",
+        "complexity": "basic"
+      },
+      {
+        "src": "AR/AR_pomodoro (2021_02_27 19_30_50 UTC).xml",
+        "md5": "ad3e270305b9297fbb12ff5da3d35ca2",
+        "blocks": 25,
+        "author": "AR",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "ar",
+      "ar_iot"
+    ],
+    "key_blocks": [
+      "ar_iotplatform_getdata",
+      "ar_iotplatform_login",
+      "ar_model_update",
+      "ar_position_3",
+      "ar_rotation_3",
+      "ar_scale_3",
+      "ar_set_color",
+      "ar_text_update"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "AR"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "asteroids",
+    "topic": "games",
+    "secondary_topics": [],
+    "proposed_path": "projects/games/asteroids/",
+    "is_hero": true,
+    "description": "Asteroids-style screen arcade game.",
+    "files": [
+      {
+        "src": "asteroids_ROB_Array.xml",
+        "md5": "dc9415e63849101c19c1728276c7858b",
+        "blocks": 139,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "arrays",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "print_screen",
+      "screen_drawcircle",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "avoid-the-wall",
+    "topic": "games",
+    "secondary_topics": [
+      "display-strip-led"
+    ],
+    "proposed_path": "projects/games/avoid-the-wall/",
+    "is_hero": true,
+    "description": "Avoid-the-wall side-scroller mini-game.",
+    "files": [
+      {
+        "src": "AvoidTheWall (2021_02_27 23_47_17 UTC).xml",
+        "md5": "24a585fd89bcc2a25c73e47fba863625",
+        "blocks": 196,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "istouchclicked",
+      "print_screen",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "brickbreaker",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/games/brickbreaker/",
+    "is_hero": true,
+    "description": "Brick-breaker (Arkanoid) game by tracy.",
+    "files": [
+      {
+        "src": "tracy/BrickBreaker_v2.1(1) (2021_02_27 23_47_17 UTC).xml",
+        "md5": "55f98d0caf6855692beafb3e54bf65b5",
+        "blocks": 1127,
+        "author": "tracy",
+        "version_note": "v2",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buttons",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "isbuttonclicked",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "tracy"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "camera-cccc",
+    "topic": "vision-camera",
+    "secondary_topics": [],
+    "proposed_path": "projects/vision/camera-cccc/",
+    "is_hero": true,
+    "description": "Pixy-camera color-classifier learning demo.",
+    "files": [
+      {
+        "src": "Leo/camerCCC_4.3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "a42684e9b72ef9b1dca3176f28fa8ee5",
+        "blocks": 77,
+        "author": "Leo",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [
+      "granada/camerCCC_4.3 (2021_02_27 19_30_50 UTC).xml"
+    ],
+    "hardware_modules": [
+      "neopixel",
+      "pixy_camera",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "pixy_getblockattr",
+      "pixy_init",
+      "pixy_ishasblockkind",
+      "pixy_setlamp",
+      "pixy_setled",
+      "pixy_updateblocks",
+      "print_screen",
+      "screen_fillcircle",
+      "screen_setcursor",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "Leo"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "camera-line-leo",
+    "topic": "vision-camera",
+    "secondary_topics": [
+      "robotics-wheels"
+    ],
+    "proposed_path": "projects/vision/camera-line-leo/",
+    "is_hero": true,
+    "description": "Pixy line-following with Leo's tuned parameters.",
+    "files": [
+      {
+        "src": "Leo/CamerLine_4.3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "34e2b953a8981b0c5c71568be6c934a0",
+        "blocks": 68,
+        "author": "Leo",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "neopixel",
+      "pixy_camera",
+      "pixy_camera_line",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "pixy_init",
+      "pixy_islinebarcode",
+      "pixy_islinevector",
+      "pixy_setdefaultturn",
+      "pixy_setlamp",
+      "pixy_setled",
+      "pixy_setnextturn",
+      "pixy_updatelinemainfeatures",
+      "print_screen",
+      "screen_drawline",
+      "screen_setcursor",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "Leo"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "chasing-ball",
+    "topic": "vision-camera",
+    "secondary_topics": [
+      "robotics-wheels"
+    ],
+    "proposed_path": "projects/vision/chasing-ball/",
+    "is_hero": true,
+    "description": "Pixy-camera ball-chasing robot.",
+    "files": [
+      {
+        "src": "Camera/Chasing/Chasing_2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "437013cd17fd6a218584aadcd02a59a2",
+        "blocks": 235,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Camera/Chasing/Chasing1 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "6d9fca297df474c97dd52102200b58bc",
+        "blocks": 229,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Camera/Chasing/Chasing_3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "971fe5a30d32cb79dce55cbdf3faa087",
+        "blocks": 187,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Ben/chasing ball (2021_02_27 19_30_50 UTC).xml",
+        "md5": "15c9f8bc7c752ebbaff022d5f5b4e25e",
+        "blocks": 186,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Camera/Follow the ballo/Follow the ball_1 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "96c2d90b5cc6fe6bd0a2387d7ef1db12",
+        "blocks": 175,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "motor_output",
+      "motor_shield",
+      "neopixel",
+      "pixy_camera",
+      "screen",
+      "servo",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "dotdrv_init",
+      "istouchclicked",
+      "output",
+      "outputState",
+      "outservo",
+      "pixy_getblockattr",
+      "pixy_init",
+      "pixy_ishasblockkind",
+      "pixy_setcamerabrightness",
+      "pixy_setlamp",
+      "pixy_updateblocks",
+      "print_screen",
+      "read_input",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "Ben",
+      "Camera"
+    ],
+    "file_count": 5
+  },
+  {
+    "family_id": "dvd-bouncer",
+    "topic": "art-decoration",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/art/dvd-bouncer/",
+    "is_hero": false,
+    "description": "Bouncing DVD-logo screensaver.",
+    "files": [
+      {
+        "src": "dvd player_bounce_not_finished.xml",
+        "md5": "1c4d6567570e5efd5a1eb69343e41c70",
+        "blocks": 66,
+        "author": "root",
+        "version_note": "incomplete",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "dvd player.xml",
+        "md5": "4cb0a1ad3785aae552a5f3c155ab7444",
+        "blocks": 45,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "print_screen",
+      "screen_drawcircle",
+      "screen_setcursor",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "etch-a-sketch",
+    "topic": "art-decoration",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/art/etch-a-sketch/",
+    "is_hero": false,
+    "description": "Etch-a-Sketch drawing toy with potentiometer/touch input.",
+    "files": [
+      {
+        "src": "Etch a Sketch (2021_02_27 19_30_50 UTC).xml",
+        "md5": "84d60409ed7f0ba10e39e7f4591d5600",
+        "blocks": 23,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "istouchpressing",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_setcursor",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "extreme-agility",
+    "topic": "games",
+    "secondary_topics": [],
+    "proposed_path": "projects/games/extreme-agility/",
+    "is_hero": false,
+    "description": "Reaction-time agility game.",
+    "files": [
+      {
+        "src": "Extreme Agility Game4 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "f82a62890a7f8c36496cbef5d5a8a81f",
+        "blocks": 37,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "istouchclicked",
+      "print_screen",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "fractal",
+    "topic": "art-decoration",
+    "secondary_topics": [],
+    "proposed_path": "projects/art/fractal/",
+    "is_hero": true,
+    "description": "Recursive fractal renderer on the screen.",
+    "files": [
+      {
+        "src": "tracy/Fractal4 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "0027c87c1b3f897f2554f9c9052dd980",
+        "blocks": 654,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "arrays",
+      "matrix_8x8",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "matrix_get",
+      "matrix_set_one",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_setcursor",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "tracy"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "gamepad-ballgame",
+    "topic": "games",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/games/gamepad-ballgame/",
+    "is_hero": true,
+    "description": "Ball game controlled with the gamepad.",
+    "files": [
+      {
+        "src": "gamepad/gamepad array 5.xml",
+        "md5": "eae75c76a05d4a57ae4cf053d6302e5c",
+        "blocks": 371,
+        "author": "gamepad",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Gamepad_ballgame (2021_02_27 19_30_50 UTC).xml",
+        "md5": "e6ca7d5fa8672b32c0006fbb8d0fafc0",
+        "blocks": 356,
+        "author": "root",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Game buttons (2021_02_27 23_47_17 UTC).xml",
+        "md5": "50743bea595ede6d7fd4c6046a890746",
+        "blocks": 234,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "game (5) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "c5c8ec53c82a10a9d5842d73914ff8e6",
+        "blocks": 226,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buttons",
+      "buzzer",
+      "matrix_8x8",
+      "motor_output",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "isbuttonclicked",
+      "istouchclicked",
+      "matrix_get",
+      "matrix_set_all",
+      "muteout",
+      "output",
+      "playtone",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "gamepad",
+      "root"
+    ],
+    "file_count": 4
+  },
+  {
+    "family_id": "grua",
+    "topic": "robotics-arm",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/robotics/grua/",
+    "is_hero": true,
+    "description": "3D-printed crane (grua) — gamepad-operated lifting arm.",
+    "files": [
+      {
+        "src": "3d printed robot grua basic remote operation.xml",
+        "md5": "5d944ac639cfced84df7aefb98a3fbec",
+        "blocks": 73,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "gamepad",
+      "motor_output",
+      "motor_shield",
+      "servo"
+    ],
+    "key_blocks": [
+      "dotdrv_init",
+      "isGamepadButtonClicked",
+      "isGamepadButtonPressing",
+      "output",
+      "outputState",
+      "outservo"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "heart-beat",
+    "topic": "educational-basics",
+    "secondary_topics": [
+      "sensors",
+      "audio-music"
+    ],
+    "proposed_path": "projects/educational/heart-beat/",
+    "is_hero": false,
+    "description": "Heartbeat sensor visualizer.",
+    "files": [
+      {
+        "src": "Heart_beat (2021_02_27 19_30_50 UTC).xml",
+        "md5": "b6d925bd08d595a9ed050eb855002588",
+        "blocks": 25,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buzzer",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "muteout",
+      "playtone",
+      "read_input",
+      "screen_drawPixel",
+      "screen_setcursor",
+      "update_screen"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "hypercube",
+    "topic": "display-strip-led",
+    "secondary_topics": [
+      "art-decoration"
+    ],
+    "proposed_path": "projects/display/hypercube/",
+    "is_hero": true,
+    "description": "Neopixel-driven LED hypercube animation.",
+    "files": [
+      {
+        "src": "hypercube.xml",
+        "md5": "b95460e133614f12e7f3c6abd41bbaee",
+        "blocks": 301,
+        "author": "root",
+        "version_note": "",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "neopixel"
+    ],
+    "key_blocks": [
+      "clrserialrgb",
+      "setserialrgb",
+      "updateserialrgb"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "invaders",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/games/invaders/",
+    "is_hero": false,
+    "description": "Space-Invaders clone on matrix LED.",
+    "files": [
+      {
+        "src": "invaders2.xml",
+        "md5": "ce6ba52e8292bac38e46782e90dd9ac3",
+        "blocks": 78,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "matrix_8x8",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "matrix_get",
+      "matrix_set_all",
+      "screen_fillcircle",
+      "screen_setcursor",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "iot-catiot",
+    "topic": "iot",
+    "secondary_topics": [
+      "robotics-arm"
+    ],
+    "proposed_path": "projects/iot/iot-catiot/",
+    "is_hero": false,
+    "description": "Cat-feeder IoT actuator demo.",
+    "files": [
+      {
+        "src": "catiot (1) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "681d583b7b3b772d13f69eee0c1fea98",
+        "blocks": 34,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "iot",
+      "neopixel",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "outservo",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "setserialrgb",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "iot-coffee",
+    "topic": "iot",
+    "secondary_topics": [],
+    "proposed_path": "projects/iot/iot-coffee/",
+    "is_hero": true,
+    "description": "Coffee-machine IoT demo (cloud-controlled appliance).",
+    "files": [
+      {
+        "src": "tracy/coffee_v9(1).xml",
+        "md5": "46721c17f6a766186ffb63bdcbb3ff7c",
+        "blocks": 2264,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "IOT coffee (2021_02_27 19_30_50 UTC).xml",
+        "md5": "e58c1d8edb18798f16996229877ef7e5",
+        "blocks": 74,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buttons",
+      "buzzer",
+      "iot",
+      "matrix_8x8",
+      "motor_output",
+      "neopixel",
+      "screen",
+      "touch",
+      "ultrasonic_sensor"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "isbuttonclicked",
+      "istouchclicked",
+      "istouchpressing",
+      "muteout",
+      "output",
+      "playnote",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_draw_matrix8",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "ultrasonic_read",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "root",
+      "tracy"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "iot-cortana",
+    "topic": "iot",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/iot/iot-cortana/",
+    "is_hero": true,
+    "description": "Cortana voice-assistant style cloud demo.",
+    "files": [
+      {
+        "src": "Tokycloud_plus_cortana_V1 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "23b21ae124cfd012dc9537fa0fd02d69",
+        "blocks": 380,
+        "author": "root",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "IOT_Cortana (2021_02_27 19_30_50 UTC).xml",
+        "md5": "64080bc7e28267316f2ffdfbf308db52",
+        "blocks": 21,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "iot",
+      "matrix_8x8",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "istouchclicked",
+      "matrix_get",
+      "matrix_set_all",
+      "print_screen",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "iot-fridge",
+    "topic": "iot",
+    "secondary_topics": [
+      "audio-music"
+    ],
+    "proposed_path": "projects/iot/iot-fridge/",
+    "is_hero": false,
+    "description": "Smart fridge IoT demo.",
+    "files": [
+      {
+        "src": "XCJ_fridge_2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "69b7a48451731cdef3ef9176d20407fe",
+        "blocks": 89,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buzzer",
+      "iot",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "muteout",
+      "playnote",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "iot-iss-tracker",
+    "topic": "iot",
+    "secondary_topics": [],
+    "proposed_path": "projects/iot/iot-iss-tracker/",
+    "is_hero": true,
+    "description": "International Space Station tracker via MQTT cloud feed.",
+    "files": [
+      {
+        "src": "Tokymaker_ISS_Makezine2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "118dc0b4f1633b8b67d0cba2c29c3eca",
+        "blocks": 49,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "IOT_ISS (2021_02_27 19_30_50 UTC).xml",
+        "md5": "9ea7fb7f21ecab5d76b1129a5f17918a",
+        "blocks": 47,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "iot",
+      "neopixel",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "outservo",
+      "print_screen",
+      "screen_println",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "iot-lamplight",
+    "topic": "iot",
+    "secondary_topics": [
+      "display-strip-led"
+    ],
+    "proposed_path": "projects/iot/iot-lamplight/",
+    "is_hero": false,
+    "description": "Smart lamp controlled via IoT.",
+    "files": [
+      {
+        "src": "IOT_LampLight (2021_02_27 19_30_50 UTC).xml",
+        "md5": "592145391a9c528579bff90c99685048",
+        "blocks": 37,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "iot",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "print_screen",
+      "read_input",
+      "setserialrgb",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "iot-money-cat",
+    "topic": "iot",
+    "secondary_topics": [
+      "robotics-arm"
+    ],
+    "proposed_path": "projects/iot/iot-money-cat/",
+    "is_hero": false,
+    "description": "Money cat (Maneki-neko) IoT-actuated arm by Miguel.",
+    "files": [
+      {
+        "src": "money cat miguel.xml",
+        "md5": "c5fb80e32af2f6f36d52b43e4e9e2df0",
+        "blocks": 76,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "outservo",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "iot-tim",
+    "topic": "iot",
+    "secondary_topics": [
+      "display-strip-led"
+    ],
+    "proposed_path": "projects/iot/iot-tim/",
+    "is_hero": false,
+    "description": "Tim IoT sensor uploader.",
+    "files": [
+      {
+        "src": "tim (2021_02_27 19_30_50 UTC).xml",
+        "md5": "96e3b8f748f2ed9b3d9bc08126c5b32d",
+        "blocks": 14,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "iot",
+      "neopixel"
+    ],
+    "key_blocks": [
+      "iot_isconnected",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "read_input",
+      "setserialrgb",
+      "wifi_set"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "iot-umbrella",
+    "topic": "iot",
+    "secondary_topics": [
+      "sensors"
+    ],
+    "proposed_path": "projects/iot/iot-umbrella/",
+    "is_hero": false,
+    "description": "Smart umbrella — rain-likelihood notifier.",
+    "files": [
+      {
+        "src": "IOT_Umbrella (2021_02_27 19_30_50 UTC).xml",
+        "md5": "108b2922fb09769e691d7c5f0a9f98e2",
+        "blocks": 36,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "iot",
+      "neopixel",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "outservo",
+      "print_screen",
+      "setserialrgb",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "iot-weather-luz-castelldefels",
+    "topic": "iot",
+    "secondary_topics": [
+      "display-strip-led"
+    ],
+    "proposed_path": "projects/iot/iot-weather-luz-castelldefels/",
+    "is_hero": false,
+    "description": "City light/weather monitor for Castelldefels — IoT data viz.",
+    "files": [
+      {
+        "src": "IOT Luz Castelldefels (2021_02_27 19_30_50 UTC).xml",
+        "md5": "07e20b5f54a0291bcd4647444ee6876a",
+        "blocks": 33,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "iot",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "outservo",
+      "print_screen",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "led-strip-effects",
+    "topic": "display-strip-led",
+    "secondary_topics": [
+      "art-decoration"
+    ],
+    "proposed_path": "projects/display/led-strip-effects/",
+    "is_hero": true,
+    "description": "Neopixel/serial-RGB light effects.",
+    "files": [
+      {
+        "src": "tracy/lightining5 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "f274bc6c55f0d5b37c3e3a5de3f9a6cb",
+        "blocks": 249,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "light effect Strip (2021_02_27 19_30_50 UTC).xml",
+        "md5": "76e7015c55fcb59c1569c523e4507df0",
+        "blocks": 81,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Iron man (2021_02_27 19_30_50 UTC).xml",
+        "md5": "0ac4e0da7100aced102fc93b5a22733e",
+        "blocks": 79,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Led Color Effect (2021_02_27 23_47_17 UTC).xml",
+        "md5": "c9e51010f52be23732297cec5f0602e1",
+        "blocks": 74,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "flowing+rainbow+led.xml",
+        "md5": "0f53bd109056c2641fd91ba56e609e45",
+        "blocks": 60,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "equalizer (2021_02_27 19_30_50 UTC).xml",
+        "md5": "a7bcee8227ebd571e6bd274d78d30673",
+        "blocks": 41,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Perfect_pink_Young (2021_02_27 19_30_50 UTC).xml",
+        "md5": "06894bdf1161f86df9a45f107d75cace",
+        "blocks": 37,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buttons",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "isbuttonclicked",
+      "print_screen",
+      "read_input",
+      "screen_drawline",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root",
+      "tracy"
+    ],
+    "file_count": 7
+  },
+  {
+    "family_id": "linefollower",
+    "topic": "vision-camera",
+    "secondary_topics": [
+      "robotics-wheels"
+    ],
+    "proposed_path": "projects/vision/linefollower/",
+    "is_hero": true,
+    "description": "Line follower robots — IR sensors and Pixy-camera variants.",
+    "files": [
+      {
+        "src": "linefollower/porche_intersection_signs_selfdriving (2021_02_27 19_30_50 UTC).xml",
+        "md5": "de9c436d8e6162a6dab893a9f2f4b2ab",
+        "blocks": 200,
+        "author": "linefollower",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Camera/linefollower (1) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "ec3df7cfc3a092679a8bd33945c0c310",
+        "blocks": 199,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Camera/Linefollower_Kp_DC_motors (2021_02_27 19_30_50 UTC).xml",
+        "md5": "55ce3131b1b9e68b2349ed21f6e15d21",
+        "blocks": 193,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Camera/linefollower (2021_02_27 19_30_50 UTC).xml",
+        "md5": "0a969899495c2113fdd1c4203ff2e312",
+        "blocks": 192,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "linefollower/Linefollower_IR_Kp_servo_motors (2021_02_27 19_30_50 UTC).xml",
+        "md5": "2c728a194442d4d45b155c398ca6e1b4",
+        "blocks": 169,
+        "author": "linefollower",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [
+      "linefollower/Linefollower_IR_Kp_DC_motors_ok (2021_02_27 19_30_50 UTC).xml",
+      "linefollower/Linefollower_IR_Kp_DC_motors_ok (2021_02_27 23_47_17 UTC).xml"
+    ],
+    "hardware_modules": [
+      "analog_input",
+      "gamepad",
+      "motor_output",
+      "motor_shield",
+      "neopixel",
+      "pixy_camera",
+      "pixy_camera_line",
+      "screen",
+      "servo",
+      "touch"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "clear_screen",
+      "dotdrv_init",
+      "isGamepadButtonClicked",
+      "istouchclicked",
+      "output",
+      "outputState",
+      "outservo",
+      "pixy_init",
+      "pixy_islinebarcode",
+      "pixy_islinevector",
+      "pixy_setdefaultturn",
+      "pixy_setlamp",
+      "pixy_setled",
+      "pixy_setnextturn",
+      "pixy_updatelinemainfeatures",
+      "print_screen",
+      "read_input",
+      "screen_drawline",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "Camera",
+      "linefollower"
+    ],
+    "file_count": 5
+  },
+  {
+    "family_id": "loop-fun",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/loop-fun/",
+    "is_hero": false,
+    "description": "Beginner loop tutorial example.",
+    "files": [
+      {
+        "src": "Loop for Fun (2021_02_27 19_30_50 UTC).xml",
+        "md5": "f636c28475db6dc870703eed45bc8740",
+        "blocks": 16,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "istouchclicked",
+      "print_screen",
+      "update_screen"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "lovemeter",
+    "topic": "educational-basics",
+    "secondary_topics": [
+      "sensors"
+    ],
+    "proposed_path": "projects/educational/lovemeter/",
+    "is_hero": false,
+    "description": "Touch-sensor love-meter gag project.",
+    "files": [
+      {
+        "src": "LoveMeter (2021_02_27 19_30_50 UTC).xml",
+        "md5": "2b2aa5a4e24fba66e15857dafdfc7c9d",
+        "blocks": 27,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "screen_drawline",
+      "screen_setcursor",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "matrix-led-art",
+    "topic": "display-matrix-led",
+    "secondary_topics": [
+      "art-decoration"
+    ],
+    "proposed_path": "projects/display/matrix-led-art/",
+    "is_hero": true,
+    "description": "Matrix-LED experiments: drawings, hearts, image storage.",
+    "files": [
+      {
+        "src": "tracy/logo (2021_02_27 19_30_50 UTC).xml",
+        "md5": "69a0b1f1fc24730e72a4e5704ce195fa",
+        "blocks": 1232,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "tracy/matrix_v3_drawings (2021_02_27 19_30_50 UTC).xml",
+        "md5": "85851e94d53bffc40feb86add36d1b60",
+        "blocks": 360,
+        "author": "tracy",
+        "version_note": "v3",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ben/TokyModules_LightLED8x8_4.2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "ab40f7d44738760183dbec7d591364cf",
+        "blocks": 188,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Community codes/Ben_LED_Matrix_map_Test (2021_02_27 19_30_50 UTC).xml",
+        "md5": "7f9cddda6b658488ffbe6991ac1b982c",
+        "blocks": 112,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "matrix (2) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "ae31e6de9351b199bc76a22d4a2952b0",
+        "blocks": 89,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Acelerometro Matriz (2021_02_27 19_30_50 UTC).xml",
+        "md5": "210a819c4d2fbf27027d10ab0f6f97cc",
+        "blocks": 83,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Matrix_Heart (2021_02_27 19_30_50 UTC).xml",
+        "md5": "1734fa277d8422ad3ca01a763d93190e",
+        "blocks": 82,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "ILoveLUX (2021_02_27 19_30_50 UTC).xml",
+        "md5": "2ef7a44a6a26be46cfb4dea3331b2f3f",
+        "blocks": 68,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "decoracion I love Toky matrix led.xml",
+        "md5": "0c81f1c542e2c5615b9da90a06f318b3",
+        "blocks": 68,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Matrix Screen Heart (2021_02_27 19_30_50 UTC).xml",
+        "md5": "f7b96617b9c2d938a4f3eba031867bef",
+        "blocks": 51,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Matrix_TESTS (2021_02_27 19_30_50 UTC).xml",
+        "md5": "e7a9604ce29dadd3c7a2ab893335d25b",
+        "blocks": 50,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "tracy/led_test2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "fad82f49d5b8d950072de090a8b732a3",
+        "blocks": 42,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Community codes/Matrix LED Image (2021_02_27 19_30_50 UTC).xml",
+        "md5": "902f30d6de319b503cd0bfd5165ed177",
+        "blocks": 39,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [
+      "Community codes/LED_Test (2021_02_27 19_30_50 UTC).xml"
+    ],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buttons",
+      "matrix_8x8",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "isbuttonclicked",
+      "matrix_get",
+      "matrix_set_all",
+      "matrix_set_one",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen",
+      "updateserialrgb"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben",
+      "Community codes",
+      "root",
+      "tracy"
+    ],
+    "file_count": 13
+  },
+  {
+    "family_id": "metal-body-remote-robot",
+    "topic": "robotics-wheels",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/robotics/metal-body-remote-robot/",
+    "is_hero": false,
+    "description": "Metal-bodied remote-controlled rover.",
+    "files": [
+      {
+        "src": "metal body remote robot.xml",
+        "md5": "8adff94bba2489335bcf9fd0204c22bb",
+        "blocks": 43,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "gamepad",
+      "motor_output",
+      "motor_shield"
+    ],
+    "key_blocks": [
+      "dotdrv_init",
+      "isGamepadButtonPressing",
+      "output",
+      "outputState"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "morse",
+    "topic": "audio-music",
+    "secondary_topics": [
+      "educational-basics"
+    ],
+    "proposed_path": "projects/audio/morse/",
+    "is_hero": true,
+    "description": "Morse emitter + receiver pair using buzzer/touch.",
+    "files": [
+      {
+        "src": "MORSE_RECEIVER (2021_02_27 19_30_50 UTC).xml",
+        "md5": "0aa1706c163f2a58f30009979f28e210",
+        "blocks": 81,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "MORSE EMITTER (2021_02_27 19_30_50 UTC).xml",
+        "md5": "71befa118191d43b1091d0bf9f0f46f3",
+        "blocks": 8,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buzzer",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "istouchpressing",
+      "muteout",
+      "playtone",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "music-box",
+    "topic": "audio-music",
+    "secondary_topics": [],
+    "proposed_path": "projects/audio/music-box/",
+    "is_hero": true,
+    "description": "Standalone music-box melody player.",
+    "files": [
+      {
+        "src": "Music-Box-11 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "83062e0c205d7432305e025834325caa",
+        "blocks": 143,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buzzer",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "muteout",
+      "playnote",
+      "print_screen",
+      "read_input",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "ottoky-arm",
+    "topic": "robotics-arm",
+    "secondary_topics": [],
+    "proposed_path": "projects/robotics/ottoky-arm/",
+    "is_hero": true,
+    "description": "Servo-driven robotic arm built on Ottoky platform.",
+    "files": [
+      {
+        "src": "arcCos (2021_02_27 19_30_50 UTC).xml",
+        "md5": "07db892ce3a87762bccd0ff3520283cb",
+        "blocks": 330,
+        "author": "root",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "andyarm (2021_02_27 19_30_50 UTC).xml",
+        "md5": "47099da94362e741ceadeadc60855b96",
+        "blocks": 39,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buttons",
+      "gamepad",
+      "motor_shield",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "clear_screen",
+      "dotdrv_init",
+      "isbuttonclicked",
+      "isbuttonpressing",
+      "outservo",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "screen_settextsize",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "ottoky-control-gamepad",
+    "topic": "controllers-gamepad",
+    "secondary_topics": [
+      "robotics-walker"
+    ],
+    "proposed_path": "projects/controllers/ottoky-control-gamepad/",
+    "is_hero": true,
+    "description": "Generic Ottoky-control gamepad mapping.",
+    "files": [
+      {
+        "src": "Ben/Ottoky control.xml",
+        "md5": "062f43f436203aebdeefa477a96e7e05",
+        "blocks": 32,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "gamepad",
+      "motor_shield",
+      "ottoky",
+      "servo"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "dotdrv_init",
+      "isGamepadButtonClicked",
+      "ottoky_move",
+      "outservo",
+      "read_input"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "ottoky-eyes",
+    "topic": "display-matrix-led",
+    "secondary_topics": [],
+    "proposed_path": "projects/display/ottoky-eyes/",
+    "is_hero": true,
+    "description": "Animated eyes/face for Ottoky head — screen drawings and servo blinks.",
+    "files": [
+      {
+        "src": "tracy/eyes_afterCam (2021_02_27 19_30_50 UTC).xml",
+        "md5": "7a659530d4601a6823aa2bb4704ee2db",
+        "blocks": 687,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "face/face 5.xml",
+        "md5": "adcdf684f710bdb354d08a807d522c00",
+        "blocks": 165,
+        "author": "face",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "parpado (2021_02_27 19_30_50 UTC).xml",
+        "md5": "366c4f7f8c77a5f6b17de8c585f4fa6f",
+        "blocks": 46,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "motor_shield",
+      "pixy_camera",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "dotdrv_init",
+      "outservo",
+      "pixy_getblockattr",
+      "pixy_init",
+      "pixy_ishasblockkind",
+      "pixy_setlamp",
+      "pixy_setled",
+      "pixy_updateblocks",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "face",
+      "root",
+      "tracy"
+    ],
+    "file_count": 3
+  },
+  {
+    "family_id": "ottoky-face-servo",
+    "topic": "robotics-walker",
+    "secondary_topics": [],
+    "proposed_path": "projects/robotics/ottoky-face-servo/",
+    "is_hero": true,
+    "description": "Soft-start / EMA filter servo experiments for Ottoky face.",
+    "files": [
+      {
+        "src": "face/servo motor soft-start + EMA filter - test.xml",
+        "md5": "966262a54f46ae706eb7c679458e7893",
+        "blocks": 191,
+        "author": "face",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "face/servo motor soft-start + EMA filter.xml",
+        "md5": "4edfad93621c73fdc7509773b7d202c3",
+        "blocks": 155,
+        "author": "face",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "motor_shield",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "dotdrv_init",
+      "outservo",
+      "read_input",
+      "screen_drawPixel",
+      "screen_setcursor",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "face"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "ottoky-walker",
+    "topic": "robotics-walker",
+    "secondary_topics": [
+      "audio-music"
+    ],
+    "proposed_path": "projects/robotics/ottoky-walker/",
+    "is_hero": true,
+    "description": "Otto-style biped walker robot programs (servo gait, ultrasonic).",
+    "files": [
+      {
+        "src": "tracy/otto_v2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "712a81b401b55b26b83d895b855e2052",
+        "blocks": 1870,
+        "author": "tracy",
+        "version_note": "v2",
+        "complexity": "complex"
+      },
+      {
+        "src": "granada/ottoky ben modified.xml",
+        "md5": "2bf20868777903baa384f83eed132975",
+        "blocks": 932,
+        "author": "granada",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ben/ottoky_ben_2021112_edited20231108.xml",
+        "md5": "aa7f85bb03c85b8197275938a734861d",
+        "blocks": 927,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "granada/ottoky ben.xml",
+        "md5": "e63acdf0c18a07feacf3d8c8940d799e",
+        "blocks": 927,
+        "author": "granada",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "ottoky wheels/ottoky wheels pomodoro + gamepad + arm.xml",
+        "md5": "56979ebd7d8312e5b989f83b6a73adbe",
+        "blocks": 683,
+        "author": "ottoky wheels",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "ottoky simple (6).xml",
+        "md5": "70485be6bb037366f8506f1a3b6f1b45",
+        "blocks": 558,
+        "author": "root",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "ottoky_emotions_motorshield_6.xml",
+        "md5": "8cc638f96750f988f9f7b33bc87fe2e8",
+        "blocks": 414,
+        "author": "root",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ottoky_v4 (2021_02_27 23_47_17 UTC).xml",
+        "md5": "e2acf2e73caab044a6944247a245a0f7",
+        "blocks": 244,
+        "author": "root",
+        "version_note": "v4",
+        "complexity": "advanced"
+      },
+      {
+        "src": "ottoky wheels/ottoky wheels 3.xml",
+        "md5": "6a16d09ac95e4501fa76366d67a801ec",
+        "blocks": 224,
+        "author": "ottoky wheels",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "TokyOtto_walk (3) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "45c2143442fe8914ac3a3fccb1d0d7fd",
+        "blocks": 207,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "OTToky (3) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "2ce323484331fbcfe0288a4ee9d50fb3",
+        "blocks": 193,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "tokyotto3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "7e85ce7bcce6fcb4c37f54aa395861de",
+        "blocks": 157,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "ottoky wheels/OTTOKY WHEELS simple 2.xml",
+        "md5": "e0871072047589cc657a2b1ab3f1621c",
+        "blocks": 85,
+        "author": "ottoky wheels",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "ottoky 2eyes (2021_02_27 19_30_50 UTC).xml",
+        "md5": "3b9b43d48b7c755847a962fa504294ca",
+        "blocks": 79,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "ottoky eye (2021_02_27 19_30_50 UTC).xml",
+        "md5": "4189cc0e0688b04d0172e32259375861",
+        "blocks": 67,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "granada/robot ottoky car granadabot.xml",
+        "md5": "199b465af3abc0ef3d0e5ce46cba65ac",
+        "blocks": 55,
+        "author": "granada",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "ottoky arm motorshield 1.xml",
+        "md5": "5d8498c01bb4e119a7209b6710aa574c",
+        "blocks": 34,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Ottoky control.xml",
+        "md5": "062f43f436203aebdeefa477a96e7e05",
+        "blocks": 32,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "ottoky wheels/OTTOKY WHEELS simple.xml",
+        "md5": "238d5628cd9782f283dd8bc64ed7f48f",
+        "blocks": 31,
+        "author": "ottoky wheels",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "ottoky lite.xml",
+        "md5": "2a42ddd76f160f5265b2796c0a2ea7da",
+        "blocks": 10,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buttons",
+      "buzzer",
+      "gamepad",
+      "iot",
+      "matrix_8x8",
+      "motor_output",
+      "motor_shield",
+      "neopixel",
+      "ottoky",
+      "pixy_camera",
+      "screen",
+      "servo",
+      "touch",
+      "ultrasonic_sensor"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "clear_screen",
+      "clrserialrgb",
+      "dotdrv_init",
+      "iot_isconnected",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "isGamepadButtonClicked",
+      "isGamepadButtonPressing",
+      "isbuttonclicked",
+      "istouchclicked",
+      "istouchpressing",
+      "matrix_get",
+      "matrix_set_all",
+      "muteout",
+      "ottoky_init",
+      "ottoky_move",
+      "outputState",
+      "outservo",
+      "pixy_getblockattr",
+      "pixy_init",
+      "pixy_ishasblockkind",
+      "pixy_setlamp",
+      "pixy_setled",
+      "pixy_updateblocks",
+      "playnote",
+      "playtone",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_draw_matrix8",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_paint_image",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "ultrasonic_read",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben",
+      "granada",
+      "ottoky wheels",
+      "root",
+      "tracy"
+    ],
+    "file_count": 20
+  },
+  {
+    "family_id": "pid-exercise",
+    "topic": "educational-basics",
+    "secondary_topics": [
+      "vision-camera"
+    ],
+    "proposed_path": "projects/educational/pid-exercise/",
+    "is_hero": true,
+    "description": "PID-control exercise by Ben using the Pixy camera.",
+    "files": [
+      {
+        "src": "Ben/PID_exercise_4.9_OK (2021_02_27 19_30_50 UTC).xml",
+        "md5": "6f5e999529fe8956891691a38e0efe63",
+        "blocks": 155,
+        "author": "Ben",
+        "version_note": "OK / working",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "neopixel",
+      "pixy_camera",
+      "screen",
+      "servo",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "istouchclicked",
+      "outservo",
+      "pixy_getblockattr",
+      "pixy_init",
+      "pixy_ishasblockkind",
+      "pixy_setcamerabrightness",
+      "pixy_setlamp",
+      "pixy_updateblocks",
+      "print_screen",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "plotter",
+    "topic": "art-decoration",
+    "secondary_topics": [
+      "sensors"
+    ],
+    "proposed_path": "projects/art/plotter/",
+    "is_hero": true,
+    "description": "Pen-plotter / screen plotter and clap-light plotter demos.",
+    "files": [
+      {
+        "src": "plotter micro 2022.xml",
+        "md5": "3466db45cd3e37904afe474ccac3a180",
+        "blocks": 82,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "plotter dots (2021_02_27 19_30_50 UTC).xml",
+        "md5": "7fff01928708383c730e0c83881639fb",
+        "blocks": 57,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "plotter (2021_02_27 19_30_50 UTC).xml",
+        "md5": "9f4c482e446d036e12d231091458925f",
+        "blocks": 56,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Plotter_clap_Led (2021_02_27 19_30_50 UTC).xml",
+        "md5": "7d95a37d5cc713decebee1c9c3b9f93a",
+        "blocks": 46,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Plot_acceleration (2021_02_27 19_30_50 UTC).xml",
+        "md5": "e7076bc8aab9fb874918918afa0bafce",
+        "blocks": 25,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "motor_output",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "output",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawline",
+      "screen_setcursor",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 5
+  },
+  {
+    "family_id": "pomodoro",
+    "topic": "clock-timer",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/clock-timer/pomodoro/",
+    "is_hero": true,
+    "description": "Pomodoro timer variants.",
+    "files": [
+      {
+        "src": "pomodoro/pomodoro_javier (5) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "85ede679840b5210672ddee5327f6d09",
+        "blocks": 560,
+        "author": "pomodoro",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "pomodoro/pomodoro_tokymaker2 (4) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "08a35f9873ffc728933d12a128de2fbf",
+        "blocks": 223,
+        "author": "pomodoro",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "buzzer",
+      "iot",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "istouchclicked",
+      "istouchpressing",
+      "muteout",
+      "playnote",
+      "print_screen",
+      "screen_drawcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "pomodoro"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "rover-jiji",
+    "topic": "robotics-wheels",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/robotics/rover-jiji/",
+    "is_hero": false,
+    "description": "Toverjiji wheeled rover by gamepad.",
+    "files": [
+      {
+        "src": "rover/toverjiji1 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "48f6818cd9e9f6e35f7378ad11f4f1e3",
+        "blocks": 74,
+        "author": "rover",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "gamepad",
+      "servo"
+    ],
+    "key_blocks": [
+      "isGamepadButtonClicked",
+      "outservo"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "rover"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "self-driving-porche",
+    "topic": "vision-camera",
+    "secondary_topics": [
+      "robotics-wheels"
+    ],
+    "proposed_path": "projects/vision/self-driving-porche/",
+    "is_hero": true,
+    "description": "Self-driving porche-style intersection/sign detection.",
+    "files": [
+      {
+        "src": "Camera/porche_intersection_signs_selfdriving (2021_02_27 19_30_50 UTC).xml",
+        "md5": "de9c436d8e6162a6dab893a9f2f4b2ab",
+        "blocks": 200,
+        "author": "Camera",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "gamepad",
+      "motor_output",
+      "motor_shield",
+      "neopixel",
+      "pixy_camera",
+      "pixy_camera_line",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "clear_screen",
+      "dotdrv_init",
+      "isGamepadButtonClicked",
+      "output",
+      "outputState",
+      "outservo",
+      "pixy_init",
+      "pixy_islinebarcode",
+      "pixy_islinevector",
+      "pixy_setdefaultturn",
+      "pixy_setlamp",
+      "pixy_setled",
+      "pixy_setnextturn",
+      "pixy_updatelinemainfeatures",
+      "print_screen",
+      "screen_drawline",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "Camera"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "song-starwars",
+    "topic": "audio-music",
+    "secondary_topics": [],
+    "proposed_path": "projects/audio/song-starwars/",
+    "is_hero": true,
+    "description": "Star Wars theme played through buzzer.",
+    "files": [
+      {
+        "src": "tracy/songStarwars.xml",
+        "md5": "de7841c5a6eaf269fc5dc464827b0e0b",
+        "blocks": 58,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "buzzer"
+    ],
+    "key_blocks": [
+      "playnote"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "tracy"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "sound-frequencies-module",
+    "topic": "educational-basics",
+    "secondary_topics": [
+      "audio-music"
+    ],
+    "proposed_path": "projects/educational/sound-frequencies-module/",
+    "is_hero": true,
+    "description": "Sound-frequencies demo module by Ben.",
+    "files": [
+      {
+        "src": "Ben/TokyModules_GetSoundFrequencies_4.2 (2021_02_27 23_47_17 UTC).xml",
+        "md5": "6aa612e1e68b7ef7617ab7c5e782d6ef",
+        "blocks": 739,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "buzzer"
+    ],
+    "key_blocks": [
+      "playnote"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "space-camp-rover",
+    "topic": "robotics-wheels",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/robotics/space-camp-rover/",
+    "is_hero": false,
+    "description": "Online Space Camp 2022 rover robot.",
+    "files": [
+      {
+        "src": "online space camp 2022 rover.xml",
+        "md5": "95938b46b6d0ae28871e1f204633c292",
+        "blocks": 67,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "gamepad",
+      "motor_output",
+      "motor_shield",
+      "servo"
+    ],
+    "key_blocks": [
+      "dotdrv_init",
+      "isGamepadButtonClicked",
+      "isGamepadButtonPressing",
+      "output",
+      "outputState",
+      "outservo"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "splash",
+    "topic": "art-decoration",
+    "secondary_topics": [],
+    "proposed_path": "projects/art/splash/",
+    "is_hero": true,
+    "description": "Splash screen intro animation.",
+    "files": [
+      {
+        "src": "tracy/Splash1 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "a9c9044d76af3ef7529047ead9efa193",
+        "blocks": 194,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "print_screen",
+      "screen_drawPixel",
+      "screen_drawline",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "tracy"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "stepper-motor",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/stepper-motor/",
+    "is_hero": false,
+    "description": "4-pole stepper motor driver example.",
+    "files": [
+      {
+        "src": "stepper motor 4 poles.xml",
+        "md5": "102747642ff6fd91582e0b28809cb92b",
+        "blocks": 51,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "motor_output",
+      "motor_shield"
+    ],
+    "key_blocks": [
+      "dotdrv_init",
+      "output",
+      "outputState"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "telepresence-robot",
+    "topic": "robotics-wheels",
+    "secondary_topics": [
+      "iot"
+    ],
+    "proposed_path": "projects/robotics/telepresence-robot/",
+    "is_hero": true,
+    "description": "Remote-controlled telepresence robot.",
+    "files": [
+      {
+        "src": "telepresence robot 4 (1).xml",
+        "md5": "ca0dd6d820719c54f64b1bdca3b5295c",
+        "blocks": 124,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "iot",
+      "motor_output",
+      "motor_shield",
+      "servo"
+    ],
+    "key_blocks": [
+      "dotdrv_init",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "output",
+      "outputState",
+      "outservo",
+      "wifi_set"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "timer-utility",
+    "topic": "clock-timer",
+    "secondary_topics": [],
+    "proposed_path": "projects/clock-timer/timer-utility/",
+    "is_hero": false,
+    "description": "Simple countdown timer screen demo.",
+    "files": [
+      {
+        "src": "dutyCheck (2021_02_27 19_30_50 UTC).xml",
+        "md5": "54dc21f1f8d3cb712d55f591b07b1c7f",
+        "blocks": 77,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "timer (2021_02_27 19_30_50 UTC).xml",
+        "md5": "fb8d97a987892b43a2e1e6aa98d0ac0e",
+        "blocks": 28,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "motor_output",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "output",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "tokybird",
+    "topic": "games",
+    "secondary_topics": [
+      "display-strip-led",
+      "audio-music"
+    ],
+    "proposed_path": "projects/games/tokybird/",
+    "is_hero": true,
+    "description": "Flappy-Bird-style game with LED strip and tone feedback.",
+    "files": [
+      {
+        "src": "tokybird3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "edd224f65948bdf64c67e4a726193937",
+        "blocks": 299,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Community codes/TokyBird_Sept15 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "4571b8f553948f68d013948718a6fabe",
+        "blocks": 249,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buzzer",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "istouchclicked",
+      "muteout",
+      "playnote",
+      "read_input",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_setcursor",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "Community codes",
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "tokybot-light-follower",
+    "topic": "robotics-wheels",
+    "secondary_topics": [
+      "sensors"
+    ],
+    "proposed_path": "projects/robotics/tokybot-light-follower/",
+    "is_hero": false,
+    "description": "Light-seeking robot using analog sensors and servos.",
+    "files": [
+      {
+        "src": "Tokybot_light_follower (2021_02_27 19_30_50 UTC).xml",
+        "md5": "c7329727b70735310b3bb0f3db637a5d",
+        "blocks": 21,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "outservo",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "update_screen"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokybot-merchandising",
+    "topic": "robotics-wheels",
+    "secondary_topics": [],
+    "proposed_path": "projects/robotics/tokybot-merchandising/",
+    "is_hero": true,
+    "description": "Tokybot promo/merchandising demo and ancillary tokybot small projects.",
+    "files": [
+      {
+        "src": "tokybot/remote_slider_and_buttons (2021_02_27 19_30_50 UTC).xml",
+        "md5": "cfcb4556076b4e23e012df67948071f4",
+        "blocks": 107,
+        "author": "tokybot",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "tokybot/tokydroid_jiji_ok (2021_02_27 19_30_50 UTC).xml",
+        "md5": "d6f93f5cad48ce393e38c27f5be12301",
+        "blocks": 70,
+        "author": "tokybot",
+        "version_note": "OK / working",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "tokybot/remote (1) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "585e5cc12ead9dbbf2b111773329592b",
+        "blocks": 31,
+        "author": "tokybot",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "TokyBot_merchandising (2021_02_27 19_30_50 UTC).xml",
+        "md5": "e05866d35cc18ef914759b8f9b0046a1",
+        "blocks": 26,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "gamepad",
+      "screen",
+      "servo",
+      "touch"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "clear_screen",
+      "isGamepadButtonClicked",
+      "isGamepadButtonPressing",
+      "istouchclicked",
+      "outservo",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_setcursor",
+      "screen_settextsize",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root",
+      "tokybot"
+    ],
+    "file_count": 4
+  },
+  {
+    "family_id": "tokybot-weather-station",
+    "topic": "iot",
+    "secondary_topics": [
+      "sensors"
+    ],
+    "proposed_path": "projects/iot/tokybot-weather-station/",
+    "is_hero": true,
+    "description": "Tokybot IoT weather station — temperature/humidity via MQTT.",
+    "files": [
+      {
+        "src": "IOT_Toky_weather_norain (2021_02_27 19_30_50 UTC).xml",
+        "md5": "91a4314683cb38dae9462a59219f8a83",
+        "blocks": 269,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "IOT_Toky_weather (7) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "0380b3e3fd3eddc6211dc48630bc3fdb",
+        "blocks": 185,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Tokybot_iot_weather_station (2021_02_27 19_30_50 UTC).xml",
+        "md5": "6a37c618c6cb33f6a39110a2e9e3ffc3",
+        "blocks": 75,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buzzer",
+      "iot",
+      "matrix_8x8",
+      "neopixel",
+      "screen",
+      "servo",
+      "touch",
+      "ultrasonic_sensor"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "istouchclicked",
+      "matrix_get",
+      "matrix_set_all",
+      "muteout",
+      "outservo",
+      "playnote",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_setcursor",
+      "setserialrgb",
+      "ultrasonic_read",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root"
+    ],
+    "file_count": 3
+  },
+  {
+    "family_id": "tokyclock",
+    "topic": "clock-timer",
+    "secondary_topics": [
+      "display-strip-led"
+    ],
+    "proposed_path": "projects/clock-timer/tokyclock/",
+    "is_hero": true,
+    "description": "Display clock with neopixel/screen output.",
+    "files": [
+      {
+        "src": "Ben/TokyClock_v5_Sept9_Final_4.3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "37fef5b15433499f07c3f95c9c6520eb",
+        "blocks": 2219,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buttons",
+      "matrix_8x8",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "isbuttonclicked",
+      "istouchclicked",
+      "matrix_get",
+      "matrix_set_all",
+      "matrix_set_one",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokyconnect",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/games/tokyconnect/",
+    "is_hero": true,
+    "description": "Connect-Four/Connect-Five board games on the LED matrix.",
+    "files": [
+      {
+        "src": "Ben/TokyConnect5_v5_2019June9d_FinalBuild_4.2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "74b0daf90b0d6a80a412937fe79843c7",
+        "blocks": 3541,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokyConnect4_Jan27 (1)(1) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "55abfaa586074dfdb4a8916d746ea68e",
+        "blocks": 3151,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [
+      "Community codes/TokyConnect4_Jan27 (1)(1) (2021_02_27 23_47_17 UTC).xml"
+    ],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "motor_output",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "istouchclicked",
+      "output",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben",
+      "Community codes"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "tokyfarm",
+    "topic": "iot",
+    "secondary_topics": [
+      "sensors"
+    ],
+    "proposed_path": "projects/iot/tokyfarm/",
+    "is_hero": true,
+    "description": "Connected farm/greenhouse demo with sensors and IoT.",
+    "files": [
+      {
+        "src": "TokyFarm (2) (2021_02_27 23_47_17 UTC).xml",
+        "md5": "54545ef1bc2fb199a10b90b4f0b948f6",
+        "blocks": 80,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "motor_output",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "output",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokyhero",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led",
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/games/tokyhero/",
+    "is_hero": true,
+    "description": "Tokyhero music/rhythm game and color-matching variants (LED matrix).",
+    "files": [
+      {
+        "src": "tokyhero_map_color_arraylinked_no_ok (2021_02_27 19_30_50 UTC).xml",
+        "md5": "422d8eb96c542909d3139df87f5e8c03",
+        "blocks": 1192,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "complex"
+      },
+      {
+        "src": "tokyhero_map_colours_ok (2021_02_27 19_30_50 UTC).xml",
+        "md5": "d1d5f3e90450bad5ecd7c13a9c57dfd3",
+        "blocks": 1170,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "complex"
+      },
+      {
+        "src": "tokyhero_mod_array_OK (2021_02_27 19_30_50 UTC).xml",
+        "md5": "f90553840e7942a5fdf519548e78bcac",
+        "blocks": 256,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "advanced"
+      },
+      {
+        "src": "tokyhero_map_one_colour_ok (2021_02_27 19_30_50 UTC).xml",
+        "md5": "aab27cd6233b9d6fa708326673483b93",
+        "blocks": 204,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "advanced"
+      },
+      {
+        "src": "tokyhero_mod_plus_array_2colors_no_OK (2021_02_27 19_30_50 UTC).xml",
+        "md5": "0ee610dc0dfda9c88cf998def3e3821f",
+        "blocks": 136,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "advanced"
+      },
+      {
+        "src": "tokyhero_mod_LED_OK (2021_02_27 19_30_50 UTC).xml",
+        "md5": "9b9f9036726a62ed8aec5129cdc2124f",
+        "blocks": 116,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "advanced"
+      },
+      {
+        "src": "tokyhero_mod_plus_array_OK (2021_02_27 19_30_50 UTC).xml",
+        "md5": "f0dfc95d1d3f572508f6b52c1787fb41",
+        "blocks": 83,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "tokyhero_map_no_OK (2021_02_27 19_30_50 UTC).xml",
+        "md5": "a94d0f30660acbfc4e8f905c10dd5494",
+        "blocks": 54,
+        "author": "root",
+        "version_note": "OK / working",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "tokyhero5 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "5175c2550f296e1da004b1364539ca3f",
+        "blocks": 28,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [
+      "tokyhero_mod_plus_array_2colors_no_OK (2021_02_27 23_47_17 UTC).xml"
+    ],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "istouchclicked",
+      "istouchpressing",
+      "print_screen",
+      "read_input",
+      "screen_fillcircle",
+      "screen_setcursor",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "root"
+    ],
+    "file_count": 9
+  },
+  {
+    "family_id": "tokyiot-demo",
+    "topic": "iot",
+    "secondary_topics": [],
+    "proposed_path": "projects/iot/tokyiot-demo/",
+    "is_hero": true,
+    "description": "Compact 40-block IoT dashboard sample (publish + subscribe + actuate).",
+    "files": [
+      {
+        "src": "TokyIot_demo (2021_02_27 23_47_17 UTC).xml",
+        "md5": "6434c03c3fc2bac8e5292e93fd649251",
+        "blocks": 40,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [
+      "Mini-Projects-to-Start-5.xml"
+    ],
+    "hardware_modules": [
+      "analog_input",
+      "iot",
+      "motor_output",
+      "ultrasonic_sensor"
+    ],
+    "key_blocks": [
+      "wifi_set",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "iotplatform_getdata",
+      "iot_isconnected",
+      "read_input",
+      "output",
+      "ultrasonic_read"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1,
+    "removed_files": [
+      {
+        "stored_as": "xml/mini-projects-to-start-5.xml",
+        "md5": "3b7644680db27def0a20555f31307862",
+        "blocks": 126,
+        "relocated_to": "projects/educational/mini-projects-to-start/xml/mini-projects-to-start-5.xml",
+        "reason": "Contains zero IoT blocks; Phase-3 audit identified it as an educational-basics sampler, not an IoT example."
+      },
+      {
+        "stored_as": "xml/mini_iot_projects_to_start.xml",
+        "md5": "0656357418f30eda1d0c9704fa035bbc",
+        "blocks": 109,
+        "relocated_to": "projects/iot/mini-iot-projects-to-start/xml/mini-iot-projects-to-start.xml",
+        "reason": "Canonical Adafruit-IO starter pack — promoted to its own hero family."
+      },
+      {
+        "stored_as": "xml/iot-examples-to-start.xml",
+        "md5": "cf23f56afb324b9eb16fcb7fe117ac76",
+        "blocks": 109,
+        "relocated_to": null,
+        "reason": "Near-byte-identical sibling of mini_iot_projects_to_start.xml (diff was only: sub-project #1 disabled-state, one timer period 4 vs 5, one comment-box height). Dropped as duplicate; documented in projects/iot/mini-iot-projects-to-start/manifest.json duplicates_to_drop[]."
+      }
+    ]
+  },
+  {
+    "family_id": "tokyjukebox",
+    "topic": "audio-music",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/audio/tokyjukebox/",
+    "is_hero": true,
+    "description": "Christmas-song jukebox with melody playback.",
+    "files": [
+      {
+        "src": "Ben/TokyJukeBox_v5_ChristmasSong_20191221 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "e1aa087110f49d3e102d5f17a976b167",
+        "blocks": 1505,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "arrays",
+      "buzzer",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "playnote",
+      "playtone",
+      "print_screen",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokymaker-v2-demo",
+    "topic": "educational-basics",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/educational/tokymaker-v2-demo/",
+    "is_hero": true,
+    "description": "Tokymaker v2 hardware showcase by tracy.",
+    "files": [
+      {
+        "src": "tracy/TokyMaker_v2_2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "b69b0ac07e75583bfc3a6f7f9f3d23cc",
+        "blocks": 1585,
+        "author": "tracy",
+        "version_note": "v2",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "arrays",
+      "buttons",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "isbuttonclicked",
+      "print_screen",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_setcursor",
+      "screen_settextsize",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "tracy"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokymodules-tutorials",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/tokymodules-tutorials/",
+    "is_hero": true,
+    "description": "Ben's TokyModules tutorial mini-programs: arrays, LED 8x8, game base, sound freq.",
+    "files": [
+      {
+        "src": "Ben/TokyModules_TokyGame_Base_4.2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "81b48d183c015d963dec809331238757",
+        "blocks": 518,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ben/TokyModules_ReadandWriteFromArray_4.2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "c68d45d8449bd799a5b789c98608c199",
+        "blocks": 360,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "tokymole",
+    "topic": "games",
+    "secondary_topics": [
+      "iot",
+      "audio-music"
+    ],
+    "proposed_path": "projects/games/tokymole/",
+    "is_hero": true,
+    "description": "Whack-a-mole style game with IoT scoreboard.",
+    "files": [
+      {
+        "src": "Ben/TokyMole_v5_Sept10c_4.3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "3da304e7c2df34f4503a18cb806e9edf",
+        "blocks": 1055,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buzzer",
+      "iot",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "muteout",
+      "playnote",
+      "playtone",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokypet",
+    "topic": "robotics-walker",
+    "secondary_topics": [
+      "educational-basics"
+    ],
+    "proposed_path": "projects/robotics/tokypet/",
+    "is_hero": true,
+    "description": "Tokypet quadruped/walker — xy interpolation and walking experiments.",
+    "files": [
+      {
+        "src": "Tokypet/tokypet_xy_8 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "13850c0b833e46004cca13615e618540",
+        "blocks": 390,
+        "author": "Tokypet",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Tokypet/tokypet_xy_interpolation (4) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "35237689b75f46eab7b2e26e8769a97a",
+        "blocks": 369,
+        "author": "Tokypet",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Tokypet/tokypet_xy (2021_02_27 19_30_50 UTC).xml",
+        "md5": "72c5e850ef4fa6bfb5c259c28bd00e38",
+        "blocks": 264,
+        "author": "Tokypet",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Tokypet/tokypet_firstdegree_table (4) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "9f51b35918a80dabaeff8b548427eae8",
+        "blocks": 202,
+        "author": "Tokypet",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Ben/tokypet_firstdegree_table (1) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "270a2eba1cb1237cad0ed7ea557c1911",
+        "blocks": 181,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Tokypet/tokypet_walking_3_not_done (2021_02_27 19_30_50 UTC).xml",
+        "md5": "15f963f4cb933d94e2be0b42604a36d7",
+        "blocks": 107,
+        "author": "Tokypet",
+        "version_note": "incomplete",
+        "complexity": "advanced"
+      },
+      {
+        "src": "Tokypet/TokyPet_corriendo (2021_02_27 19_30_50 UTC).xml",
+        "md5": "5ab5e9cbeb21e3cbbf9f1387707d5a3f",
+        "blocks": 61,
+        "author": "Tokypet",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "gamepad",
+      "motor_shield",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "clear_screen",
+      "dotdrv_init",
+      "outservo",
+      "print_screen",
+      "read_input",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben",
+      "Tokypet"
+    ],
+    "file_count": 7
+  },
+  {
+    "family_id": "tokypixy-tankhunter",
+    "topic": "vision-camera",
+    "secondary_topics": [
+      "robotics-wheels"
+    ],
+    "proposed_path": "projects/vision/tokypixy-tankhunter/",
+    "is_hero": true,
+    "description": "Pixy-camera-guided tank hunter robot.",
+    "files": [
+      {
+        "src": "Ben/TokyPixy_v5_TankHunter_20191117 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "df1390f9d86071aa5449671e880c32b9",
+        "blocks": 533,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "motor_output",
+      "motor_shield",
+      "neopixel",
+      "pixy_camera",
+      "screen",
+      "servo",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "dotdrv_init",
+      "istouchclicked",
+      "output",
+      "outputState",
+      "outservo",
+      "pixy_getblockattr",
+      "pixy_init",
+      "pixy_ishasblockkind",
+      "pixy_setcamerabrightness",
+      "pixy_setlamp",
+      "pixy_updateblocks",
+      "print_screen",
+      "screen_println",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokypong",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led",
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/games/tokypong/",
+    "is_hero": true,
+    "description": "Pong-style paddle games — multiple authors, includes LED-matrix and screen versions.",
+    "files": [
+      {
+        "src": "tracy/pong2.8_4.2 (2021_02_27 23_47_17 UTC).xml",
+        "md5": "d2e5b686197cb3b0e3584c0bab6f44f5",
+        "blocks": 3254,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "tracy/pong_20 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "96f00513e54737b79a1b2e624af0e283",
+        "blocks": 1772,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "tracy/TokyPongLED_v1.0 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "90fd66161e14286d973774312b5888c3",
+        "blocks": 1054,
+        "author": "tracy",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokyPong_May19 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "dc1037dc6f57804bc368e348a811fe00",
+        "blocks": 482,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokyPong_V2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "1c6fdafd9cc40e949e1bb09a78bf2bfe",
+        "blocks": 481,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "loco pong 2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "69bbc6e4195da0610ca045a299c48f0b",
+        "blocks": 132,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [
+      "Community codes/TokyPong_v2a (2021_02_27 19_30_50 UTC).xml",
+      "Community codes/TokyPong_V2 (2021_02_27 23_47_17 UTC).xml"
+    ],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "iot",
+      "matrix_8x8",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "istouchclicked",
+      "matrix_get",
+      "matrix_set_all",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Community codes",
+      "root",
+      "tracy"
+    ],
+    "file_count": 6
+  },
+  {
+    "family_id": "tokyroomba",
+    "topic": "robotics-wheels",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/robotics/tokyroomba/",
+    "is_hero": true,
+    "description": "Roomba-like vacuum robot controlled by Tokymaker gamepad.",
+    "files": [
+      {
+        "src": "Ben/TokyRoomba_v4_Mar10 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "713ffbaeffbfcef9907d0f2c03346f5b",
+        "blocks": 254,
+        "author": "Ben",
+        "version_note": "v4",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "gamepad",
+      "neopixel",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "GamepadSliderInput",
+      "clear_screen",
+      "isGamepadButtonClicked",
+      "isGamepadButtonPressing",
+      "outservo",
+      "print_screen",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "Ben"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokysnake",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led",
+      "display-strip-led",
+      "iot"
+    ],
+    "proposed_path": "projects/games/tokysnake/",
+    "is_hero": true,
+    "description": "Classic Snake game on Tokymaker, evolving versions including IoT score posting and matrix LED variants.",
+    "files": [
+      {
+        "src": "Community codes/TokySnake_iotv3_nov3a (2021_02_27 19_30_50 UTC).xml",
+        "md5": "201a893b96d820a52ed2018af3d25c49",
+        "blocks": 2643,
+        "author": "Community codes",
+        "version_note": "v3",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokySnake_iotv3_IN4_Nov02 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "ead8887bd64346bb33a3ce6a1f491830",
+        "blocks": 2631,
+        "author": "Community codes",
+        "version_note": "v3",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokySnake_iotv3_Oct18 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "e508750d7dd0e27154eae31c1d1f4572",
+        "blocks": 2631,
+        "author": "Community codes",
+        "version_note": "v3",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokySnake_Final_forV3iot_Sept27 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "97f6ac42c101c1f0ce46c71e662bf80c",
+        "blocks": 2618,
+        "author": "Community codes",
+        "version_note": "final build",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ben/TokySnake_v5_20220429.xml",
+        "md5": "46914c3d0b231de6f514c49d871fa661",
+        "blocks": 2566,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      },
+      {
+        "src": "granada/snake.xml",
+        "md5": "e95b32d41f6d2af158172656d36ecabc",
+        "blocks": 2566,
+        "author": "granada",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ben/TokySnake_v5_20220425 (1).xml",
+        "md5": "9c435dccb19e47d37c368f184f52cb82",
+        "blocks": 2565,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokySnake_Final_forV3_Sept25 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "984afe34a5d22f480c7a36697eef4395",
+        "blocks": 2556,
+        "author": "Community codes",
+        "version_note": "final build",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokySnake_Final_forV3_Sept21 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "2eb33a87769fbce8c770e4b403758ad3",
+        "blocks": 2552,
+        "author": "Community codes",
+        "version_note": "final build",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokySnake_Final_forV3 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "4f57ab361daa22928ca2b61242f44f24",
+        "blocks": 2527,
+        "author": "Community codes",
+        "version_note": "final build",
+        "complexity": "complex"
+      },
+      {
+        "src": "Community codes/TokySnake_Final_forV3_Sept20 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "4a9fb814b7b76be410eff86f6b57b146",
+        "blocks": 2527,
+        "author": "Community codes",
+        "version_note": "final build",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "iot",
+      "motor_output",
+      "neopixel",
+      "screen",
+      "servo",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "iot_isconnected",
+      "iotplatform_getdata",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "istouchclicked",
+      "output",
+      "outservo",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen",
+      "wifi_set"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben",
+      "Community codes",
+      "granada"
+    ],
+    "file_count": 11
+  },
+  {
+    "family_id": "tokytank",
+    "topic": "robotics-wheels",
+    "secondary_topics": [
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/robotics/tokytank/",
+    "is_hero": true,
+    "description": "Tokytank tracked vehicle controlled by gamepad.",
+    "files": [
+      {
+        "src": "tokytank 15-11-2022.xml",
+        "md5": "427cfc7c8db9aa91fa44f26453ec32ee",
+        "blocks": 90,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "gamepad",
+      "motor_shield",
+      "servo"
+    ],
+    "key_blocks": [
+      "dotdrv_init",
+      "isGamepadButtonPressing",
+      "outservo"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokytar",
+    "topic": "audio-music",
+    "secondary_topics": [],
+    "proposed_path": "projects/audio/tokytar/",
+    "is_hero": false,
+    "description": "Tokytar guitar-like touch instrument and merchandising demos.",
+    "files": [
+      {
+        "src": "Tokytar (2021_02_27 19_30_50 UTC).xml",
+        "md5": "7946551194a4d528782f5531c3a4df33",
+        "blocks": 89,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "Tokytar_workshop (2021_02_27 19_30_50 UTC).xml",
+        "md5": "9406e257097b5c8f00f6a6568076d4fe",
+        "blocks": 35,
+        "author": "root",
+        "version_note": "",
+        "complexity": "intermediate"
+      },
+      {
+        "src": "tokytar_merchandising (2021_02_27 19_30_50 UTC).xml",
+        "md5": "37c6196ae76dbbade30bb2ae96a4eeea",
+        "blocks": 29,
+        "author": "root",
+        "version_note": "",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buzzer",
+      "motor_output",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "istouchpressing",
+      "output",
+      "playtone",
+      "print_screen",
+      "read_input",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "intermediate",
+    "authors": [
+      "root"
+    ],
+    "file_count": 3
+  },
+  {
+    "family_id": "tokytetris",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led",
+      "controllers-gamepad"
+    ],
+    "proposed_path": "projects/games/tokytetris/",
+    "is_hero": true,
+    "description": "Tetris implementation on Tokymaker's 8x8 matrix LED with gamepad controls.",
+    "files": [
+      {
+        "src": "TokyTetris_v5_Modified_Aug29_4.2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "5da054e202ddd3ed86671a20d6765e75",
+        "blocks": 3810,
+        "author": "root",
+        "version_note": "v5",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ben/TokyTetris_v5_Aug11_Final_4.2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "1d76d0c0ef113224123801e5b1615c09",
+        "blocks": 3714,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      },
+      {
+        "src": "Ben/TokyTetris_v5_July25a_4.2 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "21c87663344dbb202ed0f614ff3781e2",
+        "blocks": 3604,
+        "author": "Ben",
+        "version_note": "v5",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "matrix_8x8",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "istouchpressing",
+      "matrix_get",
+      "matrix_set_all",
+      "matrix_set_one",
+      "print_screen",
+      "read_input",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben",
+      "root"
+    ],
+    "file_count": 3
+  },
+  {
+    "family_id": "tokyukelele",
+    "topic": "audio-music",
+    "secondary_topics": [],
+    "proposed_path": "projects/audio/tokyukelele/",
+    "is_hero": true,
+    "description": "Touch-string ukulele instrument.",
+    "files": [
+      {
+        "src": "Community codes/TokyUkelele_basecode(1) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "34c15fb84c384fff99ec2964443bf1ab",
+        "blocks": 406,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "arrays",
+      "motor_output",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "istouchpressing",
+      "output",
+      "print_screen",
+      "screen_drawline",
+      "screen_setcursor",
+      "screen_settextsize",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Community codes"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokywars",
+    "topic": "games",
+    "secondary_topics": [
+      "display-matrix-led"
+    ],
+    "proposed_path": "projects/games/tokywars/",
+    "is_hero": true,
+    "description": "Space-wars arcade-style game by Ben on the matrix LED.",
+    "files": [
+      {
+        "src": "Community codes/Ben_TokyWarsV2_Jan30a (2021_02_27 19_30_50 UTC).xml",
+        "md5": "b3448bc8b1cc6b70767adb4de5e7c07e",
+        "blocks": 1639,
+        "author": "Community codes",
+        "version_note": "",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "clrserialrgb",
+      "istouchclicked",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Community codes"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "tokyxmas-greeting",
+    "topic": "art-decoration",
+    "secondary_topics": [
+      "display-matrix-led",
+      "audio-music"
+    ],
+    "proposed_path": "projects/art/tokyxmas-greeting/",
+    "is_hero": true,
+    "description": "Christmas greeting animation with music.",
+    "files": [
+      {
+        "src": "Ben/TokyXmasGreeting_2019 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "b0386279f88a961af222e26a70ea85d2",
+        "blocks": 2238,
+        "author": "Ben",
+        "version_note": "",
+        "complexity": "complex"
+      },
+      {
+        "src": "Merry Christmas (6) (2021_02_27 19_30_50 UTC).xml",
+        "md5": "1e656bbe577c1e2ddea208d8b23bbeb4",
+        "blocks": 213,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "arrays",
+      "buzzer",
+      "neopixel",
+      "screen"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "playnote",
+      "playtone",
+      "print_screen",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "static_array_get",
+      "static_array_set",
+      "update_screen"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "Ben",
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "tug-of-war",
+    "topic": "games",
+    "secondary_topics": [
+      "controllers-gamepad",
+      "audio-music"
+    ],
+    "proposed_path": "projects/games/tug-of-war/",
+    "is_hero": true,
+    "description": "Two-player tug-of-war button-mash game.",
+    "files": [
+      {
+        "src": "TugOfWarHacked (2021_02_27 19_30_50 UTC).xml",
+        "md5": "825ef535f85877ff5485fd08500c6731",
+        "blocks": 135,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      },
+      {
+        "src": "TugOfWar (2021_02_27 19_30_50 UTC).xml",
+        "md5": "d22e09a8f9db3bb3e6e285ecd10dca6c",
+        "blocks": 106,
+        "author": "root",
+        "version_note": "",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buttons",
+      "buzzer",
+      "neopixel",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "isbuttonclicked",
+      "isbuttonpressing",
+      "istouchclicked",
+      "muteout",
+      "playnote",
+      "print_screen",
+      "read_input",
+      "screen_drawline",
+      "screen_fillcircle",
+      "screen_println",
+      "screen_setcursor",
+      "screen_settextsize",
+      "setserialrgb",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "root"
+    ],
+    "file_count": 2
+  },
+  {
+    "family_id": "warpdrive",
+    "topic": "games",
+    "secondary_topics": [],
+    "proposed_path": "projects/games/warpdrive/",
+    "is_hero": true,
+    "description": "Warp-drive WIP arcade prototype.",
+    "files": [
+      {
+        "src": "Community codes/WarpDrive_WIP_v1 (2021_02_27 19_30_50 UTC).xml",
+        "md5": "ae3eb982e33e9e75ea1e4d07194c75b6",
+        "blocks": 124,
+        "author": "Community codes",
+        "version_note": "work in progress",
+        "complexity": "advanced"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buttons",
+      "screen",
+      "touch"
+    ],
+    "key_blocks": [
+      "clear_screen",
+      "isbuttonclicked",
+      "istouchclicked",
+      "read_input",
+      "screen_drawPixel",
+      "screen_drawcircle",
+      "screen_setcursor",
+      "update_screen"
+    ],
+    "complexity": "advanced",
+    "authors": [
+      "Community codes"
+    ],
+    "file_count": 1
+  },
+  {
+    "family_id": "mini-projects-to-start",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/mini-projects-to-start/",
+    "is_hero": true,
+    "description": "Community-codes nine-snippet hardware-basics sampler (all disabled-by-default; canonical single-concept clone targets).",
+    "files": [
+      {
+        "src": "Community codes/Mini-Projects-to-Start-5 (2021_02_27 19_30_50 UTC).xml",
+        "blocks": 126,
+        "author": "community",
+        "version_note": "starter pack — 9 disabled mini-projects"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "buzzer",
+      "neopixel",
+      "screen",
+      "servo",
+      "touch"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "playtone",
+      "math_mapinput",
+      "setserialrgb",
+      "clrserialrgb",
+      "outservo",
+      "print_screen",
+      "screen_println",
+      "update_screen",
+      "clear_screen",
+      "text_join_str_num",
+      "read_input",
+      "istouchclicked",
+      "controls_if",
+      "logic_compare",
+      "math_change",
+      "variables_get",
+      "delayms"
+    ],
+    "complexity": "intermediate"
+  },
+  {
+    "family_id": "mini-iot-projects-to-start",
+    "topic": "iot",
+    "secondary_topics": [],
+    "proposed_path": "projects/iot/mini-iot-projects-to-start/",
+    "is_hero": true,
+    "description": "Canonical Adafruit-IO starter pack: five sub-projects covering publish-on-timer, subscribe-and-display, subscribe-and-actuate, slider-to-servo, and five-channel logger.",
+    "files": [
+      {
+        "src": "iot/mini_iot_projects_to_start (2021_02_27 19_30_50 UTC).xml",
+        "blocks": 109,
+        "author": "iot",
+        "version_note": "canonical of the starter-IoT siblings; iot-examples-to-start dropped"
+      }
+    ],
+    "duplicates_to_drop": [
+      "IoT examples to start (2021_02_27 23_47_17 UTC).xml"
+    ],
+    "hardware_modules": [
+      "analog_input",
+      "iot",
+      "neopixel",
+      "screen",
+      "servo"
+    ],
+    "key_blocks": [
+      "wifi_set",
+      "iotplatform_login",
+      "iotplatform_publish",
+      "iotplatform_getdata",
+      "iot_isconnected",
+      "timer_every",
+      "read_input",
+      "outservo",
+      "setserialrgb",
+      "print_screen",
+      "update_screen",
+      "clear_screen",
+      "text_join_str_num",
+      "controls_if",
+      "logic_compare",
+      "delayms",
+      "main_repeat"
+    ],
+    "complexity": "intermediate"
+  },
+  {
+    "family_id": "llm-agent-rotation-game",
+    "topic": "iot",
+    "secondary_topics": [
+      "ai-agent",
+      "educational-basics"
+    ],
+    "proposed_path": "projects/iot/llm-agent-rotation-game/",
+    "is_hero": true,
+    "description": "First validated end-to-end LLM-controllable Tokymaker program. 11-block XML reads rotation sensor (IN1/pin 34) via webApp_send and drives on-head NeoPixel (pin 18, idx 1) red channel via webApp_receive 'Red'. Companion agent/ folder ships the Gemini-authored asteroid-dodger webapp (index.html, ~13 KB), the original user prompt (prompt.txt), and a 2-class Teachable Machine model (metadata.json + model.json + weights.bin, Green/Purple, 224x224, TM v1.0, TF.js 4.22.0). Canonical scaffold for any LLM-controllable program — every future MCP-authored webapp/agent program should clone this bundle.",
+    "files": [
+      {
+        "src": "AI-controlling Tokymaker/rotation game/rotation game.xml",
+        "blocks": 11,
+        "author": "NLCMeetup",
+        "version_note": "minimum viable LLM-controllable program: 1 webApp_send + 1 webApp_receive + 1 actuator wire inside main_repeat",
+        "complexity": "basic"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "analog_input",
+      "neopixel",
+      "ble-webapp"
+    ],
+    "key_blocks": [
+      "webApp_design",
+      "webApp_send",
+      "webApp_receive",
+      "main_repeat",
+      "variables_set",
+      "read_input",
+      "setserialrgb"
+    ],
+    "complexity": "basic",
+    "authors": [
+      "NLCMeetup"
+    ],
+    "file_count": 1,
+    "agent_bundle": {
+      "folder_name": "NLCMeetup",
+      "prompt_file": "agent/prompt.txt",
+      "webapp_file": "agent/index.html",
+      "ml_model": {
+        "metadata": "agent/metadata.json",
+        "graph": "agent/model.json",
+        "weights": "agent/weights.bin",
+        "classes": [
+          "Green",
+          "Purple"
+        ],
+        "image_size": 224,
+        "tm_version": "1.0",
+        "tfjs_version": "4.22.0",
+        "created_at": "2026-05-10",
+        "wired_into_webapp": false
+      },
+      "notes": "The ML model is present in the bundle but the generated index.html does NOT import TF.js or hook window.onMLPrediction — the ML pipeline is opt-in per Gemini generation. Use this family as the proof-of-concept that the bundle can carry ML assets, not as evidence that ML is automatic."
+    }
+  },
+  {
+    "family_id": "hello-screen",
+    "topic": "display",
+    "secondary_topics": [],
+    "proposed_path": "projects/display/hello-screen/",
+    "is_hero": true,
+    "description": "Minimal beginner OLED animation — a circle that pulses outward from the center. The canonical starting point for any 'draw something on the screen' request. Validated end-to-end: 20 blocks, compiles to a 3964-byte patch, flashes clean on real hardware in ~2s.",
+    "files": [
+      {
+        "src": "xml/hello-screen.xml",
+        "md5": "2351f7fef19533b2292b20d460daf30c",
+        "blocks": 20,
+        "author": "tokymaker-mcp",
+        "version_note": "Authored + hardware-validated by the MCP authoring flow.",
+        "complexity": "beginner"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "screen"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "clear_screen",
+      "screen_setcursor",
+      "screen_drawcircle",
+      "update_screen",
+      "math_change",
+      "controls_if",
+      "logic_compare",
+      "delayms",
+      "variables_set",
+      "variables_get"
+    ],
+    "complexity": "beginner",
+    "authors": [
+      "tokymaker-mcp"
+    ],
+    "file_count": 1,
+    "copied_files": [
+      {
+        "original_src": "xml/hello-screen.xml",
+        "stored_as": "xml/hello-screen.xml",
+        "md5": "2351f7fef19533b2292b20d460daf30c",
+        "blocks": 20,
+        "author": "tokymaker-mcp",
+        "version_note": "Authored + hardware-validated by the MCP authoring flow.",
+        "complexity": "beginner"
+      }
+    ]
+  },
+  {
+    "family_id": "tokygotchi",
+    "topic": "games",
+    "secondary_topics": [
+      "art-decoration",
+      "educational"
+    ],
+    "proposed_path": "projects/games/tokygotchi/",
+    "is_hero": true,
+    "description": "Tokygotchi — a full Tamagotchi-style virtual pet: a little Claude robot that hatches from a cracking egg, grows up, and wanders the OLED. Authored + hardware-validated entirely through the MCP. Feed (A), play a YES/NO math mini-game (B), clean poop (Touch1), give medicine (Touch2). Its face shows mood and a derived HAPPY bar synthesises hunger/fun/cleanliness/health; if FOOD and HAPPY both hit 0 it dies (frozen with XX eyes). 583 blocks compiling to a ~7.2 KB patch — the largest validated MCP-authored program, and a reference for fitting a feature-rich game under the backend's hard ~7.8 KB GET-URL compile limit.",
+    "files": [
+      {
+        "src": "xml/tokygotchi.xml",
+        "md5": "4fc0584af54056075a44c28f18f73dc0",
+        "blocks": 583,
+        "author": "tokymaker-mcp",
+        "version_note": "Session pet (no persistence). Staged cracking egg, wandering pet, derived HAPPY, YES/NO math game, lean death (freeze + XX eyes when FOOD=0 & HAPPY=0).",
+        "complexity": "complex"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "screen",
+      "buttons",
+      "touch"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "controls_repeat_ext",
+      "controls_whileUntil",
+      "controls_if",
+      "logic_compare",
+      "logic_operation",
+      "variables_set",
+      "variables_get",
+      "math_change",
+      "math_arithmetic",
+      "random",
+      "isbuttonclicked",
+      "istouchclicked",
+      "clear_screen",
+      "update_screen",
+      "screen_setcursor",
+      "screen_settextsize",
+      "screen_drawcircle",
+      "screen_fillcircle",
+      "screen_drawline",
+      "print_screen",
+      "text",
+      "text_join_str_num",
+      "delayms"
+    ],
+    "complexity": "complex",
+    "authors": [
+      "tokymaker-mcp"
+    ],
+    "file_count": 1,
+    "copied_files": [
+      {
+        "original_src": "xml/tokygotchi.xml",
+        "stored_as": "xml/tokygotchi.xml",
+        "md5": "4fc0584af54056075a44c28f18f73dc0",
+        "blocks": 583,
+        "author": "tokymaker-mcp",
+        "version_note": "Session pet (no persistence). Staged cracking egg, wandering pet, derived HAPPY, YES/NO math game, lean death (freeze + XX eyes when FOOD=0 & HAPPY=0).",
+        "complexity": "complex"
+      }
+    ]
+  },
+  {
+    "family_id": "hello-led",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/hello-led/",
+    "is_hero": true,
+    "description": "Minimal beginner program — blink the on-head NeoPixel red. The canonical 'blink an LED' starting point. Works on a bare board (no external hardware). Validated end-to-end and flashed on real hardware.",
+    "files": [
+      {
+        "src": "xml/hello-led.xml",
+        "md5": "892d1e215807eafcb678686561f17523",
+        "blocks": 15,
+        "author": "tokymaker-mcp",
+        "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+        "complexity": "beginner"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "neopixel"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "setserialrgb",
+      "delayms",
+      "math_number"
+    ],
+    "complexity": "beginner",
+    "authors": [
+      "tokymaker-mcp",
+      "Community codes"
+    ],
+    "file_count": 1,
+    "copied_files": [
+      {
+        "original_src": "xml/hello-led.xml",
+        "stored_as": "xml/hello-led.xml",
+        "md5": "892d1e215807eafcb678686561f17523",
+        "blocks": 15,
+        "author": "tokymaker-mcp",
+        "version_note": "",
+        "complexity": "beginner"
+      }
+    ]
+  },
+  {
+    "family_id": "hello-sound",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/hello-sound/",
+    "is_hero": true,
+    "description": "Minimal beginner program — play a steady tone on the buzzer. The canonical 'make a sound / beep' starting point.",
+    "files": [
+      {
+        "src": "xml/hello-sound.xml",
+        "md5": "64f72c3a740d9c9a583decfae7c6cffb",
+        "blocks": 5,
+        "author": "tokymaker-mcp",
+        "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+        "complexity": "beginner"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "buzzer"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "playtone",
+      "delayms",
+      "math_number"
+    ],
+    "complexity": "beginner",
+    "authors": [
+      "tokymaker-mcp",
+      "Community codes"
+    ],
+    "file_count": 1,
+    "copied_files": [
+      {
+        "original_src": "xml/hello-sound.xml",
+        "stored_as": "xml/hello-sound.xml",
+        "md5": "64f72c3a740d9c9a583decfae7c6cffb",
+        "blocks": 5,
+        "author": "tokymaker-mcp",
+        "version_note": "",
+        "complexity": "beginner"
+      }
+    ]
+  },
+  {
+    "family_id": "hello-motor",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/hello-motor/",
+    "is_hero": true,
+    "description": "Minimal beginner program — a servo angle follows the IN1 rotation knob (0..180 degrees). The canonical 'move a servo' starting point.",
+    "files": [
+      {
+        "src": "xml/hello-motor.xml",
+        "md5": "c4117488a7a8773bf4bee69e6aeda1d4",
+        "blocks": 3,
+        "author": "tokymaker-mcp",
+        "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+        "complexity": "beginner"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "servo",
+      "analog_input"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "outservo",
+      "math_mapinput"
+    ],
+    "complexity": "beginner",
+    "authors": [
+      "tokymaker-mcp",
+      "Community codes"
+    ],
+    "file_count": 1,
+    "copied_files": [
+      {
+        "original_src": "xml/hello-motor.xml",
+        "stored_as": "xml/hello-motor.xml",
+        "md5": "c4117488a7a8773bf4bee69e6aeda1d4",
+        "blocks": 3,
+        "author": "tokymaker-mcp",
+        "version_note": "",
+        "complexity": "beginner"
+      }
+    ]
+  },
+  {
+    "family_id": "hello-sensor",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/hello-sensor/",
+    "is_hero": true,
+    "description": "Minimal beginner program — show a live IN1 sensor reading on the OLED. The canonical 'read a sensor and display it' starting point.",
+    "files": [
+      {
+        "src": "xml/hello-sensor.xml",
+        "md5": "fbb183687be88e0194005319829b5075",
+        "blocks": 9,
+        "author": "tokymaker-mcp",
+        "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+        "complexity": "beginner"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "screen",
+      "analog_input"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "print_screen",
+      "text_join_str_num",
+      "read_input",
+      "update_screen",
+      "delayms",
+      "clear_screen"
+    ],
+    "complexity": "beginner",
+    "authors": [
+      "tokymaker-mcp",
+      "Community codes"
+    ],
+    "file_count": 1,
+    "copied_files": [
+      {
+        "original_src": "xml/hello-sensor.xml",
+        "stored_as": "xml/hello-sensor.xml",
+        "md5": "fbb183687be88e0194005319829b5075",
+        "blocks": 9,
+        "author": "tokymaker-mcp",
+        "version_note": "",
+        "complexity": "beginner"
+      }
+    ]
+  },
+  {
+    "family_id": "hello-touch",
+    "topic": "educational-basics",
+    "secondary_topics": [],
+    "proposed_path": "projects/educational/hello-touch/",
+    "is_hero": true,
+    "description": "Minimal beginner program — three touchpads set the on-head LED to red / green / blue. The canonical 'react to touch input' starting point. Works on a bare board.",
+    "files": [
+      {
+        "src": "xml/hello-touch.xml",
+        "md5": "84f8bb78034b4fb1bc920ade3c9278ae",
+        "blocks": 22,
+        "author": "tokymaker-mcp",
+        "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+        "complexity": "beginner"
+      }
+    ],
+    "duplicates_to_drop": [],
+    "hardware_modules": [
+      "touch",
+      "neopixel"
+    ],
+    "key_blocks": [
+      "main_repeat",
+      "controls_if",
+      "istouchclicked",
+      "setserialrgb",
+      "math_number"
+    ],
+    "complexity": "beginner",
+    "authors": [
+      "tokymaker-mcp",
+      "Community codes"
+    ],
+    "file_count": 1,
+    "copied_files": [
+      {
+        "original_src": "xml/hello-touch.xml",
+        "stored_as": "xml/hello-touch.xml",
+        "md5": "84f8bb78034b4fb1bc920ade3c9278ae",
+        "blocks": 22,
+        "author": "tokymaker-mcp",
+        "version_note": "",
+        "complexity": "beginner"
+      }
+    ]
+  }
+]

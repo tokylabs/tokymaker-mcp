@@ -1,0 +1,52 @@
+{
+  "family_id": "iot-weather-luz-castelldefels",
+  "topic": "iot",
+  "secondary_topics": [
+    "display-strip-led"
+  ],
+  "proposed_path": "projects/iot/iot-weather-luz-castelldefels/",
+  "is_hero": false,
+  "description": "City light/weather monitor for Castelldefels \u2014 IoT data viz.",
+  "files": [
+    {
+      "src": "IOT Luz Castelldefels (2021_02_27 19_30_50 UTC).xml",
+      "md5": "07e20b5f54a0291bcd4647444ee6876a",
+      "blocks": 33,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "iot",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "outservo",
+    "print_screen",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "IOT Luz Castelldefels (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iot-luz-castelldefels.xml",
+      "md5": "07e20b5f54a0291bcd4647444ee6876a",
+      "blocks": 33,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

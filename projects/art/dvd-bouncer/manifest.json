@@ -1,0 +1,65 @@
+{
+  "family_id": "dvd-bouncer",
+  "topic": "art-decoration",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/art/dvd-bouncer/",
+  "is_hero": false,
+  "description": "Bouncing DVD-logo screensaver.",
+  "files": [
+    {
+      "src": "dvd player_bounce_not_finished.xml",
+      "md5": "1c4d6567570e5efd5a1eb69343e41c70",
+      "blocks": 66,
+      "author": "root",
+      "version_note": "incomplete",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "dvd player.xml",
+      "md5": "4cb0a1ad3785aae552a5f3c155ab7444",
+      "blocks": 45,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "print_screen",
+    "screen_drawcircle",
+    "screen_setcursor",
+    "screen_settextsize",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "dvd player_bounce_not_finished.xml",
+      "stored_as": "xml/dvd-player_bounce_not_finished.xml",
+      "md5": "1c4d6567570e5efd5a1eb69343e41c70",
+      "blocks": 66,
+      "author": "root",
+      "version_note": "incomplete",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "dvd player.xml",
+      "stored_as": "xml/dvd-player.xml",
+      "md5": "4cb0a1ad3785aae552a5f3c155ab7444",
+      "blocks": 45,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

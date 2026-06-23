@@ -1,0 +1,73 @@
+{
+  "family_id": "iot-iss-tracker",
+  "topic": "iot",
+  "secondary_topics": [],
+  "proposed_path": "projects/iot/iot-iss-tracker/",
+  "is_hero": true,
+  "description": "International Space Station tracker via MQTT cloud feed.",
+  "files": [
+    {
+      "src": "Tokymaker_ISS_Makezine2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "118dc0b4f1633b8b67d0cba2c29c3eca",
+      "blocks": 49,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "IOT_ISS (2021_02_27 19_30_50 UTC).xml",
+      "md5": "9ea7fb7f21ecab5d76b1129a5f17918a",
+      "blocks": 47,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "iot",
+    "neopixel",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "outservo",
+    "print_screen",
+    "screen_println",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "Tokymaker_ISS_Makezine2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokymaker_iss_makezine2.xml",
+      "md5": "118dc0b4f1633b8b67d0cba2c29c3eca",
+      "blocks": 49,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "IOT_ISS (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iot_iss.xml",
+      "md5": "9ea7fb7f21ecab5d76b1129a5f17918a",
+      "blocks": 47,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

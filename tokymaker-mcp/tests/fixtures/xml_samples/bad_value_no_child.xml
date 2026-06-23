@@ -1,0 +1,1 @@
+<xml xmlns="http://www.w3.org/1999/xhtml"><variables></variables><block type="main_repeat" id="m1" x="0" y="0"><statement name="repeat_code"><block type="setserialrgb" id="b1"><field name="pin">18</field><value name="red">100</value><value name="green">0</value><value name="blue">0</value><value name="index">1</value></block></statement></block></xml>

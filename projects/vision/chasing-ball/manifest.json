@@ -1,0 +1,134 @@
+{
+  "family_id": "chasing-ball",
+  "topic": "vision-camera",
+  "secondary_topics": [
+    "robotics-wheels"
+  ],
+  "proposed_path": "projects/vision/chasing-ball/",
+  "is_hero": true,
+  "description": "Pixy-camera ball-chasing robot.",
+  "files": [
+    {
+      "src": "Camera/Chasing/Chasing_2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "437013cd17fd6a218584aadcd02a59a2",
+      "blocks": 235,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Camera/Chasing/Chasing1 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "6d9fca297df474c97dd52102200b58bc",
+      "blocks": 229,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Camera/Chasing/Chasing_3 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "971fe5a30d32cb79dce55cbdf3faa087",
+      "blocks": 187,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Ben/chasing ball (2021_02_27 19_30_50 UTC).xml",
+      "md5": "15c9f8bc7c752ebbaff022d5f5b4e25e",
+      "blocks": 186,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Camera/Follow the ballo/Follow the ball_1 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "96c2d90b5cc6fe6bd0a2387d7ef1db12",
+      "blocks": 175,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "motor_output",
+    "motor_shield",
+    "neopixel",
+    "pixy_camera",
+    "screen",
+    "servo",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "dotdrv_init",
+    "istouchclicked",
+    "output",
+    "outputState",
+    "outservo",
+    "pixy_getblockattr",
+    "pixy_init",
+    "pixy_ishasblockkind",
+    "pixy_setcamerabrightness",
+    "pixy_setlamp",
+    "pixy_updateblocks",
+    "print_screen",
+    "read_input",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "Ben",
+    "Camera"
+  ],
+  "file_count": 5,
+  "copied_files": [
+    {
+      "original_src": "Camera/Chasing/Chasing_2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/chasing_2.xml",
+      "md5": "437013cd17fd6a218584aadcd02a59a2",
+      "blocks": 235,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Camera/Chasing/Chasing1 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/chasing1.xml",
+      "md5": "6d9fca297df474c97dd52102200b58bc",
+      "blocks": 229,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Camera/Chasing/Chasing_3 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/chasing_3.xml",
+      "md5": "971fe5a30d32cb79dce55cbdf3faa087",
+      "blocks": 187,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Ben/chasing ball (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/chasing-ball.xml",
+      "md5": "15c9f8bc7c752ebbaff022d5f5b4e25e",
+      "blocks": 186,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Camera/Follow the ballo/Follow the ball_1 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/follow-the-ball_1.xml",
+      "md5": "96c2d90b5cc6fe6bd0a2387d7ef1db12",
+      "blocks": 175,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

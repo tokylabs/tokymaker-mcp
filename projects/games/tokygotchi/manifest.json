@@ -1,0 +1,43 @@
+{
+  "family_id": "tokygotchi",
+  "topic": "games",
+  "secondary_topics": ["art-decoration", "educational"],
+  "proposed_path": "projects/games/tokygotchi/",
+  "is_hero": true,
+  "description": "Tokygotchi — a full Tamagotchi-style virtual pet: a little Claude robot that hatches from a cracking egg, grows up, and wanders the OLED. Authored + hardware-validated entirely through the MCP. Feed (A), play a YES/NO math mini-game (B), clean poop (Touch1), give medicine (Touch2). Its face shows mood and a derived HAPPY bar synthesises hunger/fun/cleanliness/health; if FOOD and HAPPY both hit 0 it dies (frozen with XX eyes). 583 blocks compiling to a ~7.2 KB patch — the largest validated MCP-authored program, and a reference for fitting a feature-rich game under the backend's hard ~7.8 KB GET-URL compile limit.",
+  "files": [
+    {
+      "src": "xml/tokygotchi.xml",
+      "md5": "4fc0584af54056075a44c28f18f73dc0",
+      "blocks": 583,
+      "author": "tokymaker-mcp",
+      "version_note": "Session pet (no persistence). Staged cracking egg, wandering pet, derived HAPPY, YES/NO math game, lean death (freeze + XX eyes when FOOD=0 & HAPPY=0).",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": ["screen", "buttons", "touch"],
+  "key_blocks": [
+    "main_repeat", "controls_repeat_ext", "controls_whileUntil",
+    "controls_if", "logic_compare", "logic_operation",
+    "variables_set", "variables_get", "math_change", "math_arithmetic", "random",
+    "isbuttonclicked", "istouchclicked",
+    "clear_screen", "update_screen", "screen_setcursor", "screen_settextsize",
+    "screen_drawcircle", "screen_fillcircle", "screen_drawline",
+    "print_screen", "text", "text_join_str_num", "delayms"
+  ],
+  "complexity": "complex",
+  "authors": ["tokymaker-mcp"],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "xml/tokygotchi.xml",
+      "stored_as": "xml/tokygotchi.xml",
+      "md5": "4fc0584af54056075a44c28f18f73dc0",
+      "blocks": 583,
+      "author": "tokymaker-mcp",
+      "version_note": "Session pet (no persistence). Staged cracking egg, wandering pet, derived HAPPY, YES/NO math game, lean death (freeze + XX eyes when FOOD=0 & HAPPY=0).",
+      "complexity": "complex"
+    }
+  ]
+}

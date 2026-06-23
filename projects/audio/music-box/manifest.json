@@ -1,0 +1,50 @@
+{
+  "family_id": "music-box",
+  "topic": "audio-music",
+  "secondary_topics": [],
+  "proposed_path": "projects/audio/music-box/",
+  "is_hero": true,
+  "description": "Standalone music-box melody player.",
+  "files": [
+    {
+      "src": "Music-Box-11 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "83062e0c205d7432305e025834325caa",
+      "blocks": 143,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buzzer",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "muteout",
+    "playnote",
+    "print_screen",
+    "read_input",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Music-Box-11 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/music-box-11.xml",
+      "md5": "83062e0c205d7432305e025834325caa",
+      "blocks": 143,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

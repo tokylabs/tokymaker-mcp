@@ -1,0 +1,56 @@
+{
+  "family_id": "tokyroomba",
+  "topic": "robotics-wheels",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/robotics/tokyroomba/",
+  "is_hero": true,
+  "description": "Roomba-like vacuum robot controlled by Tokymaker gamepad.",
+  "files": [
+    {
+      "src": "Ben/TokyRoomba_v4_Mar10 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "713ffbaeffbfcef9907d0f2c03346f5b",
+      "blocks": 254,
+      "author": "Ben",
+      "version_note": "v4",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "gamepad",
+    "neopixel",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "clear_screen",
+    "isGamepadButtonClicked",
+    "isGamepadButtonPressing",
+    "outservo",
+    "print_screen",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyRoomba_v4_Mar10 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyroomba_v4_mar10.xml",
+      "md5": "713ffbaeffbfcef9907d0f2c03346f5b",
+      "blocks": 254,
+      "author": "Ben",
+      "version_note": "v4",
+      "complexity": "advanced"
+    }
+  ]
+}

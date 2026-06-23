@@ -1,0 +1,52 @@
+{
+  "family_id": "etch-a-sketch",
+  "topic": "art-decoration",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/art/etch-a-sketch/",
+  "is_hero": false,
+  "description": "Etch-a-Sketch drawing toy with potentiometer/touch input.",
+  "files": [
+    {
+      "src": "Etch a Sketch (2021_02_27 19_30_50 UTC).xml",
+      "md5": "84d60409ed7f0ba10e39e7f4591d5600",
+      "blocks": 23,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "istouchpressing",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_setcursor",
+    "screen_settextsize",
+    "update_screen"
+  ],
+  "complexity": "basic",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Etch a Sketch (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/etch-a-sketch.xml",
+      "md5": "84d60409ed7f0ba10e39e7f4591d5600",
+      "blocks": 23,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

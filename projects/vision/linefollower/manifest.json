@@ -1,0 +1,146 @@
+{
+  "family_id": "linefollower",
+  "topic": "vision-camera",
+  "secondary_topics": [
+    "robotics-wheels"
+  ],
+  "proposed_path": "projects/vision/linefollower/",
+  "is_hero": true,
+  "description": "Line follower robots \u2014 IR sensors and Pixy-camera variants.",
+  "files": [
+    {
+      "src": "linefollower/porche_intersection_signs_selfdriving (2021_02_27 19_30_50 UTC).xml",
+      "md5": "de9c436d8e6162a6dab893a9f2f4b2ab",
+      "blocks": 200,
+      "author": "linefollower",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Camera/linefollower (1) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "ec3df7cfc3a092679a8bd33945c0c310",
+      "blocks": 199,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Camera/Linefollower_Kp_DC_motors (2021_02_27 19_30_50 UTC).xml",
+      "md5": "55ce3131b1b9e68b2349ed21f6e15d21",
+      "blocks": 193,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Camera/linefollower (2021_02_27 19_30_50 UTC).xml",
+      "md5": "0a969899495c2113fdd1c4203ff2e312",
+      "blocks": 192,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "linefollower/Linefollower_IR_Kp_servo_motors (2021_02_27 19_30_50 UTC).xml",
+      "md5": "2c728a194442d4d45b155c398ca6e1b4",
+      "blocks": 169,
+      "author": "linefollower",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [
+    "linefollower/Linefollower_IR_Kp_DC_motors_ok (2021_02_27 19_30_50 UTC).xml",
+    "linefollower/Linefollower_IR_Kp_DC_motors_ok (2021_02_27 23_47_17 UTC).xml"
+  ],
+  "hardware_modules": [
+    "analog_input",
+    "gamepad",
+    "motor_output",
+    "motor_shield",
+    "neopixel",
+    "pixy_camera",
+    "pixy_camera_line",
+    "screen",
+    "servo",
+    "touch"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "clear_screen",
+    "dotdrv_init",
+    "isGamepadButtonClicked",
+    "istouchclicked",
+    "output",
+    "outputState",
+    "outservo",
+    "pixy_init",
+    "pixy_islinebarcode",
+    "pixy_islinevector",
+    "pixy_setdefaultturn",
+    "pixy_setlamp",
+    "pixy_setled",
+    "pixy_setnextturn",
+    "pixy_updatelinemainfeatures",
+    "print_screen",
+    "read_input",
+    "screen_drawline",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "Camera",
+    "linefollower"
+  ],
+  "file_count": 5,
+  "copied_files": [
+    {
+      "original_src": "linefollower/porche_intersection_signs_selfdriving (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/porche_intersection_signs_selfdriving.xml",
+      "md5": "de9c436d8e6162a6dab893a9f2f4b2ab",
+      "blocks": 200,
+      "author": "linefollower",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Camera/linefollower (1) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/linefollower.xml",
+      "md5": "ec3df7cfc3a092679a8bd33945c0c310",
+      "blocks": 199,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Camera/Linefollower_Kp_DC_motors (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/linefollower_kp_dc_motors.xml",
+      "md5": "55ce3131b1b9e68b2349ed21f6e15d21",
+      "blocks": 193,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Camera/linefollower (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/linefollower__camera.xml",
+      "md5": "0a969899495c2113fdd1c4203ff2e312",
+      "blocks": 192,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "linefollower/Linefollower_IR_Kp_servo_motors (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/linefollower_ir_kp_servo_motors.xml",
+      "md5": "2c728a194442d4d45b155c398ca6e1b4",
+      "blocks": 169,
+      "author": "linefollower",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

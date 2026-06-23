@@ -1,0 +1,76 @@
+{
+  "family_id": "ottoky-arm",
+  "topic": "robotics-arm",
+  "secondary_topics": [],
+  "proposed_path": "projects/robotics/ottoky-arm/",
+  "is_hero": true,
+  "description": "Servo-driven robotic arm built on Ottoky platform.",
+  "files": [
+    {
+      "src": "arcCos (2021_02_27 19_30_50 UTC).xml",
+      "md5": "07db892ce3a87762bccd0ff3520283cb",
+      "blocks": 330,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "andyarm (2021_02_27 19_30_50 UTC).xml",
+      "md5": "47099da94362e741ceadeadc60855b96",
+      "blocks": 39,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buttons",
+    "gamepad",
+    "motor_shield",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "clear_screen",
+    "dotdrv_init",
+    "isbuttonclicked",
+    "isbuttonpressing",
+    "outservo",
+    "print_screen",
+    "read_input",
+    "screen_println",
+    "screen_settextsize",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "arcCos (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/arccos.xml",
+      "md5": "07db892ce3a87762bccd0ff3520283cb",
+      "blocks": 330,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "andyarm (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/andyarm.xml",
+      "md5": "47099da94362e741ceadeadc60855b96",
+      "blocks": 39,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

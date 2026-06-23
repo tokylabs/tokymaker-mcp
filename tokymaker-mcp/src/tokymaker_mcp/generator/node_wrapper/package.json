@@ -1,0 +1,10 @@
+{
+  "name": "tokymaker-mcp-generator",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Headless Node bridge — runs the Blockly Arduino generator against the vendored Tokymaker Blockly fork. No npm deps.",
+  "type": "module",
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.10"
+  }
+}

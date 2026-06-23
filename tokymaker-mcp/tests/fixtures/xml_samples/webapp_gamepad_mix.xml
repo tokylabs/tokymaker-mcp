@@ -1,0 +1,1 @@
+<xml xmlns="http://www.w3.org/1999/xhtml"><block type="main_repeat" id="mr"><statement name="repeat_code"><block type="webApp_send" id="ws"><field name="VAR">a</field><next><block type="GamepadSliderInput" id="gs"><field name="INDEX">0</field></block></next></block></statement></block></xml>

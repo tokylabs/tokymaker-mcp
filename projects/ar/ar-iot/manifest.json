@@ -1,0 +1,68 @@
+{
+  "family_id": "ar-iot",
+  "topic": "ar",
+  "secondary_topics": [
+    "iot"
+  ],
+  "proposed_path": "projects/ar/ar-iot/",
+  "is_hero": true,
+  "description": "AR + IoT visualization demos.",
+  "files": [
+    {
+      "src": "AR/AR_GEG_conference (2021_02_27 19_30_50 UTC).xml",
+      "md5": "2610ab0ff9a47ba24382e47f22d6676c",
+      "blocks": 28,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "src": "AR/AR_pomodoro (2021_02_27 19_30_50 UTC).xml",
+      "md5": "ad3e270305b9297fbb12ff5da3d35ca2",
+      "blocks": 25,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "ar",
+    "ar_iot"
+  ],
+  "key_blocks": [
+    "ar_iotplatform_getdata",
+    "ar_iotplatform_login",
+    "ar_model_update",
+    "ar_position_3",
+    "ar_rotation_3",
+    "ar_scale_3",
+    "ar_set_color",
+    "ar_text_update"
+  ],
+  "complexity": "basic",
+  "authors": [
+    "AR"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "AR/AR_GEG_conference (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ar_geg_conference.xml",
+      "md5": "2610ab0ff9a47ba24382e47f22d6676c",
+      "blocks": 28,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "original_src": "AR/AR_pomodoro (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ar_pomodoro.xml",
+      "md5": "ad3e270305b9297fbb12ff5da3d35ca2",
+      "blocks": 25,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

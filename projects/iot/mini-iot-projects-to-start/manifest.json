@@ -1,0 +1,65 @@
+{
+  "family_id": "mini-iot-projects-to-start",
+  "topic": "iot",
+  "secondary_topics": ["display", "neopixel", "servo"],
+  "proposed_path": "projects/iot/mini-iot-projects-to-start/",
+  "is_hero": true,
+  "description": "Canonical Adafruit-IO starter pack: five mini-projects (1 enabled, 4 disabled) covering publish-on-timer, subscribe-and-display, subscribe-and-actuate, slider-to-servo, and a five-channel logger. The reference catalogue for every Tokymaker IoT block.",
+  "files": [
+    {
+      "src": "iot/mini_iot_projects_to_start (2021_02_27 19_30_50 UTC).xml",
+      "md5": "0656357418f30eda1d0c9704fa035bbc",
+      "blocks": 109,
+      "author": "iot",
+      "version_note": "Canonical copy; relocated from projects/iot/tokyiot-demo/.",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [
+    "IoT examples to start (2021_02_27 23_47_17 UTC).xml — md5 cf23f56afb324b9eb16fcb7fe117ac76; differs from canonical only in (a) the enabled-state of the first block, (b) one feed-period field 4 vs 5, and (c) a cosmetic comment-height value. Functionally identical sampler; dropped as redundant."
+  ],
+  "hardware_modules": [
+    "analog_input",
+    "iot",
+    "neopixel",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "wifi_set",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "iotplatform_getdata",
+    "iot_isconnected",
+    "timer_every",
+    "read_input",
+    "outservo",
+    "setserialrgb",
+    "print_screen",
+    "update_screen",
+    "clear_screen",
+    "text_join_str_num",
+    "controls_if",
+    "logic_compare",
+    "delayms",
+    "main_repeat"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "iot"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "iot/mini_iot_projects_to_start (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/mini-iot-projects-to-start.xml",
+      "md5": "0656357418f30eda1d0c9704fa035bbc",
+      "blocks": 109,
+      "author": "iot",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "subproject_count": 5,
+  "notes": "A single wifi_set + iotplatform_login pair feeds five independent main_repeat sub-projects. Sub-project #1 is enabled; #2..#5 are disabled snippets the student enables one at a time. Every IoT block in the firmware appears here at least once. Sibling iot-examples-to-start.xml in the old tokyiot-demo folder was a near-byte-identical duplicate and has been dropped."
+}

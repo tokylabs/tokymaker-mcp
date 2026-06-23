@@ -1,0 +1,62 @@
+{
+  "family_id": "tokywars",
+  "topic": "games",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/games/tokywars/",
+  "is_hero": true,
+  "description": "Space-wars arcade-style game by Ben on the matrix LED.",
+  "files": [
+    {
+      "src": "Community codes/Ben_TokyWarsV2_Jan30a (2021_02_27 19_30_50 UTC).xml",
+      "md5": "b3448bc8b1cc6b70767adb4de5e7c07e",
+      "blocks": 1639,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "istouchclicked",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Community codes/Ben_TokyWarsV2_Jan30a (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ben_tokywarsv2_jan30a.xml",
+      "md5": "b3448bc8b1cc6b70767adb4de5e7c07e",
+      "blocks": 1639,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ]
+}

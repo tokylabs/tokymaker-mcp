@@ -1,0 +1,64 @@
+{
+  "family_id": "tokypixy-tankhunter",
+  "topic": "vision-camera",
+  "secondary_topics": [
+    "robotics-wheels"
+  ],
+  "proposed_path": "projects/vision/tokypixy-tankhunter/",
+  "is_hero": true,
+  "description": "Pixy-camera-guided tank hunter robot.",
+  "files": [
+    {
+      "src": "Ben/TokyPixy_v5_TankHunter_20191117 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "df1390f9d86071aa5449671e880c32b9",
+      "blocks": 533,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "motor_output",
+    "motor_shield",
+    "neopixel",
+    "pixy_camera",
+    "screen",
+    "servo",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "dotdrv_init",
+    "istouchclicked",
+    "output",
+    "outputState",
+    "outservo",
+    "pixy_getblockattr",
+    "pixy_init",
+    "pixy_ishasblockkind",
+    "pixy_setcamerabrightness",
+    "pixy_setlamp",
+    "pixy_updateblocks",
+    "print_screen",
+    "screen_println",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyPixy_v5_TankHunter_20191117 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypixy_v5_tankhunter_20191117.xml",
+      "md5": "df1390f9d86071aa5449671e880c32b9",
+      "blocks": 533,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ]
+}

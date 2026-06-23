@@ -1,0 +1,50 @@
+{
+  "family_id": "iot-tim",
+  "topic": "iot",
+  "secondary_topics": [
+    "display-strip-led"
+  ],
+  "proposed_path": "projects/iot/iot-tim/",
+  "is_hero": false,
+  "description": "Tim IoT sensor uploader.",
+  "files": [
+    {
+      "src": "tim (2021_02_27 19_30_50 UTC).xml",
+      "md5": "96e3b8f748f2ed9b3d9bc08126c5b32d",
+      "blocks": 14,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "iot",
+    "neopixel"
+  ],
+  "key_blocks": [
+    "iot_isconnected",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "read_input",
+    "setserialrgb",
+    "wifi_set"
+  ],
+  "complexity": "basic",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "tim (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tim.xml",
+      "md5": "96e3b8f748f2ed9b3d9bc08126c5b32d",
+      "blocks": 14,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

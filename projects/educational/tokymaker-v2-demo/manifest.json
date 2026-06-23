@@ -1,0 +1,55 @@
+{
+  "family_id": "tokymaker-v2-demo",
+  "topic": "educational-basics",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/educational/tokymaker-v2-demo/",
+  "is_hero": true,
+  "description": "Tokymaker v2 hardware showcase by tracy.",
+  "files": [
+    {
+      "src": "tracy/TokyMaker_v2_2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "b69b0ac07e75583bfc3a6f7f9f3d23cc",
+      "blocks": 1585,
+      "author": "tracy",
+      "version_note": "v2",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "arrays",
+    "buttons",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "isbuttonclicked",
+    "print_screen",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_setcursor",
+    "screen_settextsize",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "tracy"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "tracy/TokyMaker_v2_2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokymaker_v2_2.xml",
+      "md5": "b69b0ac07e75583bfc3a6f7f9f3d23cc",
+      "blocks": 1585,
+      "author": "tracy",
+      "version_note": "v2",
+      "complexity": "complex"
+    }
+  ]
+}

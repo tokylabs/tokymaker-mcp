@@ -1,0 +1,51 @@
+{
+  "family_id": "hello-screen",
+  "topic": "display",
+  "secondary_topics": [],
+  "proposed_path": "projects/display/hello-screen/",
+  "is_hero": true,
+  "description": "Minimal beginner OLED animation — a circle that pulses outward from the center. The canonical starting point for any 'draw something on the screen' request. Validated end-to-end: 20 blocks, compiles to a 3964-byte patch, flashes clean on real hardware in ~2s.",
+  "files": [
+    {
+      "src": "xml/hello-screen.xml",
+      "md5": "2351f7fef19533b2292b20d460daf30c",
+      "blocks": 20,
+      "author": "tokymaker-mcp",
+      "version_note": "Authored + hardware-validated by the MCP authoring flow.",
+      "complexity": "beginner"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "screen"
+  ],
+  "key_blocks": [
+    "main_repeat",
+    "clear_screen",
+    "screen_setcursor",
+    "screen_drawcircle",
+    "update_screen",
+    "math_change",
+    "controls_if",
+    "logic_compare",
+    "delayms",
+    "variables_set",
+    "variables_get"
+  ],
+  "complexity": "beginner",
+  "authors": [
+    "tokymaker-mcp"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "xml/hello-screen.xml",
+      "stored_as": "xml/hello-screen.xml",
+      "md5": "2351f7fef19533b2292b20d460daf30c",
+      "blocks": 20,
+      "author": "tokymaker-mcp",
+      "version_note": "Authored + hardware-validated by the MCP authoring flow.",
+      "complexity": "beginner"
+    }
+  ]
+}

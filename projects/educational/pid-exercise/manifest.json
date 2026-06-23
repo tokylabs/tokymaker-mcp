@@ -1,0 +1,58 @@
+{
+  "family_id": "pid-exercise",
+  "topic": "educational-basics",
+  "secondary_topics": [
+    "vision-camera"
+  ],
+  "proposed_path": "projects/educational/pid-exercise/",
+  "is_hero": true,
+  "description": "PID-control exercise by Ben using the Pixy camera.",
+  "files": [
+    {
+      "src": "Ben/PID_exercise_4.9_OK (2021_02_27 19_30_50 UTC).xml",
+      "md5": "6f5e999529fe8956891691a38e0efe63",
+      "blocks": 155,
+      "author": "Ben",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "neopixel",
+    "pixy_camera",
+    "screen",
+    "servo",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "istouchclicked",
+    "outservo",
+    "pixy_getblockattr",
+    "pixy_init",
+    "pixy_ishasblockkind",
+    "pixy_setcamerabrightness",
+    "pixy_setlamp",
+    "pixy_updateblocks",
+    "print_screen",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/PID_exercise_4.9_OK (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/pid_exercise_4.9_ok.xml",
+      "md5": "6f5e999529fe8956891691a38e0efe63",
+      "blocks": 155,
+      "author": "Ben",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    }
+  ]
+}

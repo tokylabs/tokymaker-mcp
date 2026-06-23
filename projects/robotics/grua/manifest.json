@@ -1,0 +1,51 @@
+{
+  "family_id": "grua",
+  "topic": "robotics-arm",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/robotics/grua/",
+  "is_hero": true,
+  "description": "3D-printed crane (grua) \u2014 gamepad-operated lifting arm.",
+  "files": [
+    {
+      "src": "3d printed robot grua basic remote operation.xml",
+      "md5": "5d944ac639cfced84df7aefb98a3fbec",
+      "blocks": 73,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "gamepad",
+    "motor_output",
+    "motor_shield",
+    "servo"
+  ],
+  "key_blocks": [
+    "dotdrv_init",
+    "isGamepadButtonClicked",
+    "isGamepadButtonPressing",
+    "output",
+    "outputState",
+    "outservo"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "3d printed robot grua basic remote operation.xml",
+      "stored_as": "xml/3d-printed-robot-grua-basic-remote-operation.xml",
+      "md5": "5d944ac639cfced84df7aefb98a3fbec",
+      "blocks": 73,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

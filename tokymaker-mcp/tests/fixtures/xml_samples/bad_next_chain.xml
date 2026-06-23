@@ -1,0 +1,1 @@
+<xml xmlns="http://www.w3.org/1999/xhtml"><variables></variables><block type="main_repeat" id="m1" x="0" y="0"><statement name="repeat_code"><block type="clear_screen" id="b1"><next><block type="update_screen" id="b2"></next></block></block></statement></block></xml>

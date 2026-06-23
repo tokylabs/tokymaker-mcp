@@ -1,0 +1,10 @@
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+.venv/
+blockly/
+src/tokymaker_mcp/kb/
+src/tokymaker_mcp/generator/blockly_min/
+.DS_Store

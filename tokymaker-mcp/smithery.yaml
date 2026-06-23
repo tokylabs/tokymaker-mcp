@@ -1,0 +1,10 @@
+# Smithery listing (smithery.ai). The MCP server is pure stdio; no config needed
+# for authoring/compile. Real-hardware BLE flashing additionally requires the
+# macOS Tokymaker MCP.app (see the repo README) — not installable via Smithery.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    (config) => ({ command: 'uvx', args: ['tokymaker-mcp', 'serve'] })

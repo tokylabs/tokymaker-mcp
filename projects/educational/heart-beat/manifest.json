@@ -1,0 +1,52 @@
+{
+  "family_id": "heart-beat",
+  "topic": "educational-basics",
+  "secondary_topics": [
+    "sensors",
+    "audio-music"
+  ],
+  "proposed_path": "projects/educational/heart-beat/",
+  "is_hero": false,
+  "description": "Heartbeat sensor visualizer.",
+  "files": [
+    {
+      "src": "Heart_beat (2021_02_27 19_30_50 UTC).xml",
+      "md5": "b6d925bd08d595a9ed050eb855002588",
+      "blocks": 25,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buzzer",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "muteout",
+    "playtone",
+    "read_input",
+    "screen_drawPixel",
+    "screen_setcursor",
+    "update_screen"
+  ],
+  "complexity": "basic",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Heart_beat (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/heart_beat.xml",
+      "md5": "b6d925bd08d595a9ed050eb855002588",
+      "blocks": 25,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

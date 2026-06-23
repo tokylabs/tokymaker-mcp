@@ -1,0 +1,71 @@
+{
+  "family_id": "morse",
+  "topic": "audio-music",
+  "secondary_topics": [
+    "educational-basics"
+  ],
+  "proposed_path": "projects/audio/morse/",
+  "is_hero": true,
+  "description": "Morse emitter + receiver pair using buzzer/touch.",
+  "files": [
+    {
+      "src": "MORSE_RECEIVER (2021_02_27 19_30_50 UTC).xml",
+      "md5": "0aa1706c163f2a58f30009979f28e210",
+      "blocks": 81,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "MORSE EMITTER (2021_02_27 19_30_50 UTC).xml",
+      "md5": "71befa118191d43b1091d0bf9f0f46f3",
+      "blocks": 8,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buzzer",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "istouchpressing",
+    "muteout",
+    "playtone",
+    "print_screen",
+    "read_input",
+    "screen_println",
+    "screen_settextsize",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "MORSE_RECEIVER (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/morse_receiver.xml",
+      "md5": "0aa1706c163f2a58f30009979f28e210",
+      "blocks": 81,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "MORSE EMITTER (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/morse-emitter.xml",
+      "md5": "71befa118191d43b1091d0bf9f0f46f3",
+      "blocks": 8,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

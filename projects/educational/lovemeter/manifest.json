@@ -1,0 +1,48 @@
+{
+  "family_id": "lovemeter",
+  "topic": "educational-basics",
+  "secondary_topics": [
+    "sensors"
+  ],
+  "proposed_path": "projects/educational/lovemeter/",
+  "is_hero": false,
+  "description": "Touch-sensor love-meter gag project.",
+  "files": [
+    {
+      "src": "LoveMeter (2021_02_27 19_30_50 UTC).xml",
+      "md5": "2b2aa5a4e24fba66e15857dafdfc7c9d",
+      "blocks": 27,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "screen_drawline",
+    "screen_setcursor",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "basic",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "LoveMeter (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/lovemeter.xml",
+      "md5": "2b2aa5a4e24fba66e15857dafdfc7c9d",
+      "blocks": 27,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

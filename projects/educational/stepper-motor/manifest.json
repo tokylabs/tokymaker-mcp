@@ -1,0 +1,44 @@
+{
+  "family_id": "stepper-motor",
+  "topic": "educational-basics",
+  "secondary_topics": [],
+  "proposed_path": "projects/educational/stepper-motor/",
+  "is_hero": false,
+  "description": "4-pole stepper motor driver example.",
+  "files": [
+    {
+      "src": "stepper motor 4 poles.xml",
+      "md5": "102747642ff6fd91582e0b28809cb92b",
+      "blocks": 51,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "motor_output",
+    "motor_shield"
+  ],
+  "key_blocks": [
+    "dotdrv_init",
+    "output",
+    "outputState"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "stepper motor 4 poles.xml",
+      "stored_as": "xml/stepper-motor-4-poles.xml",
+      "md5": "102747642ff6fd91582e0b28809cb92b",
+      "blocks": 51,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

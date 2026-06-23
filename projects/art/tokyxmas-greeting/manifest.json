@@ -1,0 +1,80 @@
+{
+  "family_id": "tokyxmas-greeting",
+  "topic": "art-decoration",
+  "secondary_topics": [
+    "display-matrix-led",
+    "audio-music"
+  ],
+  "proposed_path": "projects/art/tokyxmas-greeting/",
+  "is_hero": true,
+  "description": "Christmas greeting animation with music.",
+  "files": [
+    {
+      "src": "Ben/TokyXmasGreeting_2019 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "b0386279f88a961af222e26a70ea85d2",
+      "blocks": 2238,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Merry Christmas (6) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "1e656bbe577c1e2ddea208d8b23bbeb4",
+      "blocks": 213,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buzzer",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "playnote",
+    "playtone",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben",
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyXmasGreeting_2019 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyxmasgreeting_2019.xml",
+      "md5": "b0386279f88a961af222e26a70ea85d2",
+      "blocks": 2238,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Merry Christmas (6) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/merry-christmas.xml",
+      "md5": "1e656bbe577c1e2ddea208d8b23bbeb4",
+      "blocks": 213,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

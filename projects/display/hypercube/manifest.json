@@ -1,0 +1,45 @@
+{
+  "family_id": "hypercube",
+  "topic": "display-strip-led",
+  "secondary_topics": [
+    "art-decoration"
+  ],
+  "proposed_path": "projects/display/hypercube/",
+  "is_hero": true,
+  "description": "Neopixel-driven LED hypercube animation.",
+  "files": [
+    {
+      "src": "hypercube.xml",
+      "md5": "b95460e133614f12e7f3c6abd41bbaee",
+      "blocks": 301,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "neopixel"
+  ],
+  "key_blocks": [
+    "clrserialrgb",
+    "setserialrgb",
+    "updateserialrgb"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "hypercube.xml",
+      "stored_as": "xml/hypercube.xml",
+      "md5": "b95460e133614f12e7f3c6abd41bbaee",
+      "blocks": 301,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ]
+}

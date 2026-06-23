@@ -1,0 +1,51 @@
+{
+  "family_id": "space-camp-rover",
+  "topic": "robotics-wheels",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/robotics/space-camp-rover/",
+  "is_hero": false,
+  "description": "Online Space Camp 2022 rover robot.",
+  "files": [
+    {
+      "src": "online space camp 2022 rover.xml",
+      "md5": "95938b46b6d0ae28871e1f204633c292",
+      "blocks": 67,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "gamepad",
+    "motor_output",
+    "motor_shield",
+    "servo"
+  ],
+  "key_blocks": [
+    "dotdrv_init",
+    "isGamepadButtonClicked",
+    "isGamepadButtonPressing",
+    "output",
+    "outputState",
+    "outservo"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "online space camp 2022 rover.xml",
+      "stored_as": "xml/online-space-camp-2022-rover.xml",
+      "md5": "95938b46b6d0ae28871e1f204633c292",
+      "blocks": 67,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

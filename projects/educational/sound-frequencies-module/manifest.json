@@ -1,0 +1,43 @@
+{
+  "family_id": "sound-frequencies-module",
+  "topic": "educational-basics",
+  "secondary_topics": [
+    "audio-music"
+  ],
+  "proposed_path": "projects/educational/sound-frequencies-module/",
+  "is_hero": true,
+  "description": "Sound-frequencies demo module by Ben.",
+  "files": [
+    {
+      "src": "Ben/TokyModules_GetSoundFrequencies_4.2 (2021_02_27 23_47_17 UTC).xml",
+      "md5": "6aa612e1e68b7ef7617ab7c5e782d6ef",
+      "blocks": 739,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "buzzer"
+  ],
+  "key_blocks": [
+    "playnote"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyModules_GetSoundFrequencies_4.2 (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/tokymodules_getsoundfrequencies_4.2.xml",
+      "md5": "6aa612e1e68b7ef7617ab7c5e782d6ef",
+      "blocks": 739,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ]
+}

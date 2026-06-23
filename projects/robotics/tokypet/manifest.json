@@ -1,0 +1,159 @@
+{
+  "family_id": "tokypet",
+  "topic": "robotics-walker",
+  "secondary_topics": [
+    "educational-basics"
+  ],
+  "proposed_path": "projects/robotics/tokypet/",
+  "is_hero": true,
+  "description": "Tokypet quadruped/walker \u2014 xy interpolation and walking experiments.",
+  "files": [
+    {
+      "src": "Tokypet/tokypet_xy_8 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "13850c0b833e46004cca13615e618540",
+      "blocks": 390,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Tokypet/tokypet_xy_interpolation (4) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "35237689b75f46eab7b2e26e8769a97a",
+      "blocks": 369,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Tokypet/tokypet_xy (2021_02_27 19_30_50 UTC).xml",
+      "md5": "72c5e850ef4fa6bfb5c259c28bd00e38",
+      "blocks": 264,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Tokypet/tokypet_firstdegree_table (4) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "9f51b35918a80dabaeff8b548427eae8",
+      "blocks": 202,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Ben/tokypet_firstdegree_table (1) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "270a2eba1cb1237cad0ed7ea557c1911",
+      "blocks": 181,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Tokypet/tokypet_walking_3_not_done (2021_02_27 19_30_50 UTC).xml",
+      "md5": "15f963f4cb933d94e2be0b42604a36d7",
+      "blocks": 107,
+      "author": "Tokypet",
+      "version_note": "incomplete",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Tokypet/TokyPet_corriendo (2021_02_27 19_30_50 UTC).xml",
+      "md5": "5ab5e9cbeb21e3cbbf9f1387707d5a3f",
+      "blocks": 61,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "gamepad",
+    "motor_shield",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "clear_screen",
+    "dotdrv_init",
+    "outservo",
+    "print_screen",
+    "read_input",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben",
+    "Tokypet"
+  ],
+  "file_count": 7,
+  "copied_files": [
+    {
+      "original_src": "Tokypet/tokypet_xy_8 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypet_xy_8.xml",
+      "md5": "13850c0b833e46004cca13615e618540",
+      "blocks": 390,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Tokypet/tokypet_xy_interpolation (4) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypet_xy_interpolation.xml",
+      "md5": "35237689b75f46eab7b2e26e8769a97a",
+      "blocks": 369,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Tokypet/tokypet_xy (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypet_xy.xml",
+      "md5": "72c5e850ef4fa6bfb5c259c28bd00e38",
+      "blocks": 264,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Tokypet/tokypet_firstdegree_table (4) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypet_firstdegree_table.xml",
+      "md5": "9f51b35918a80dabaeff8b548427eae8",
+      "blocks": 202,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Ben/tokypet_firstdegree_table (1) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypet_firstdegree_table__ben.xml",
+      "md5": "270a2eba1cb1237cad0ed7ea557c1911",
+      "blocks": 181,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Tokypet/tokypet_walking_3_not_done (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypet_walking_3_not_done.xml",
+      "md5": "15f963f4cb933d94e2be0b42604a36d7",
+      "blocks": 107,
+      "author": "Tokypet",
+      "version_note": "incomplete",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Tokypet/TokyPet_corriendo (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypet_corriendo.xml",
+      "md5": "5ab5e9cbeb21e3cbbf9f1387707d5a3f",
+      "blocks": 61,
+      "author": "Tokypet",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

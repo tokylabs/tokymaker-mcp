@@ -1,0 +1,125 @@
+{
+  "family_id": "tokysnake-iot",
+  "topic": "games",
+  "secondary_topics": [
+    "display-matrix-led",
+    "display-strip-led",
+    "iot"
+  ],
+  "proposed_path": "projects/games/tokysnake-iot/",
+  "is_hero": true,
+  "description": "TokySnake IoT variants (v3 IoT) \u2014 snake game with IoT integration. Split from main tokysnake family in Phase 2.",
+  "files": [
+    {
+      "src": "Community codes/TokySnake_iotv3_nov3a (2021_02_27 19_30_50 UTC).xml",
+      "md5": "201a893b96d820a52ed2018af3d25c49",
+      "blocks": 2643,
+      "author": "Community codes",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "src": "Community codes/TokySnake_iotv3_IN4_Nov02 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "ead8887bd64346bb33a3ce6a1f491830",
+      "blocks": 2631,
+      "author": "Community codes",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "src": "Community codes/TokySnake_iotv3_Oct18 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "e508750d7dd0e27154eae31c1d1f4572",
+      "blocks": 2631,
+      "author": "Community codes",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "src": "Community codes/TokySnake_Final_forV3iot_Sept27 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "97f6ac42c101c1f0ce46c71e662bf80c",
+      "blocks": 2618,
+      "author": "Community codes",
+      "version_note": "final build",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "iot",
+    "motor_output",
+    "neopixel",
+    "screen",
+    "servo",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "istouchclicked",
+    "output",
+    "outservo",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben",
+    "Community codes",
+    "granada"
+  ],
+  "file_count": 4,
+  "copied_files": [
+    {
+      "original_src": "Community codes/TokySnake_iotv3_nov3a (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokysnake_iotv3_nov3a.xml",
+      "md5": "201a893b96d820a52ed2018af3d25c49",
+      "blocks": 2643,
+      "author": "Community codes",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Community codes/TokySnake_iotv3_IN4_Nov02 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokysnake_iotv3_in4_nov02.xml",
+      "md5": "ead8887bd64346bb33a3ce6a1f491830",
+      "blocks": 2631,
+      "author": "Community codes",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Community codes/TokySnake_iotv3_Oct18 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokysnake_iotv3_oct18.xml",
+      "md5": "e508750d7dd0e27154eae31c1d1f4572",
+      "blocks": 2631,
+      "author": "Community codes",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Community codes/TokySnake_Final_forV3iot_Sept27 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokysnake_final_forv3iot_sept27.xml",
+      "md5": "97f6ac42c101c1f0ce46c71e662bf80c",
+      "blocks": 2618,
+      "author": "Community codes",
+      "version_note": "final build",
+      "complexity": "complex"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "family_id": "pomodoro",
+  "topic": "clock-timer",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/clock-timer/pomodoro/",
+  "is_hero": true,
+  "description": "Pomodoro timer variants.",
+  "files": [
+    {
+      "src": "pomodoro/pomodoro_javier (5) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "85ede679840b5210672ddee5327f6d09",
+      "blocks": 560,
+      "author": "pomodoro",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "pomodoro/pomodoro_tokymaker2 (4) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "08a35f9873ffc728933d12a128de2fbf",
+      "blocks": 223,
+      "author": "pomodoro",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "buzzer",
+    "iot",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "istouchclicked",
+    "istouchpressing",
+    "muteout",
+    "playnote",
+    "print_screen",
+    "screen_drawcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "pomodoro"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "pomodoro/pomodoro_javier (5) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/pomodoro_javier.xml",
+      "md5": "85ede679840b5210672ddee5327f6d09",
+      "blocks": 560,
+      "author": "pomodoro",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "pomodoro/pomodoro_tokymaker2 (4) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/pomodoro_tokymaker2.xml",
+      "md5": "08a35f9873ffc728933d12a128de2fbf",
+      "blocks": 223,
+      "author": "pomodoro",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

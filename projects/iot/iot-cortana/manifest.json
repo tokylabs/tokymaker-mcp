@@ -1,0 +1,77 @@
+{
+  "family_id": "iot-cortana",
+  "topic": "iot",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/iot/iot-cortana/",
+  "is_hero": true,
+  "description": "Cortana voice-assistant style cloud demo.",
+  "files": [
+    {
+      "src": "Tokycloud_plus_cortana_V1 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "23b21ae124cfd012dc9537fa0fd02d69",
+      "blocks": 380,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "IOT_Cortana (2021_02_27 19_30_50 UTC).xml",
+      "md5": "64080bc7e28267316f2ffdfbf308db52",
+      "blocks": 21,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "iot",
+    "matrix_8x8",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "istouchclicked",
+    "matrix_get",
+    "matrix_set_all",
+    "print_screen",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "Tokycloud_plus_cortana_V1 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokycloud_plus_cortana_v1.xml",
+      "md5": "23b21ae124cfd012dc9537fa0fd02d69",
+      "blocks": 380,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "IOT_Cortana (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iot_cortana.xml",
+      "md5": "64080bc7e28267316f2ffdfbf308db52",
+      "blocks": 21,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

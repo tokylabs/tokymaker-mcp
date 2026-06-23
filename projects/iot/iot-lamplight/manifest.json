@@ -1,0 +1,54 @@
+{
+  "family_id": "iot-lamplight",
+  "topic": "iot",
+  "secondary_topics": [
+    "display-strip-led"
+  ],
+  "proposed_path": "projects/iot/iot-lamplight/",
+  "is_hero": false,
+  "description": "Smart lamp controlled via IoT.",
+  "files": [
+    {
+      "src": "IOT_LampLight (2021_02_27 19_30_50 UTC).xml",
+      "md5": "592145391a9c528579bff90c99685048",
+      "blocks": 37,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "iot",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "print_screen",
+    "read_input",
+    "setserialrgb",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "IOT_LampLight (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iot_lamplight.xml",
+      "md5": "592145391a9c528579bff90c99685048",
+      "blocks": 37,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

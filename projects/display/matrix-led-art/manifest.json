@@ -1,0 +1,275 @@
+{
+  "family_id": "matrix-led-art",
+  "topic": "display-matrix-led",
+  "secondary_topics": [
+    "art-decoration"
+  ],
+  "proposed_path": "projects/display/matrix-led-art/",
+  "is_hero": true,
+  "description": "Matrix-LED experiments: drawings, hearts, image storage.",
+  "files": [
+    {
+      "src": "tracy/logo (2021_02_27 19_30_50 UTC).xml",
+      "md5": "69a0b1f1fc24730e72a4e5704ce195fa",
+      "blocks": 1232,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "tracy/matrix_v3_drawings (2021_02_27 19_30_50 UTC).xml",
+      "md5": "85851e94d53bffc40feb86add36d1b60",
+      "blocks": 360,
+      "author": "tracy",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "src": "Ben/TokyModules_LightLED8x8_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "ab40f7d44738760183dbec7d591364cf",
+      "blocks": 188,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Community codes/Ben_LED_Matrix_map_Test (2021_02_27 19_30_50 UTC).xml",
+      "md5": "7f9cddda6b658488ffbe6991ac1b982c",
+      "blocks": 112,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "matrix (2) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "ae31e6de9351b199bc76a22d4a2952b0",
+      "blocks": 89,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Acelerometro Matriz (2021_02_27 19_30_50 UTC).xml",
+      "md5": "210a819c4d2fbf27027d10ab0f6f97cc",
+      "blocks": 83,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Matrix_Heart (2021_02_27 19_30_50 UTC).xml",
+      "md5": "1734fa277d8422ad3ca01a763d93190e",
+      "blocks": 82,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "ILoveLUX (2021_02_27 19_30_50 UTC).xml",
+      "md5": "2ef7a44a6a26be46cfb4dea3331b2f3f",
+      "blocks": 68,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "decoracion I love Toky matrix led.xml",
+      "md5": "0c81f1c542e2c5615b9da90a06f318b3",
+      "blocks": 68,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Matrix Screen Heart (2021_02_27 19_30_50 UTC).xml",
+      "md5": "f7b96617b9c2d938a4f3eba031867bef",
+      "blocks": 51,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Matrix_TESTS (2021_02_27 19_30_50 UTC).xml",
+      "md5": "e7a9604ce29dadd3c7a2ab893335d25b",
+      "blocks": 50,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "tracy/led_test2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "fad82f49d5b8d950072de090a8b732a3",
+      "blocks": 42,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Community codes/Matrix LED Image (2021_02_27 19_30_50 UTC).xml",
+      "md5": "902f30d6de319b503cd0bfd5165ed177",
+      "blocks": 39,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [
+    "Community codes/LED_Test (2021_02_27 19_30_50 UTC).xml"
+  ],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buttons",
+    "matrix_8x8",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "isbuttonclicked",
+    "matrix_get",
+    "matrix_set_all",
+    "matrix_set_one",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen",
+    "updateserialrgb"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben",
+    "Community codes",
+    "root",
+    "tracy"
+  ],
+  "file_count": 13,
+  "copied_files": [
+    {
+      "original_src": "tracy/logo (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/logo.xml",
+      "md5": "69a0b1f1fc24730e72a4e5704ce195fa",
+      "blocks": 1232,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "tracy/matrix_v3_drawings (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/matrix_v3_drawings.xml",
+      "md5": "85851e94d53bffc40feb86add36d1b60",
+      "blocks": 360,
+      "author": "tracy",
+      "version_note": "v3",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Ben/TokyModules_LightLED8x8_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokymodules_lightled8x8_4.2.xml",
+      "md5": "ab40f7d44738760183dbec7d591364cf",
+      "blocks": 188,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Community codes/Ben_LED_Matrix_map_Test (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ben_led_matrix_map_test.xml",
+      "md5": "7f9cddda6b658488ffbe6991ac1b982c",
+      "blocks": 112,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "matrix (2) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/matrix.xml",
+      "md5": "ae31e6de9351b199bc76a22d4a2952b0",
+      "blocks": 89,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Acelerometro Matriz (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/acelerometro-matriz.xml",
+      "md5": "210a819c4d2fbf27027d10ab0f6f97cc",
+      "blocks": 83,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Matrix_Heart (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/matrix_heart.xml",
+      "md5": "1734fa277d8422ad3ca01a763d93190e",
+      "blocks": 82,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "ILoveLUX (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ilovelux.xml",
+      "md5": "2ef7a44a6a26be46cfb4dea3331b2f3f",
+      "blocks": 68,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "decoracion I love Toky matrix led.xml",
+      "stored_as": "xml/decoracion-i-love-toky-matrix-led.xml",
+      "md5": "0c81f1c542e2c5615b9da90a06f318b3",
+      "blocks": 68,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Matrix Screen Heart (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/matrix-screen-heart.xml",
+      "md5": "f7b96617b9c2d938a4f3eba031867bef",
+      "blocks": 51,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Matrix_TESTS (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/matrix_tests.xml",
+      "md5": "e7a9604ce29dadd3c7a2ab893335d25b",
+      "blocks": 50,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "tracy/led_test2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/led_test2.xml",
+      "md5": "fad82f49d5b8d950072de090a8b732a3",
+      "blocks": 42,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Community codes/Matrix LED Image (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/matrix-led-image.xml",
+      "md5": "902f30d6de319b503cd0bfd5165ed177",
+      "blocks": 39,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

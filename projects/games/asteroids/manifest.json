@@ -1,0 +1,51 @@
+{
+  "family_id": "asteroids",
+  "topic": "games",
+  "secondary_topics": [],
+  "proposed_path": "projects/games/asteroids/",
+  "is_hero": true,
+  "description": "Asteroids-style screen arcade game.",
+  "files": [
+    {
+      "src": "asteroids_ROB_Array.xml",
+      "md5": "dc9415e63849101c19c1728276c7858b",
+      "blocks": 139,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "arrays",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "print_screen",
+    "screen_drawcircle",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "asteroids_ROB_Array.xml",
+      "stored_as": "xml/asteroids_rob_array.xml",
+      "md5": "dc9415e63849101c19c1728276c7858b",
+      "blocks": 139,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

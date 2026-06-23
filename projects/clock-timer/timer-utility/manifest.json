@@ -1,0 +1,65 @@
+{
+  "family_id": "timer-utility",
+  "topic": "clock-timer",
+  "secondary_topics": [],
+  "proposed_path": "projects/clock-timer/timer-utility/",
+  "is_hero": false,
+  "description": "Simple countdown timer screen demo.",
+  "files": [
+    {
+      "src": "dutyCheck (2021_02_27 19_30_50 UTC).xml",
+      "md5": "54dc21f1f8d3cb712d55f591b07b1c7f",
+      "blocks": 77,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "timer (2021_02_27 19_30_50 UTC).xml",
+      "md5": "fb8d97a987892b43a2e1e6aa98d0ac0e",
+      "blocks": 28,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "motor_output",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "output",
+    "print_screen",
+    "read_input",
+    "screen_println",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "dutyCheck (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/dutycheck.xml",
+      "md5": "54dc21f1f8d3cb712d55f591b07b1c7f",
+      "blocks": 77,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "timer (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/timer.xml",
+      "md5": "fb8d97a987892b43a2e1e6aa98d0ac0e",
+      "blocks": 28,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

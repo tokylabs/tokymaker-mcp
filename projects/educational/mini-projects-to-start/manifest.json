@@ -1,0 +1,67 @@
+{
+  "family_id": "mini-projects-to-start",
+  "topic": "educational-basics",
+  "secondary_topics": ["audio", "display", "neopixel", "servo", "touch"],
+  "proposed_path": "projects/educational/mini-projects-to-start/",
+  "is_hero": true,
+  "description": "Community-codes beginner sampler: nine single-concept mini-projects bundled as disabled snippets in one workspace (buzzer, NeoPixel strip + on-head LED, servo, OLED, touchpad).",
+  "files": [
+    {
+      "src": "Community codes/Mini-Projects-to-Start-5 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "3b7644680db27def0a20555f31307862",
+      "blocks": 126,
+      "author": "Community codes",
+      "version_note": "Relocated from projects/iot/tokyiot-demo/ — contains zero IoT blocks; correct topic is educational-basics.",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [
+    "Mini-Projects-to-Start-5.xml"
+  ],
+  "hardware_modules": [
+    "analog_input",
+    "buzzer",
+    "neopixel",
+    "screen",
+    "servo",
+    "touch"
+  ],
+  "key_blocks": [
+    "main_repeat",
+    "playtone",
+    "math_mapinput",
+    "setserialrgb",
+    "clrserialrgb",
+    "outservo",
+    "print_screen",
+    "screen_println",
+    "update_screen",
+    "clear_screen",
+    "text_join_str_num",
+    "read_input",
+    "istouchclicked",
+    "controls_if",
+    "logic_compare",
+    "math_change",
+    "variables_get",
+    "delayms"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Community codes/Mini-Projects-to-Start-5 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/mini-projects-to-start-5.xml",
+      "md5": "3b7644680db27def0a20555f31307862",
+      "blocks": 126,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "subproject_count": 9,
+  "notes": "Every top-level main_repeat in the workspace is disabled=\"true\". The author left them as a catalogue of independent exercises — students enable one at a time to study a single concept. There are NO IoT blocks anywhere in this file; despite its original folder placement under projects/iot/tokyiot-demo, this is a hardware-basics sampler."
+}

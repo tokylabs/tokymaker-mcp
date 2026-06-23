@@ -1,0 +1,51 @@
+{
+  "family_id": "warpdrive",
+  "topic": "games",
+  "secondary_topics": [],
+  "proposed_path": "projects/games/warpdrive/",
+  "is_hero": true,
+  "description": "Warp-drive WIP arcade prototype.",
+  "files": [
+    {
+      "src": "Community codes/WarpDrive_WIP_v1 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "ae3eb982e33e9e75ea1e4d07194c75b6",
+      "blocks": 124,
+      "author": "Community codes",
+      "version_note": "work in progress",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buttons",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "isbuttonclicked",
+    "istouchclicked",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_setcursor",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Community codes/WarpDrive_WIP_v1 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/warpdrive_wip_v1.xml",
+      "md5": "ae3eb982e33e9e75ea1e4d07194c75b6",
+      "blocks": 124,
+      "author": "Community codes",
+      "version_note": "work in progress",
+      "complexity": "advanced"
+    }
+  ]
+}

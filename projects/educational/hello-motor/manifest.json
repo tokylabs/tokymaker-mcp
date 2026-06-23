@@ -1,0 +1,45 @@
+{
+  "family_id": "hello-motor",
+  "topic": "educational-basics",
+  "secondary_topics": [],
+  "proposed_path": "projects/educational/hello-motor/",
+  "is_hero": true,
+  "description": "Minimal beginner program — a servo angle follows the IN1 rotation knob (0..180 degrees). The canonical 'move a servo' starting point.",
+  "files": [
+    {
+      "src": "xml/hello-motor.xml",
+      "md5": "c4117488a7a8773bf4bee69e6aeda1d4",
+      "blocks": 3,
+      "author": "tokymaker-mcp",
+      "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+      "complexity": "beginner"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "servo",
+    "analog_input"
+  ],
+  "key_blocks": [
+    "main_repeat",
+    "outservo",
+    "math_mapinput"
+  ],
+  "complexity": "beginner",
+  "authors": [
+    "tokymaker-mcp",
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "xml/hello-motor.xml",
+      "stored_as": "xml/hello-motor.xml",
+      "md5": "c4117488a7a8773bf4bee69e6aeda1d4",
+      "blocks": 3,
+      "author": "tokymaker-mcp",
+      "version_note": "",
+      "complexity": "beginner"
+    }
+  ]
+}

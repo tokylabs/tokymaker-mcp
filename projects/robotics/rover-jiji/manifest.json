@@ -1,0 +1,45 @@
+{
+  "family_id": "rover-jiji",
+  "topic": "robotics-wheels",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/robotics/rover-jiji/",
+  "is_hero": false,
+  "description": "Toverjiji wheeled rover by gamepad.",
+  "files": [
+    {
+      "src": "rover/toverjiji1 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "48f6818cd9e9f6e35f7378ad11f4f1e3",
+      "blocks": 74,
+      "author": "rover",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "gamepad",
+    "servo"
+  ],
+  "key_blocks": [
+    "isGamepadButtonClicked",
+    "outservo"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "rover"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "rover/toverjiji1 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/toverjiji1.xml",
+      "md5": "48f6818cd9e9f6e35f7378ad11f4f1e3",
+      "blocks": 74,
+      "author": "rover",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

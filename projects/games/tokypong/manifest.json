@@ -1,0 +1,162 @@
+{
+  "family_id": "tokypong",
+  "topic": "games",
+  "secondary_topics": [
+    "display-matrix-led",
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/games/tokypong/",
+  "is_hero": true,
+  "description": "Pong-style paddle games \u2014 multiple authors, includes LED-matrix and screen versions.",
+  "files": [
+    {
+      "src": "tracy/pong2.8_4.2 (2021_02_27 23_47_17 UTC).xml",
+      "md5": "d2e5b686197cb3b0e3584c0bab6f44f5",
+      "blocks": 3254,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "tracy/pong_20 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "96f00513e54737b79a1b2e624af0e283",
+      "blocks": 1772,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "tracy/TokyPongLED_v1.0 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "90fd66161e14286d973774312b5888c3",
+      "blocks": 1054,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Community codes/TokyPong_May19 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "dc1037dc6f57804bc368e348a811fe00",
+      "blocks": 482,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Community codes/TokyPong_V2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "1c6fdafd9cc40e949e1bb09a78bf2bfe",
+      "blocks": 481,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "loco pong 2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "69bbc6e4195da0610ca045a299c48f0b",
+      "blocks": 132,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [
+    "Community codes/TokyPong_v2a (2021_02_27 19_30_50 UTC).xml",
+    "Community codes/TokyPong_V2 (2021_02_27 23_47_17 UTC).xml"
+  ],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "iot",
+    "matrix_8x8",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "istouchclicked",
+    "matrix_get",
+    "matrix_set_all",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Community codes",
+    "root",
+    "tracy"
+  ],
+  "file_count": 6,
+  "copied_files": [
+    {
+      "original_src": "tracy/pong2.8_4.2 (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/pong2.8_4.2.xml",
+      "md5": "d2e5b686197cb3b0e3584c0bab6f44f5",
+      "blocks": 3254,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "tracy/pong_20 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/pong_20.xml",
+      "md5": "96f00513e54737b79a1b2e624af0e283",
+      "blocks": 1772,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "tracy/TokyPongLED_v1.0 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypongled_v1.0.xml",
+      "md5": "90fd66161e14286d973774312b5888c3",
+      "blocks": 1054,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Community codes/TokyPong_May19 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypong_may19.xml",
+      "md5": "dc1037dc6f57804bc368e348a811fe00",
+      "blocks": 482,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Community codes/TokyPong_V2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokypong_v2.xml",
+      "md5": "1c6fdafd9cc40e949e1bb09a78bf2bfe",
+      "blocks": 481,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "loco pong 2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/loco-pong-2.xml",
+      "md5": "69bbc6e4195da0610ca045a299c48f0b",
+      "blocks": 132,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

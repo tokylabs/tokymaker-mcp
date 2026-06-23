@@ -1,0 +1,56 @@
+{
+  "family_id": "camera-cccc",
+  "topic": "vision-camera",
+  "secondary_topics": [],
+  "proposed_path": "projects/vision/camera-cccc/",
+  "is_hero": true,
+  "description": "Pixy-camera color-classifier learning demo.",
+  "files": [
+    {
+      "src": "Leo/camerCCC_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "a42684e9b72ef9b1dca3176f28fa8ee5",
+      "blocks": 77,
+      "author": "Leo",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [
+    "granada/camerCCC_4.3 (2021_02_27 19_30_50 UTC).xml"
+  ],
+  "hardware_modules": [
+    "neopixel",
+    "pixy_camera",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "pixy_getblockattr",
+    "pixy_init",
+    "pixy_ishasblockkind",
+    "pixy_setlamp",
+    "pixy_setled",
+    "pixy_updateblocks",
+    "print_screen",
+    "screen_fillcircle",
+    "screen_setcursor",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "Leo"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Leo/camerCCC_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/camerccc_4.3.xml",
+      "md5": "a42684e9b72ef9b1dca3176f28fa8ee5",
+      "blocks": 77,
+      "author": "Leo",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

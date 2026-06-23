@@ -1,0 +1,48 @@
+{
+  "family_id": "metal-body-remote-robot",
+  "topic": "robotics-wheels",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/robotics/metal-body-remote-robot/",
+  "is_hero": false,
+  "description": "Metal-bodied remote-controlled rover.",
+  "files": [
+    {
+      "src": "metal body remote robot.xml",
+      "md5": "8adff94bba2489335bcf9fd0204c22bb",
+      "blocks": 43,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "gamepad",
+    "motor_output",
+    "motor_shield"
+  ],
+  "key_blocks": [
+    "dotdrv_init",
+    "isGamepadButtonPressing",
+    "output",
+    "outputState"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "metal body remote robot.xml",
+      "stored_as": "xml/metal-body-remote-robot.xml",
+      "md5": "8adff94bba2489335bcf9fd0204c22bb",
+      "blocks": 43,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

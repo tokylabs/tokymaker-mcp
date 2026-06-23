@@ -1,0 +1,74 @@
+{
+  "family_id": "tokyiot-demo",
+  "topic": "iot",
+  "secondary_topics": [],
+  "proposed_path": "projects/iot/tokyiot-demo/",
+  "is_hero": true,
+  "description": "Compact dashboard IoT demo — 40-block publish-and-actuate sample (humidity / temp / photocell / battery telemetry plus an actuator.onoff subscribe driving an output).",
+  "files": [
+    {
+      "src": "TokyIot_demo (2021_02_27 23_47_17 UTC).xml",
+      "md5": "6434c03c3fc2bac8e5292e93fd649251",
+      "blocks": 40,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "iot",
+    "motor_output",
+    "ultrasonic_sensor"
+  ],
+  "key_blocks": [
+    "wifi_set",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "iotplatform_getdata",
+    "iot_isconnected",
+    "read_input",
+    "output",
+    "ultrasonic_read"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "TokyIot_demo (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/tokyiot_demo.xml",
+      "md5": "6434c03c3fc2bac8e5292e93fd649251",
+      "blocks": 40,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "removed_files": [
+    {
+      "stored_as": "xml/mini-projects-to-start-5.xml",
+      "md5": "3b7644680db27def0a20555f31307862",
+      "blocks": 126,
+      "relocated_to": "projects/educational/mini-projects-to-start/xml/mini-projects-to-start-5.xml",
+      "reason": "Contains zero IoT blocks; Phase-3 audit identified it as an educational-basics sampler, not an IoT example."
+    },
+    {
+      "stored_as": "xml/mini_iot_projects_to_start.xml",
+      "md5": "0656357418f30eda1d0c9704fa035bbc",
+      "blocks": 109,
+      "relocated_to": "projects/iot/mini-iot-projects-to-start/xml/mini-iot-projects-to-start.xml",
+      "reason": "Canonical Adafruit-IO starter pack — promoted to its own hero family."
+    },
+    {
+      "stored_as": "xml/iot-examples-to-start.xml",
+      "md5": "cf23f56afb324b9eb16fcb7fe117ac76",
+      "blocks": 109,
+      "relocated_to": null,
+      "reason": "Near-byte-identical sibling of mini_iot_projects_to_start.xml (diff was only: sub-project #1 disabled-state, one timer period 4 vs 5, one comment-box height). Dropped as duplicate; documented in projects/iot/mini-iot-projects-to-start/manifest.json duplicates_to_drop[]."
+    }
+  ]
+}

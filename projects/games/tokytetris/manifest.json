@@ -1,0 +1,100 @@
+{
+  "family_id": "tokytetris",
+  "topic": "games",
+  "secondary_topics": [
+    "display-matrix-led",
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/games/tokytetris/",
+  "is_hero": true,
+  "description": "Tetris implementation on Tokymaker's 8x8 matrix LED with gamepad controls.",
+  "files": [
+    {
+      "src": "TokyTetris_v5_Modified_Aug29_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "5da054e202ddd3ed86671a20d6765e75",
+      "blocks": 3810,
+      "author": "root",
+      "version_note": "v5",
+      "complexity": "complex"
+    },
+    {
+      "src": "Ben/TokyTetris_v5_Aug11_Final_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "1d76d0c0ef113224123801e5b1615c09",
+      "blocks": 3714,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    },
+    {
+      "src": "Ben/TokyTetris_v5_July25a_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "21c87663344dbb202ed0f614ff3781e2",
+      "blocks": 3604,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "matrix_8x8",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "istouchpressing",
+    "matrix_get",
+    "matrix_set_all",
+    "matrix_set_one",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben",
+    "root"
+  ],
+  "file_count": 3,
+  "copied_files": [
+    {
+      "original_src": "TokyTetris_v5_Modified_Aug29_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokytetris_v5_modified_aug29_4.2.xml",
+      "md5": "5da054e202ddd3ed86671a20d6765e75",
+      "blocks": 3810,
+      "author": "root",
+      "version_note": "v5",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Ben/TokyTetris_v5_Aug11_Final_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokytetris_v5_aug11_final_4.2.xml",
+      "md5": "1d76d0c0ef113224123801e5b1615c09",
+      "blocks": 3714,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Ben/TokyTetris_v5_July25a_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokytetris_v5_july25a_4.2.xml",
+      "md5": "21c87663344dbb202ed0f614ff3781e2",
+      "blocks": 3604,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "family_id": "ottoky-eyes",
+  "topic": "display-matrix-led",
+  "secondary_topics": [],
+  "proposed_path": "projects/display/ottoky-eyes/",
+  "is_hero": true,
+  "description": "Animated eyes/face for Ottoky head \u2014 screen drawings and servo blinks.",
+  "files": [
+    {
+      "src": "tracy/eyes_afterCam (2021_02_27 19_30_50 UTC).xml",
+      "md5": "7a659530d4601a6823aa2bb4704ee2db",
+      "blocks": 687,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "face/face 5.xml",
+      "md5": "adcdf684f710bdb354d08a807d522c00",
+      "blocks": 165,
+      "author": "face",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "parpado (2021_02_27 19_30_50 UTC).xml",
+      "md5": "366c4f7f8c77a5f6b17de8c585f4fa6f",
+      "blocks": 46,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "motor_shield",
+    "pixy_camera",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "dotdrv_init",
+    "outservo",
+    "pixy_getblockattr",
+    "pixy_init",
+    "pixy_ishasblockkind",
+    "pixy_setlamp",
+    "pixy_setled",
+    "pixy_updateblocks",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "face",
+    "root",
+    "tracy"
+  ],
+  "file_count": 3,
+  "copied_files": [
+    {
+      "original_src": "tracy/eyes_afterCam (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/eyes_aftercam.xml",
+      "md5": "7a659530d4601a6823aa2bb4704ee2db",
+      "blocks": 687,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "face/face 5.xml",
+      "stored_as": "xml/face-5.xml",
+      "md5": "adcdf684f710bdb354d08a807d522c00",
+      "blocks": 165,
+      "author": "face",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "parpado (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/parpado.xml",
+      "md5": "366c4f7f8c77a5f6b17de8c585f4fa6f",
+      "blocks": 46,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "family_id": "iot-fridge",
+  "topic": "iot",
+  "secondary_topics": [
+    "audio-music"
+  ],
+  "proposed_path": "projects/iot/iot-fridge/",
+  "is_hero": false,
+  "description": "Smart fridge IoT demo.",
+  "files": [
+    {
+      "src": "XCJ_fridge_2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "69b7a48451731cdef3ef9176d20407fe",
+      "blocks": 89,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buzzer",
+    "iot",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "muteout",
+    "playnote",
+    "print_screen",
+    "read_input",
+    "screen_println",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "XCJ_fridge_2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/xcj_fridge_2.xml",
+      "md5": "69b7a48451731cdef3ef9176d20407fe",
+      "blocks": 89,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

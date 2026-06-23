@@ -1,0 +1,161 @@
+{
+  "family_id": "led-strip-effects",
+  "topic": "display-strip-led",
+  "secondary_topics": [
+    "art-decoration"
+  ],
+  "proposed_path": "projects/display/led-strip-effects/",
+  "is_hero": true,
+  "description": "Neopixel/serial-RGB light effects.",
+  "files": [
+    {
+      "src": "tracy/lightining5 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "f274bc6c55f0d5b37c3e3a5de3f9a6cb",
+      "blocks": 249,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "light effect Strip (2021_02_27 19_30_50 UTC).xml",
+      "md5": "76e7015c55fcb59c1569c523e4507df0",
+      "blocks": 81,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Iron man (2021_02_27 19_30_50 UTC).xml",
+      "md5": "0ac4e0da7100aced102fc93b5a22733e",
+      "blocks": 79,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Led Color Effect (2021_02_27 23_47_17 UTC).xml",
+      "md5": "c9e51010f52be23732297cec5f0602e1",
+      "blocks": 74,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "flowing+rainbow+led.xml",
+      "md5": "0f53bd109056c2641fd91ba56e609e45",
+      "blocks": 60,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "equalizer (2021_02_27 19_30_50 UTC).xml",
+      "md5": "a7bcee8227ebd571e6bd274d78d30673",
+      "blocks": 41,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Perfect_pink_Young (2021_02_27 19_30_50 UTC).xml",
+      "md5": "06894bdf1161f86df9a45f107d75cace",
+      "blocks": 37,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buttons",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "isbuttonclicked",
+    "print_screen",
+    "read_input",
+    "screen_drawline",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root",
+    "tracy"
+  ],
+  "file_count": 7,
+  "copied_files": [
+    {
+      "original_src": "tracy/lightining5 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/lightining5.xml",
+      "md5": "f274bc6c55f0d5b37c3e3a5de3f9a6cb",
+      "blocks": 249,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "light effect Strip (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/light-effect-strip.xml",
+      "md5": "76e7015c55fcb59c1569c523e4507df0",
+      "blocks": 81,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Iron man (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iron-man.xml",
+      "md5": "0ac4e0da7100aced102fc93b5a22733e",
+      "blocks": 79,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Led Color Effect (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/led-color-effect.xml",
+      "md5": "c9e51010f52be23732297cec5f0602e1",
+      "blocks": 74,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "flowing+rainbow+led.xml",
+      "stored_as": "xml/flowing+rainbow+led.xml",
+      "md5": "0f53bd109056c2641fd91ba56e609e45",
+      "blocks": 60,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "equalizer (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/equalizer.xml",
+      "md5": "a7bcee8227ebd571e6bd274d78d30673",
+      "blocks": 41,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Perfect_pink_Young (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/perfect_pink_young.xml",
+      "md5": "06894bdf1161f86df9a45f107d75cace",
+      "blocks": 37,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

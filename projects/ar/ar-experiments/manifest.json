@@ -1,0 +1,161 @@
+{
+  "family_id": "ar-experiments",
+  "topic": "ar",
+  "secondary_topics": [],
+  "proposed_path": "projects/ar/ar-experiments/",
+  "is_hero": true,
+  "description": "Augmented-reality model/sphere/text experiments.",
+  "files": [
+    {
+      "src": "AR/text (2021_02_27 19_30_50 UTC).xml",
+      "md5": "42ba6ba5cdb401c3370e2413b5e4489c",
+      "blocks": 55,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AR/test_text (2021_02_27 19_30_50 UTC).xml",
+      "md5": "3d57c9702db9e4c4ed0262b3554d2074",
+      "blocks": 43,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AR/tests_ar_models_models (2021_02_27 19_30_50 UTC).xml",
+      "md5": "80a78e2609336e0e638c7b0cf2b7d7b7",
+      "blocks": 36,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "AR/artest (2) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "fea6c4a22a0f352869b944d23f9514ab",
+      "blocks": 24,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "src": "AR/AR test rotation (2021_02_27 19_30_50 UTC).xml",
+      "md5": "778abe6a6ff81ac35139b5523502ff2f",
+      "blocks": 20,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "src": "bugAR (2021_02_27 19_30_50 UTC).xml",
+      "md5": "88bf85cd8077e1bc035cf58409e859ec",
+      "blocks": 20,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "src": "AR/ar_leo_v2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "a1a085ea9a78245b7477edbd7c23c5c4",
+      "blocks": 19,
+      "author": "AR",
+      "version_note": "v2",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [
+    "AR/AR test rotation (2021_02_27 23_47_17 UTC).xml"
+  ],
+  "hardware_modules": [
+    "ar"
+  ],
+  "key_blocks": [
+    "ar_box_update",
+    "ar_model_create",
+    "ar_model_update",
+    "ar_position_3",
+    "ar_position_set",
+    "ar_remove",
+    "ar_rotation_3",
+    "ar_rotation_set",
+    "ar_scale_3",
+    "ar_scale_set",
+    "ar_set_color",
+    "ar_showhide",
+    "ar_showhide_axes",
+    "ar_sphere_update",
+    "ar_text_create",
+    "ar_text_update"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "AR",
+    "root"
+  ],
+  "file_count": 7,
+  "copied_files": [
+    {
+      "original_src": "AR/text (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/text.xml",
+      "md5": "42ba6ba5cdb401c3370e2413b5e4489c",
+      "blocks": 55,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AR/test_text (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/test_text.xml",
+      "md5": "3d57c9702db9e4c4ed0262b3554d2074",
+      "blocks": 43,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AR/tests_ar_models_models (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tests_ar_models_models.xml",
+      "md5": "80a78e2609336e0e638c7b0cf2b7d7b7",
+      "blocks": 36,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "AR/artest (2) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/artest.xml",
+      "md5": "fea6c4a22a0f352869b944d23f9514ab",
+      "blocks": 24,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "original_src": "AR/AR test rotation (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ar-test-rotation.xml",
+      "md5": "778abe6a6ff81ac35139b5523502ff2f",
+      "blocks": 20,
+      "author": "AR",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "original_src": "bugAR (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/bugar.xml",
+      "md5": "88bf85cd8077e1bc035cf58409e859ec",
+      "blocks": 20,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    },
+    {
+      "original_src": "AR/ar_leo_v2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ar_leo_v2.xml",
+      "md5": "a1a085ea9a78245b7477edbd7c23c5c4",
+      "blocks": 19,
+      "author": "AR",
+      "version_note": "v2",
+      "complexity": "basic"
+    }
+  ]
+}

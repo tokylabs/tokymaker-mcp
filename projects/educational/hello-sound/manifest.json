@@ -1,0 +1,45 @@
+{
+  "family_id": "hello-sound",
+  "topic": "educational-basics",
+  "secondary_topics": [],
+  "proposed_path": "projects/educational/hello-sound/",
+  "is_hero": true,
+  "description": "Minimal beginner program — play a steady tone on the buzzer. The canonical 'make a sound / beep' starting point.",
+  "files": [
+    {
+      "src": "xml/hello-sound.xml",
+      "md5": "64f72c3a740d9c9a583decfae7c6cffb",
+      "blocks": 5,
+      "author": "tokymaker-mcp",
+      "version_note": "Extracted from mini-projects-to-start §; enabled, made standalone, hardware-validated.",
+      "complexity": "beginner"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "buzzer"
+  ],
+  "key_blocks": [
+    "main_repeat",
+    "playtone",
+    "delayms",
+    "math_number"
+  ],
+  "complexity": "beginner",
+  "authors": [
+    "tokymaker-mcp",
+    "Community codes"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "xml/hello-sound.xml",
+      "stored_as": "xml/hello-sound.xml",
+      "md5": "64f72c3a740d9c9a583decfae7c6cffb",
+      "blocks": 5,
+      "author": "tokymaker-mcp",
+      "version_note": "",
+      "complexity": "beginner"
+    }
+  ]
+}

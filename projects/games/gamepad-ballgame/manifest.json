@@ -1,0 +1,123 @@
+{
+  "family_id": "gamepad-ballgame",
+  "topic": "games",
+  "secondary_topics": [
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/games/gamepad-ballgame/",
+  "is_hero": true,
+  "description": "Ball game controlled with the gamepad.",
+  "files": [
+    {
+      "src": "gamepad/gamepad array 5.xml",
+      "md5": "eae75c76a05d4a57ae4cf053d6302e5c",
+      "blocks": 371,
+      "author": "gamepad",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Gamepad_ballgame (2021_02_27 19_30_50 UTC).xml",
+      "md5": "e6ca7d5fa8672b32c0006fbb8d0fafc0",
+      "blocks": 356,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Game buttons (2021_02_27 23_47_17 UTC).xml",
+      "md5": "50743bea595ede6d7fd4c6046a890746",
+      "blocks": 234,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "game (5) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "c5c8ec53c82a10a9d5842d73914ff8e6",
+      "blocks": 226,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buttons",
+    "buzzer",
+    "matrix_8x8",
+    "motor_output",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "isbuttonclicked",
+    "istouchclicked",
+    "matrix_get",
+    "matrix_set_all",
+    "muteout",
+    "output",
+    "playtone",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawcircle",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "gamepad",
+    "root"
+  ],
+  "file_count": 4,
+  "copied_files": [
+    {
+      "original_src": "gamepad/gamepad array 5.xml",
+      "stored_as": "xml/gamepad-array-5.xml",
+      "md5": "eae75c76a05d4a57ae4cf053d6302e5c",
+      "blocks": 371,
+      "author": "gamepad",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Gamepad_ballgame (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/gamepad_ballgame.xml",
+      "md5": "e6ca7d5fa8672b32c0006fbb8d0fafc0",
+      "blocks": 356,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Game buttons (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/game-buttons.xml",
+      "md5": "50743bea595ede6d7fd4c6046a890746",
+      "blocks": 234,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "game (5) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/game.xml",
+      "md5": "c5c8ec53c82a10a9d5842d73914ff8e6",
+      "blocks": 226,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

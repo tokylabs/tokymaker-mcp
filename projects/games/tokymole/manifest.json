@@ -1,0 +1,68 @@
+{
+  "family_id": "tokymole",
+  "topic": "games",
+  "secondary_topics": [
+    "iot",
+    "audio-music"
+  ],
+  "proposed_path": "projects/games/tokymole/",
+  "is_hero": true,
+  "description": "Whack-a-mole style game with IoT scoreboard.",
+  "files": [
+    {
+      "src": "Ben/TokyMole_v5_Sept10c_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "3da304e7c2df34f4503a18cb806e9edf",
+      "blocks": 1055,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buzzer",
+    "iot",
+    "neopixel",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "muteout",
+    "playnote",
+    "playtone",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyMole_v5_Sept10c_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokymole_v5_sept10c_4.3.xml",
+      "md5": "3da304e7c2df34f4503a18cb806e9edf",
+      "blocks": 1055,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ]
+}

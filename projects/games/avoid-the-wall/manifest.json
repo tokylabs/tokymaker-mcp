@@ -1,0 +1,56 @@
+{
+  "family_id": "avoid-the-wall",
+  "topic": "games",
+  "secondary_topics": [
+    "display-strip-led"
+  ],
+  "proposed_path": "projects/games/avoid-the-wall/",
+  "is_hero": true,
+  "description": "Avoid-the-wall side-scroller mini-game.",
+  "files": [
+    {
+      "src": "AvoidTheWall (2021_02_27 23_47_17 UTC).xml",
+      "md5": "24a585fd89bcc2a25c73e47fba863625",
+      "blocks": 196,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "istouchclicked",
+    "print_screen",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "AvoidTheWall (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/avoidthewall.xml",
+      "md5": "24a585fd89bcc2a25c73e47fba863625",
+      "blocks": 196,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

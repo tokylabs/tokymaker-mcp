@@ -1,0 +1,52 @@
+{
+  "family_id": "ottoky-control-gamepad",
+  "topic": "controllers-gamepad",
+  "secondary_topics": [
+    "robotics-walker"
+  ],
+  "proposed_path": "projects/controllers/ottoky-control-gamepad/",
+  "is_hero": true,
+  "description": "Generic Ottoky-control gamepad mapping.",
+  "files": [
+    {
+      "src": "Ben/Ottoky control.xml",
+      "md5": "062f43f436203aebdeefa477a96e7e05",
+      "blocks": 32,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "gamepad",
+    "motor_shield",
+    "ottoky",
+    "servo"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "dotdrv_init",
+    "isGamepadButtonClicked",
+    "ottoky_move",
+    "outservo",
+    "read_input"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/Ottoky control.xml",
+      "stored_as": "xml/ottoky-control.xml",
+      "md5": "062f43f436203aebdeefa477a96e7e05",
+      "blocks": 32,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

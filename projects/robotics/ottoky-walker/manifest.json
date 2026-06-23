@@ -1,0 +1,425 @@
+{
+  "family_id": "ottoky-walker",
+  "topic": "robotics-walker",
+  "secondary_topics": [
+    "audio-music"
+  ],
+  "proposed_path": "projects/robotics/ottoky-walker/",
+  "is_hero": true,
+  "description": "Otto-style biped walker robot programs (servo gait, ultrasonic).",
+  "files": [
+    {
+      "src": "tracy/otto_v2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "712a81b401b55b26b83d895b855e2052",
+      "blocks": 1870,
+      "author": "tracy",
+      "version_note": "v2",
+      "complexity": "complex"
+    },
+    {
+      "src": "granada/ottoky ben modified.xml",
+      "md5": "2bf20868777903baa384f83eed132975",
+      "blocks": 932,
+      "author": "granada",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Ben/ottoky_ben_2021112_edited20231108.xml",
+      "md5": "aa7f85bb03c85b8197275938a734861d",
+      "blocks": 927,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "granada/ottoky ben.xml",
+      "md5": "e63acdf0c18a07feacf3d8c8940d799e",
+      "blocks": 927,
+      "author": "granada",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "ottoky wheels/ottoky wheels pomodoro + gamepad + arm.xml",
+      "md5": "56979ebd7d8312e5b989f83b6a73adbe",
+      "blocks": 683,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "ottoky simple (6).xml",
+      "md5": "70485be6bb037366f8506f1a3b6f1b45",
+      "blocks": 558,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "ottoky_emotions_motorshield_6.xml",
+      "md5": "8cc638f96750f988f9f7b33bc87fe2e8",
+      "blocks": 414,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "Ottoky_v4 (2021_02_27 23_47_17 UTC).xml",
+      "md5": "e2acf2e73caab044a6944247a245a0f7",
+      "blocks": 244,
+      "author": "root",
+      "version_note": "v4",
+      "complexity": "advanced"
+    },
+    {
+      "src": "ottoky wheels/ottoky wheels 3.xml",
+      "md5": "6a16d09ac95e4501fa76366d67a801ec",
+      "blocks": 224,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "TokyOtto_walk (3) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "45c2143442fe8914ac3a3fccb1d0d7fd",
+      "blocks": 207,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "OTToky (3) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "2ce323484331fbcfe0288a4ee9d50fb3",
+      "blocks": 193,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "tokyotto3 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "7e85ce7bcce6fcb4c37f54aa395861de",
+      "blocks": 157,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "ottoky wheels/OTTOKY WHEELS simple 2.xml",
+      "md5": "e0871072047589cc657a2b1ab3f1621c",
+      "blocks": 85,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "ottoky 2eyes (2021_02_27 19_30_50 UTC).xml",
+      "md5": "3b9b43d48b7c755847a962fa504294ca",
+      "blocks": 79,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "ottoky eye (2021_02_27 19_30_50 UTC).xml",
+      "md5": "4189cc0e0688b04d0172e32259375861",
+      "blocks": 67,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "granada/robot ottoky car granadabot.xml",
+      "md5": "199b465af3abc0ef3d0e5ce46cba65ac",
+      "blocks": 55,
+      "author": "granada",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "ottoky arm motorshield 1.xml",
+      "md5": "5d8498c01bb4e119a7209b6710aa574c",
+      "blocks": 34,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Ottoky control.xml",
+      "md5": "062f43f436203aebdeefa477a96e7e05",
+      "blocks": 32,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "ottoky wheels/OTTOKY WHEELS simple.xml",
+      "md5": "238d5628cd9782f283dd8bc64ed7f48f",
+      "blocks": 31,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "ottoky lite.xml",
+      "md5": "2a42ddd76f160f5265b2796c0a2ea7da",
+      "blocks": 10,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buttons",
+    "buzzer",
+    "gamepad",
+    "iot",
+    "matrix_8x8",
+    "motor_output",
+    "motor_shield",
+    "neopixel",
+    "ottoky",
+    "pixy_camera",
+    "screen",
+    "servo",
+    "touch",
+    "ultrasonic_sensor"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "clear_screen",
+    "clrserialrgb",
+    "dotdrv_init",
+    "iot_isconnected",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "isGamepadButtonClicked",
+    "isGamepadButtonPressing",
+    "isbuttonclicked",
+    "istouchclicked",
+    "istouchpressing",
+    "matrix_get",
+    "matrix_set_all",
+    "muteout",
+    "ottoky_init",
+    "ottoky_move",
+    "outputState",
+    "outservo",
+    "pixy_getblockattr",
+    "pixy_init",
+    "pixy_ishasblockkind",
+    "pixy_setlamp",
+    "pixy_setled",
+    "pixy_updateblocks",
+    "playnote",
+    "playtone",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_draw_matrix8",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_paint_image",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "ultrasonic_read",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben",
+    "granada",
+    "ottoky wheels",
+    "root",
+    "tracy"
+  ],
+  "file_count": 20,
+  "copied_files": [
+    {
+      "original_src": "tracy/otto_v2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/otto_v2.xml",
+      "md5": "712a81b401b55b26b83d895b855e2052",
+      "blocks": 1870,
+      "author": "tracy",
+      "version_note": "v2",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "granada/ottoky ben modified.xml",
+      "stored_as": "xml/ottoky-ben-modified.xml",
+      "md5": "2bf20868777903baa384f83eed132975",
+      "blocks": 932,
+      "author": "granada",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Ben/ottoky_ben_2021112_edited20231108.xml",
+      "stored_as": "xml/ottoky_ben_2021112_edited20231108.xml",
+      "md5": "aa7f85bb03c85b8197275938a734861d",
+      "blocks": 927,
+      "author": "Ben",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "granada/ottoky ben.xml",
+      "stored_as": "xml/ottoky-ben.xml",
+      "md5": "e63acdf0c18a07feacf3d8c8940d799e",
+      "blocks": 927,
+      "author": "granada",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "ottoky wheels/ottoky wheels pomodoro + gamepad + arm.xml",
+      "stored_as": "xml/ottoky-wheels-pomodoro-+-gamepad-+-arm.xml",
+      "md5": "56979ebd7d8312e5b989f83b6a73adbe",
+      "blocks": 683,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "ottoky simple (6).xml",
+      "stored_as": "xml/ottoky-simple.xml",
+      "md5": "70485be6bb037366f8506f1a3b6f1b45",
+      "blocks": 558,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "ottoky_emotions_motorshield_6.xml",
+      "stored_as": "xml/ottoky_emotions_motorshield_6.xml",
+      "md5": "8cc638f96750f988f9f7b33bc87fe2e8",
+      "blocks": 414,
+      "author": "root",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Ottoky_v4 (2021_02_27 23_47_17 UTC).xml",
+      "stored_as": "xml/ottoky_v4.xml",
+      "md5": "e2acf2e73caab044a6944247a245a0f7",
+      "blocks": 244,
+      "author": "root",
+      "version_note": "v4",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "ottoky wheels/ottoky wheels 3.xml",
+      "stored_as": "xml/ottoky-wheels-3.xml",
+      "md5": "6a16d09ac95e4501fa76366d67a801ec",
+      "blocks": 224,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "TokyOtto_walk (3) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyotto_walk.xml",
+      "md5": "45c2143442fe8914ac3a3fccb1d0d7fd",
+      "blocks": 207,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "OTToky (3) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ottoky.xml",
+      "md5": "2ce323484331fbcfe0288a4ee9d50fb3",
+      "blocks": 193,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "tokyotto3 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyotto3.xml",
+      "md5": "7e85ce7bcce6fcb4c37f54aa395861de",
+      "blocks": 157,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "ottoky wheels/OTTOKY WHEELS simple 2.xml",
+      "stored_as": "xml/ottoky-wheels-simple-2.xml",
+      "md5": "e0871072047589cc657a2b1ab3f1621c",
+      "blocks": 85,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "ottoky 2eyes (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ottoky-2eyes.xml",
+      "md5": "3b9b43d48b7c755847a962fa504294ca",
+      "blocks": 79,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "ottoky eye (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/ottoky-eye.xml",
+      "md5": "4189cc0e0688b04d0172e32259375861",
+      "blocks": 67,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "granada/robot ottoky car granadabot.xml",
+      "stored_as": "xml/robot-ottoky-car-granadabot.xml",
+      "md5": "199b465af3abc0ef3d0e5ce46cba65ac",
+      "blocks": 55,
+      "author": "granada",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "ottoky arm motorshield 1.xml",
+      "stored_as": "xml/ottoky-arm-motorshield-1.xml",
+      "md5": "5d8498c01bb4e119a7209b6710aa574c",
+      "blocks": 34,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Ottoky control.xml",
+      "stored_as": "xml/ottoky-control.xml",
+      "md5": "062f43f436203aebdeefa477a96e7e05",
+      "blocks": 32,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "ottoky wheels/OTTOKY WHEELS simple.xml",
+      "stored_as": "xml/ottoky-wheels-simple.xml",
+      "md5": "238d5628cd9782f283dd8bc64ed7f48f",
+      "blocks": 31,
+      "author": "ottoky wheels",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "ottoky lite.xml",
+      "stored_as": "xml/ottoky-lite.xml",
+      "md5": "2a42ddd76f160f5265b2796c0a2ea7da",
+      "blocks": 10,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

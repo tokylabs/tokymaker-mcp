@@ -1,0 +1,197 @@
+{
+  "family_id": "tokyhero",
+  "topic": "games",
+  "secondary_topics": [
+    "display-matrix-led",
+    "controllers-gamepad"
+  ],
+  "proposed_path": "projects/games/tokyhero/",
+  "is_hero": true,
+  "description": "Tokyhero music/rhythm game and color-matching variants (LED matrix).",
+  "files": [
+    {
+      "src": "tokyhero_map_color_arraylinked_no_ok (2021_02_27 19_30_50 UTC).xml",
+      "md5": "422d8eb96c542909d3139df87f5e8c03",
+      "blocks": 1192,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "complex"
+    },
+    {
+      "src": "tokyhero_map_colours_ok (2021_02_27 19_30_50 UTC).xml",
+      "md5": "d1d5f3e90450bad5ecd7c13a9c57dfd3",
+      "blocks": 1170,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "complex"
+    },
+    {
+      "src": "tokyhero_mod_array_OK (2021_02_27 19_30_50 UTC).xml",
+      "md5": "f90553840e7942a5fdf519548e78bcac",
+      "blocks": 256,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "src": "tokyhero_map_one_colour_ok (2021_02_27 19_30_50 UTC).xml",
+      "md5": "aab27cd6233b9d6fa708326673483b93",
+      "blocks": 204,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "src": "tokyhero_mod_plus_array_2colors_no_OK (2021_02_27 19_30_50 UTC).xml",
+      "md5": "0ee610dc0dfda9c88cf998def3e3821f",
+      "blocks": 136,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "src": "tokyhero_mod_LED_OK (2021_02_27 19_30_50 UTC).xml",
+      "md5": "9b9f9036726a62ed8aec5129cdc2124f",
+      "blocks": 116,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "src": "tokyhero_mod_plus_array_OK (2021_02_27 19_30_50 UTC).xml",
+      "md5": "f0dfc95d1d3f572508f6b52c1787fb41",
+      "blocks": 83,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "tokyhero_map_no_OK (2021_02_27 19_30_50 UTC).xml",
+      "md5": "a94d0f30660acbfc4e8f905c10dd5494",
+      "blocks": 54,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "tokyhero5 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "5175c2550f296e1da004b1364539ca3f",
+      "blocks": 28,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [
+    "tokyhero_mod_plus_array_2colors_no_OK (2021_02_27 23_47_17 UTC).xml"
+  ],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "istouchclicked",
+    "istouchpressing",
+    "print_screen",
+    "read_input",
+    "screen_fillcircle",
+    "screen_setcursor",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "root"
+  ],
+  "file_count": 9,
+  "copied_files": [
+    {
+      "original_src": "tokyhero_map_color_arraylinked_no_ok (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_map_color_arraylinked_no_ok.xml",
+      "md5": "422d8eb96c542909d3139df87f5e8c03",
+      "blocks": 1192,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "tokyhero_map_colours_ok (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_map_colours_ok.xml",
+      "md5": "d1d5f3e90450bad5ecd7c13a9c57dfd3",
+      "blocks": 1170,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "tokyhero_mod_array_OK (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_mod_array_ok.xml",
+      "md5": "f90553840e7942a5fdf519548e78bcac",
+      "blocks": 256,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "tokyhero_map_one_colour_ok (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_map_one_colour_ok.xml",
+      "md5": "aab27cd6233b9d6fa708326673483b93",
+      "blocks": 204,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "tokyhero_mod_plus_array_2colors_no_OK (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_mod_plus_array_2colors_no_ok.xml",
+      "md5": "0ee610dc0dfda9c88cf998def3e3821f",
+      "blocks": 136,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "tokyhero_mod_LED_OK (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_mod_led_ok.xml",
+      "md5": "9b9f9036726a62ed8aec5129cdc2124f",
+      "blocks": 116,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "tokyhero_mod_plus_array_OK (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_mod_plus_array_ok.xml",
+      "md5": "f0dfc95d1d3f572508f6b52c1787fb41",
+      "blocks": 83,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "tokyhero_map_no_OK (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero_map_no_ok.xml",
+      "md5": "a94d0f30660acbfc4e8f905c10dd5494",
+      "blocks": 54,
+      "author": "root",
+      "version_note": "OK / working",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "tokyhero5 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyhero5.xml",
+      "md5": "5175c2550f296e1da004b1364539ca3f",
+      "blocks": 28,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

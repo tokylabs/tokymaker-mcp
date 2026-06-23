@@ -1,0 +1,52 @@
+{
+  "family_id": "telepresence-robot",
+  "topic": "robotics-wheels",
+  "secondary_topics": [
+    "iot"
+  ],
+  "proposed_path": "projects/robotics/telepresence-robot/",
+  "is_hero": true,
+  "description": "Remote-controlled telepresence robot.",
+  "files": [
+    {
+      "src": "telepresence robot 4 (1).xml",
+      "md5": "ca0dd6d820719c54f64b1bdca3b5295c",
+      "blocks": 124,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "iot",
+    "motor_output",
+    "motor_shield",
+    "servo"
+  ],
+  "key_blocks": [
+    "dotdrv_init",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "output",
+    "outputState",
+    "outservo",
+    "wifi_set"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "telepresence robot 4 (1).xml",
+      "stored_as": "xml/telepresence-robot-4.xml",
+      "md5": "ca0dd6d820719c54f64b1bdca3b5295c",
+      "blocks": 124,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

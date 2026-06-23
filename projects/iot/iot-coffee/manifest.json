@@ -1,0 +1,95 @@
+{
+  "family_id": "iot-coffee",
+  "topic": "iot",
+  "secondary_topics": [],
+  "proposed_path": "projects/iot/iot-coffee/",
+  "is_hero": true,
+  "description": "Coffee-machine IoT demo (cloud-controlled appliance).",
+  "files": [
+    {
+      "src": "tracy/coffee_v9(1).xml",
+      "md5": "46721c17f6a766186ffb63bdcbb3ff7c",
+      "blocks": 2264,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "src": "IOT coffee (2021_02_27 19_30_50 UTC).xml",
+      "md5": "e58c1d8edb18798f16996229877ef7e5",
+      "blocks": 74,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buttons",
+    "buzzer",
+    "iot",
+    "matrix_8x8",
+    "motor_output",
+    "neopixel",
+    "screen",
+    "touch",
+    "ultrasonic_sensor"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "iot_isconnected",
+    "iotplatform_login",
+    "iotplatform_publish",
+    "isbuttonclicked",
+    "istouchclicked",
+    "istouchpressing",
+    "muteout",
+    "output",
+    "playnote",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_draw_matrix8",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "ultrasonic_read",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "root",
+    "tracy"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "tracy/coffee_v9(1).xml",
+      "stored_as": "xml/coffee_v9.xml",
+      "md5": "46721c17f6a766186ffb63bdcbb3ff7c",
+      "blocks": 2264,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "IOT coffee (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/iot-coffee.xml",
+      "md5": "e58c1d8edb18798f16996229877ef7e5",
+      "blocks": 74,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

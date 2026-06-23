@@ -1,0 +1,54 @@
+{
+  "family_id": "tokyjukebox",
+  "topic": "audio-music",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/audio/tokyjukebox/",
+  "is_hero": true,
+  "description": "Christmas-song jukebox with melody playback.",
+  "files": [
+    {
+      "src": "Ben/TokyJukeBox_v5_ChristmasSong_20191221 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "e1aa087110f49d3e102d5f17a976b167",
+      "blocks": 1505,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "arrays",
+    "buzzer",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "playnote",
+    "playtone",
+    "print_screen",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyJukeBox_v5_ChristmasSong_20191221 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyjukebox_v5_christmassong_20191221.xml",
+      "md5": "e1aa087110f49d3e102d5f17a976b167",
+      "blocks": 1505,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    }
+  ]
+}

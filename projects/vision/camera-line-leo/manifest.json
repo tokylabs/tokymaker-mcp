@@ -1,0 +1,59 @@
+{
+  "family_id": "camera-line-leo",
+  "topic": "vision-camera",
+  "secondary_topics": [
+    "robotics-wheels"
+  ],
+  "proposed_path": "projects/vision/camera-line-leo/",
+  "is_hero": true,
+  "description": "Pixy line-following with Leo's tuned parameters.",
+  "files": [
+    {
+      "src": "Leo/CamerLine_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "34e2b953a8981b0c5c71568be6c934a0",
+      "blocks": 68,
+      "author": "Leo",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "neopixel",
+    "pixy_camera",
+    "pixy_camera_line",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "pixy_init",
+    "pixy_islinebarcode",
+    "pixy_islinevector",
+    "pixy_setdefaultturn",
+    "pixy_setlamp",
+    "pixy_setled",
+    "pixy_setnextturn",
+    "pixy_updatelinemainfeatures",
+    "print_screen",
+    "screen_drawline",
+    "screen_setcursor",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "Leo"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Leo/CamerLine_4.3 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/camerline_4.3.xml",
+      "md5": "34e2b953a8981b0c5c71568be6c934a0",
+      "blocks": 68,
+      "author": "Leo",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "family_id": "tokybird",
+  "topic": "games",
+  "secondary_topics": [
+    "display-strip-led",
+    "audio-music"
+  ],
+  "proposed_path": "projects/games/tokybird/",
+  "is_hero": true,
+  "description": "Flappy-Bird-style game with LED strip and tone feedback.",
+  "files": [
+    {
+      "src": "tokybird3 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "edd224f65948bdf64c67e4a726193937",
+      "blocks": 299,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "Community codes/TokyBird_Sept15 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "4571b8f553948f68d013948718a6fabe",
+      "blocks": 249,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "buzzer",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "istouchclicked",
+    "muteout",
+    "playnote",
+    "read_input",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_setcursor",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "Community codes",
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "tokybird3 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokybird3.xml",
+      "md5": "edd224f65948bdf64c67e4a726193937",
+      "blocks": 299,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "Community codes/TokyBird_Sept15 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokybird_sept15.xml",
+      "md5": "4571b8f553948f68d013948718a6fabe",
+      "blocks": 249,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

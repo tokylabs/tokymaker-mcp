@@ -1,0 +1,121 @@
+{
+  "family_id": "plotter",
+  "topic": "art-decoration",
+  "secondary_topics": [
+    "sensors"
+  ],
+  "proposed_path": "projects/art/plotter/",
+  "is_hero": true,
+  "description": "Pen-plotter / screen plotter and clap-light plotter demos.",
+  "files": [
+    {
+      "src": "plotter micro 2022.xml",
+      "md5": "3466db45cd3e37904afe474ccac3a180",
+      "blocks": 82,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "plotter dots (2021_02_27 19_30_50 UTC).xml",
+      "md5": "7fff01928708383c730e0c83881639fb",
+      "blocks": 57,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "plotter (2021_02_27 19_30_50 UTC).xml",
+      "md5": "9f4c482e446d036e12d231091458925f",
+      "blocks": 56,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Plotter_clap_Led (2021_02_27 19_30_50 UTC).xml",
+      "md5": "7d95a37d5cc713decebee1c9c3b9f93a",
+      "blocks": 46,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Plot_acceleration (2021_02_27 19_30_50 UTC).xml",
+      "md5": "e7076bc8aab9fb874918918afa0bafce",
+      "blocks": 25,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "motor_output",
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "output",
+    "print_screen",
+    "read_input",
+    "screen_drawPixel",
+    "screen_drawline",
+    "screen_setcursor",
+    "screen_settextsize",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 5,
+  "copied_files": [
+    {
+      "original_src": "plotter micro 2022.xml",
+      "stored_as": "xml/plotter-micro-2022.xml",
+      "md5": "3466db45cd3e37904afe474ccac3a180",
+      "blocks": 82,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "plotter dots (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/plotter-dots.xml",
+      "md5": "7fff01928708383c730e0c83881639fb",
+      "blocks": 57,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "plotter (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/plotter.xml",
+      "md5": "9f4c482e446d036e12d231091458925f",
+      "blocks": 56,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Plotter_clap_Led (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/plotter_clap_led.xml",
+      "md5": "7d95a37d5cc713decebee1c9c3b9f93a",
+      "blocks": 46,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Plot_acceleration (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/plot_acceleration.xml",
+      "md5": "e7076bc8aab9fb874918918afa0bafce",
+      "blocks": 25,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}

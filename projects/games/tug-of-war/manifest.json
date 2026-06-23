@@ -1,0 +1,80 @@
+{
+  "family_id": "tug-of-war",
+  "topic": "games",
+  "secondary_topics": [
+    "controllers-gamepad",
+    "audio-music"
+  ],
+  "proposed_path": "projects/games/tug-of-war/",
+  "is_hero": true,
+  "description": "Two-player tug-of-war button-mash game.",
+  "files": [
+    {
+      "src": "TugOfWarHacked (2021_02_27 19_30_50 UTC).xml",
+      "md5": "825ef535f85877ff5485fd08500c6731",
+      "blocks": 135,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "src": "TugOfWar (2021_02_27 19_30_50 UTC).xml",
+      "md5": "d22e09a8f9db3bb3e6e285ecd10dca6c",
+      "blocks": 106,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buttons",
+    "buzzer",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "isbuttonclicked",
+    "isbuttonpressing",
+    "istouchclicked",
+    "muteout",
+    "playnote",
+    "print_screen",
+    "read_input",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "root"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "TugOfWarHacked (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tugofwarhacked.xml",
+      "md5": "825ef535f85877ff5485fd08500c6731",
+      "blocks": 135,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    },
+    {
+      "original_src": "TugOfWar (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tugofwar.xml",
+      "md5": "d22e09a8f9db3bb3e6e285ecd10dca6c",
+      "blocks": 106,
+      "author": "root",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

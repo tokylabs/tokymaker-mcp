@@ -1,0 +1,57 @@
+{
+  "family_id": "iot-catiot",
+  "topic": "iot",
+  "secondary_topics": [
+    "robotics-arm"
+  ],
+  "proposed_path": "projects/iot/iot-catiot/",
+  "is_hero": false,
+  "description": "Cat-feeder IoT actuator demo.",
+  "files": [
+    {
+      "src": "catiot (1) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "681d583b7b3b772d13f69eee0c1fea98",
+      "blocks": 34,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "iot",
+    "neopixel",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "iot_isconnected",
+    "iotplatform_getdata",
+    "iotplatform_login",
+    "outservo",
+    "print_screen",
+    "read_input",
+    "screen_println",
+    "setserialrgb",
+    "update_screen",
+    "wifi_set"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "catiot (1) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/catiot.xml",
+      "md5": "681d583b7b3b772d13f69eee0c1fea98",
+      "blocks": 34,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    }
+  ]
+}

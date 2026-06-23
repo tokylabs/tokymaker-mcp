@@ -1,0 +1,70 @@
+{
+  "family_id": "self-driving-porche",
+  "topic": "vision-camera",
+  "secondary_topics": [
+    "robotics-wheels"
+  ],
+  "proposed_path": "projects/vision/self-driving-porche/",
+  "is_hero": true,
+  "description": "Self-driving porche-style intersection/sign detection.",
+  "files": [
+    {
+      "src": "Camera/porche_intersection_signs_selfdriving (2021_02_27 19_30_50 UTC).xml",
+      "md5": "de9c436d8e6162a6dab893a9f2f4b2ab",
+      "blocks": 200,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "gamepad",
+    "motor_output",
+    "motor_shield",
+    "neopixel",
+    "pixy_camera",
+    "pixy_camera_line",
+    "screen",
+    "servo"
+  ],
+  "key_blocks": [
+    "GamepadSliderInput",
+    "clear_screen",
+    "dotdrv_init",
+    "isGamepadButtonClicked",
+    "output",
+    "outputState",
+    "outservo",
+    "pixy_init",
+    "pixy_islinebarcode",
+    "pixy_islinevector",
+    "pixy_setdefaultturn",
+    "pixy_setlamp",
+    "pixy_setled",
+    "pixy_setnextturn",
+    "pixy_updatelinemainfeatures",
+    "print_screen",
+    "screen_drawline",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "Camera"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "Camera/porche_intersection_signs_selfdriving (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/porche_intersection_signs_selfdriving.xml",
+      "md5": "de9c436d8e6162a6dab893a9f2f4b2ab",
+      "blocks": 200,
+      "author": "Camera",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "family_id": "tokyconnect",
+  "topic": "games",
+  "secondary_topics": [
+    "display-matrix-led"
+  ],
+  "proposed_path": "projects/games/tokyconnect/",
+  "is_hero": true,
+  "description": "Connect-Four/Connect-Five board games on the LED matrix.",
+  "files": [
+    {
+      "src": "Ben/TokyConnect5_v5_2019June9d_FinalBuild_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "74b0daf90b0d6a80a412937fe79843c7",
+      "blocks": 3541,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    },
+    {
+      "src": "Community codes/TokyConnect4_Jan27 (1)(1) (2021_02_27 19_30_50 UTC).xml",
+      "md5": "55abfaa586074dfdb4a8916d746ea68e",
+      "blocks": 3151,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ],
+  "duplicates_to_drop": [
+    "Community codes/TokyConnect4_Jan27 (1)(1) (2021_02_27 23_47_17 UTC).xml"
+  ],
+  "hardware_modules": [
+    "analog_input",
+    "arrays",
+    "motor_output",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "istouchclicked",
+    "output",
+    "print_screen",
+    "read_input",
+    "screen_drawcircle",
+    "screen_drawline",
+    "screen_fillcircle",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "static_array_get",
+    "static_array_set",
+    "update_screen"
+  ],
+  "complexity": "complex",
+  "authors": [
+    "Ben",
+    "Community codes"
+  ],
+  "file_count": 2,
+  "copied_files": [
+    {
+      "original_src": "Ben/TokyConnect5_v5_2019June9d_FinalBuild_4.2 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyconnect5_v5_2019june9d_finalbuild_4.2.xml",
+      "md5": "74b0daf90b0d6a80a412937fe79843c7",
+      "blocks": 3541,
+      "author": "Ben",
+      "version_note": "v5",
+      "complexity": "complex"
+    },
+    {
+      "original_src": "Community codes/TokyConnect4_Jan27 (1)(1) (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokyconnect4_jan27-(1).xml",
+      "md5": "55abfaa586074dfdb4a8916d746ea68e",
+      "blocks": 3151,
+      "author": "Community codes",
+      "version_note": "",
+      "complexity": "complex"
+    }
+  ]
+}

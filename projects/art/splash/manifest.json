@@ -1,0 +1,48 @@
+{
+  "family_id": "splash",
+  "topic": "art-decoration",
+  "secondary_topics": [],
+  "proposed_path": "projects/art/splash/",
+  "is_hero": true,
+  "description": "Splash screen intro animation.",
+  "files": [
+    {
+      "src": "tracy/Splash1 (2021_02_27 19_30_50 UTC).xml",
+      "md5": "a9c9044d76af3ef7529047ead9efa193",
+      "blocks": 194,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "screen"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "print_screen",
+    "screen_drawPixel",
+    "screen_drawline",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "update_screen"
+  ],
+  "complexity": "advanced",
+  "authors": [
+    "tracy"
+  ],
+  "file_count": 1,
+  "copied_files": [
+    {
+      "original_src": "tracy/Splash1 (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/splash1.xml",
+      "md5": "a9c9044d76af3ef7529047ead9efa193",
+      "blocks": 194,
+      "author": "tracy",
+      "version_note": "",
+      "complexity": "advanced"
+    }
+  ]
+}

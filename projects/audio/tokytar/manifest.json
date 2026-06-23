@@ -1,0 +1,91 @@
+{
+  "family_id": "tokytar",
+  "topic": "audio-music",
+  "secondary_topics": [],
+  "proposed_path": "projects/audio/tokytar/",
+  "is_hero": false,
+  "description": "Tokytar guitar-like touch instrument and merchandising demos.",
+  "files": [
+    {
+      "src": "Tokytar (2021_02_27 19_30_50 UTC).xml",
+      "md5": "7946551194a4d528782f5531c3a4df33",
+      "blocks": 89,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "Tokytar_workshop (2021_02_27 19_30_50 UTC).xml",
+      "md5": "9406e257097b5c8f00f6a6568076d4fe",
+      "blocks": 35,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "src": "tokytar_merchandising (2021_02_27 19_30_50 UTC).xml",
+      "md5": "37c6196ae76dbbade30bb2ae96a4eeea",
+      "blocks": 29,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ],
+  "duplicates_to_drop": [],
+  "hardware_modules": [
+    "analog_input",
+    "buzzer",
+    "motor_output",
+    "neopixel",
+    "screen",
+    "touch"
+  ],
+  "key_blocks": [
+    "clear_screen",
+    "clrserialrgb",
+    "istouchpressing",
+    "output",
+    "playtone",
+    "print_screen",
+    "read_input",
+    "screen_println",
+    "screen_setcursor",
+    "screen_settextsize",
+    "setserialrgb",
+    "update_screen"
+  ],
+  "complexity": "intermediate",
+  "authors": [
+    "root"
+  ],
+  "file_count": 3,
+  "copied_files": [
+    {
+      "original_src": "Tokytar (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokytar.xml",
+      "md5": "7946551194a4d528782f5531c3a4df33",
+      "blocks": 89,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "Tokytar_workshop (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokytar_workshop.xml",
+      "md5": "9406e257097b5c8f00f6a6568076d4fe",
+      "blocks": 35,
+      "author": "root",
+      "version_note": "",
+      "complexity": "intermediate"
+    },
+    {
+      "original_src": "tokytar_merchandising (2021_02_27 19_30_50 UTC).xml",
+      "stored_as": "xml/tokytar_merchandising.xml",
+      "md5": "37c6196ae76dbbade30bb2ae96a4eeea",
+      "blocks": 29,
+      "author": "root",
+      "version_note": "",
+      "complexity": "basic"
+    }
+  ]
+}
